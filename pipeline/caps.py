@@ -15,7 +15,7 @@ def plan(paras,dur,gaps):
     for p,a,b in zip(paras,starts,ends):
         words=p.split();chunks=[];cur=[]
         for x in words:
-            if cur and (len(' '.join(cur+[x]))>24): chunks.append(' '.join(cur));cur=[]
+            if cur and (len(' '.join(cur+[x]))>18): chunks.append(' '.join(cur));cur=[]
             cur.append(x)
         if cur: chunks.append(' '.join(cur))
         L=sum(len(c) for c in chunks);t=a

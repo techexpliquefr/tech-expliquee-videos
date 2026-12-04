@@ -13,6 +13,15 @@ Comptes : TikTok @tech.explique, Instagram @tech.expliquee, YouTube @techexpliqu
 - Série « Les piratages de 2026 » : la numérotation des épisodes doit rester cohérente (dernier épisode publié : ép. 7 « plugins »).
 - Ne jamais republier un sujet déjà publié : vérifier les posts Buffer des 14 derniers jours avant de choisir.
 
+## 1 bis. Rétention : l'objectif n°1 (leçon du Reel RSA : 2 172 vues, 18,9 s regardées en moyenne, 31 enregistrements, contre 7 à 13 s pour les autres)
+- **Objectif : plus de 15 s regardées en moyenne par Reel**, et des enregistrements et partages.
+- **Accroche dans la première seconde** : une question qui intrigue ou un danger concret pour le spectateur (« … déjà fragile ? », « Ce SMS vide ton compte »). Pas d'introduction, pas de contexte avant l'accroche.
+- **Sujets à garder** : chaque Short doit apprendre quelque chose ou donner un réflexe utile, pour qu'on ait envie de l'enregistrer. Finir par le réflexe, puis l'appel à s'abonner.
+- **Mouvement permanent** : chaque scène a au moins 2 éléments animés (pop, up, left, stamp, shake, count…). Jamais une scène fixe plus de 2 s. Le moteur ajoute déjà un léger zoom continu.
+- **Sous-titres mot à mot** : ils sont automatiques (le mot prononcé passe en rouge, morceaux de 18 caractères maximum). Ne pas les désactiver.
+- La cover sombre ne dure que 0,3 s : elle sert seulement de miniature dans la grille du profil.
+- **Analyse quotidienne au début de chaque run** : `list_posts` Instagram avec `includeMetrics:true` sur les 7 derniers jours. Classer les Reels selon `averageTimeWatched`, `saves` et `shares`. Noter dans le résumé les 2 meilleurs et les 2 pires, et en tirer une règle (sujet, accroche, format) à appliquer aux vidéos du jour.
+
 ## 2. Cadence
 - **Instagram + TikTok** : 4 vidéos par jour, aux créneaux 12:00, 15:00, 18:00 et 21:00 (heure de Casablanca = UTC+0). Si un créneau du jour est vide, le remplir. Pour une actu urgente, publier tout de suite (`shareNow`).
 - **YouTube** (Buffer) : **3 vidéos maximum par 24 h glissantes** (sinon erreur « daily posting limit »), et **10 posts programmés maximum** dans la file. Vérifier les 24 h glissantes avant chaque programmation, en comptant les vidéos envoyées et celles programmées.

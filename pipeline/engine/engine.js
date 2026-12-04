@@ -12,7 +12,7 @@ function setup(){
 function render(t){window.scrollTo(0,0);if(document.scrollingElement)document.scrollingElement.scrollLeft=0;
   const T=+document.body.dataset.total;
   document.getElementById('prog').style.width=(100*clamp(t/T))+'%';
-  const cp=document.getElementById('cap');if(cp&&window.CAPS){const c=window.CAPS.find(c=>t>=c[0]&&t<c[1]);const h=c?'<span>'+c[2]+'</span>':'';if(cp._h!==h){cp.innerHTML=h;cp._h=h;}}
+  const cp=document.getElementById('cap');if(cp&&window.CAPS){const c=window.CAPS.find(c=>t>=c[0]&&t<c[1]);let h='';if(c){const ws=c[2].split(' ');const L=ws.reduce((a,w)=>a+w.length+1,0);const pr=(t-c[0])/(c[1]-c[0])*L;let acc=0,k=0;for(let i=0;i<ws.length;i++){acc+=ws[i].length+1;if(pr<acc){k=i;break}k=i}h='<span>'+ws.map((w,i)=>'<b class="'+(i<k?'w p':i===k?'w on':'w f')+'">'+w+'</b>').join(' ')+'</span>'}if(cp._h!==h){cp.innerHTML=h;cp._h=h;}}
   document.getElementById('bg').style.transform=`translate(${(t*9)%44}px,${(t*6)%44}px)`;
   for(const sc of SC){
     const D=sc.e-sc.s, l=t-sc.s;
@@ -22,6 +22,7 @@ function render(t){window.scrollTo(0,0);if(document.scrollingElement)document.sc
       op=sc.s===0?1:clamp(l/0.15);
       if(t>sc.e){const q=eo((t-sc.e)/OUT);op=1-q;tr=`scale(${1-0.08*q}) translateY(${-60*q}px)`;}
       else if(sc.s>0){const q=eo(clamp(l/0.3));tr=`translateY(${(1-q)*40}px)`;}
+      if(t<=sc.e&&l>=0)tr+=` scale(${1+0.04*clamp(l/D)})`;
     }
     sc.el.style.opacity=op; sc.el.style.transform=tr;
     if(op===0)continue;

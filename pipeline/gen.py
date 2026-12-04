@@ -1060,6 +1060,7 @@ EXTRA_CSS = '''
 .dots i{width:44px;height:44px;border-radius:50%;background:#FBF9F3;border:5px solid #1B1B1B;display:block}
 .dots i.on{background:#2F4FE0}
 #cap{position:absolute;left:70px;right:70px;top:1330px;text-align:center;font-family:D;font-weight:900;font-size:56px;line-height:1.15;color:#1B1B1B;white-space:nowrap}
+#cap .w{display:inline-block;margin:0 .16em}#cap .w.f{opacity:.38}#cap .w.on{color:#E5484D}
 #cap span{background:#FFD23F;border:7px solid #1B1B1B;border-radius:22px;padding:10px 26px;box-shadow:10px 10px 0 #1B1B1B;-webkit-box-decoration-break:clone;box-decoration-break:clone}
 '''
 
