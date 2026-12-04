@@ -22,6 +22,7 @@ C={
 'top5p':('TOP 5 · 2026','LES 5 PIRATAGES<br>LES PLUS<br><span>FOUS</span>','🔓'),
 'pompe':('ARNAQUE · CARTE BANCAIRE','LE PLEIN QUI<br><span>VIDE</span> TON<br>COMPTE','⛽'),
 'fauxcons':('ARNAQUE · BANQUE','CE N’EST PAS<br>TA <span>BANQUE</span>','📞'),
+'cartes':('ALERTE · CARTES BANCAIRES','+ DE <span>700&nbsp;000</span><br>CARTES<br>VOLÉES','💳'),
 'godf':('PIRATAGES 2026 · ÉP.4','CE VIRUS<br>LIT TES <span>SMS</span>&nbsp;!','📱'),
 }
 for k,(chip,title,emo) in C.items():
