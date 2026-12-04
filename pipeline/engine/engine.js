@@ -12,15 +12,16 @@ function setup(){
 function render(t){window.scrollTo(0,0);if(document.scrollingElement)document.scrollingElement.scrollLeft=0;
   const T=+document.body.dataset.total;
   document.getElementById('prog').style.width=(100*clamp(t/T))+'%';
+  const cp=document.getElementById('cap');if(cp&&window.CAPS){const c=window.CAPS.find(c=>t>=c[0]&&t<c[1]);const h=c?'<span>'+c[2]+'</span>':'';if(cp._h!==h){cp.innerHTML=h;cp._h=h;}}
   document.getElementById('bg').style.transform=`translate(${(t*9)%44}px,${(t*6)%44}px)`;
   for(const sc of SC){
     const D=sc.e-sc.s, l=t-sc.s;
     const OUT=0.22;
     let op=0, tr='';
     if(l>=0 && t<sc.e+OUT){
-      op=clamp(l/0.15);
+      op=sc.s===0?1:clamp(l/0.15);
       if(t>sc.e){const q=eo((t-sc.e)/OUT);op=1-q;tr=`scale(${1-0.08*q}) translateY(${-60*q}px)`;}
-      else{const q=eo(clamp(l/0.3));tr=`translateY(${(1-q)*40}px)`;}
+      else if(sc.s>0){const q=eo(clamp(l/0.3));tr=`translateY(${(1-q)*40}px)`;}
     }
     sc.el.style.opacity=op; sc.el.style.transform=tr;
     if(op===0)continue;

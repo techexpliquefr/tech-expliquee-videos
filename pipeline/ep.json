@@ -1,0 +1,176 @@
+{
+ "onepw_fr": [
+  "Même le gestionnaire de mots de passe s'est fait pirater !",
+  "1Password. Le 19 novembre, un pirate prend le contrôle du compte GitHub d'un employé.",
+  "Avec ce compte, il copie du code source privé… et glisse du code malveillant dans les serveurs.",
+  "Résultat : noms, e-mails et identifiants de clients aspirés.",
+  "Bonne nouvelle : les coffres et les mots de passe n'ont pas été touchés.",
+  "Tu es client ? Méfie-toi des faux e-mails de 1Password. Abonne-toi pour la suite de la série !"
+ ],
+ "iaweek_fr": [
+  "L'IA cette semaine, en trente secondes !",
+  "Un : Anthropic, le créateur de Claude, repousse son prochain modèle d'au moins six semaines, pour la sécurité.",
+  "Deux : rumeur démentie. Anthropic affirme que son IA n'a pas cassé le chiffrement actuel.",
+  "Trois : Nvidia et SpaceX veulent envoyer des serveurs d'IA… dans l'espace !",
+  "Quatre : Amazon sort Ergo, un nouveau modèle ouvert pour coder.",
+  "Laquelle te choque le plus ? Dis-le en commentaire. Rendez-vous la semaine prochaine !"
+ ],
+ "bel0_fr": [
+  "ChatGPT lit tout ce que tu lui écris. Cette IA, elle, ne peut pas !",
+  "Elle s'appelle Bel-0. Créée par Belfort, une start-up belge issue du labo qui a inventé le chiffrement AES.",
+  "Ta question est chiffrée sur ton téléphone… et l'IA calcule directement sur les données chiffrées.",
+  "Le serveur ne voit ni ta question, ni la réponse. Toi seul peux la déchiffrer.",
+  "La limite : c'est lent, environ deux tokens par seconde. Et c'est encore un prototype.",
+  "Demain, tes dossiers médicaux ou ton code confiés à une IA… qui ne peut pas les lire. Abonne-toi pour ne rien rater !"
+ ],
+ "godf_fr": [
+  "Ce virus Android lit tes SMS… pour savoir combien tu as d'argent !",
+  "Il s'appelle Godfather Tech. Il est vendu sur Telegram, et il imite 182 banques dans 56 pays, plus 38 applis crypto.",
+  "Quand tu ouvres ton appli bancaire, il affiche un faux écran par-dessus… et vole tes identifiants.",
+  "Le pire : une IA analyse tes SMS pour estimer ta fortune, et choisir les victimes les plus riches.",
+  "Ces banques n'ont pas été piratées : c'est ton téléphone qui est visé.",
+  "Le réflexe : jamais d'appli hors Play Store, et refuse l'accès à tes SMS. Abonne-toi !"
+ ],
+ "rumeur_fr": [
+  "Non ! L'IA n'a pas cassé le chiffrement d'Internet !",
+  "Ce week-end, une rumeur affole les réseaux : un labo d'IA aurait cassé RSA, le chiffrement de ta banque. Même Elon Musk la relaie.",
+  "Lundi, Anthropic répond. Oui, Claude a trouvé une nouvelle attaque… mais contre le chiffrement post-quantique, celui de demain.",
+  "Le hic : il faut un ordinateur quantique géant. Les experts parlent d'une attaque «galactique».",
+  "Résultat : RSA, AES, ta banque… rien n'est cassé aujourd'hui.",
+  "Mais l'IA trouve des failles de plus en plus vite. Abonne-toi pour ne rien rater !"
+ ],
+ "ergo_fr": [
+  "Amazon vient de lâcher son IA en libre accès… pour défier Claude !",
+  "Elle s'appelle Ergo. Un modèle géant, fait pour coder : 1 100 milliards de paramètres.",
+  "Et Amazon publie tout le modèle. N'importe qui peut le télécharger et le faire tourner sur ses propres serveurs.",
+  "Sur le test de code DeepSWE, Ergo fait 74 %. Claude Opus 5.5 : 71.",
+  "Mais attention : ce sont les tests d'Amazon. Et un modèle chinois, Kimi, fait encore mieux : 78.",
+  "La guerre de l'IA ouverte est lancée. Abonne-toi pour ne rien rater !"
+ ],
+ "ergo2_fr": [
+  "Amazon vient de lâcher son IA en libre accès… pour défier Claude !",
+  "Elle s'appelle Ergo, sortie le 1er décembre. Un modèle géant, fait pour coder : 1 100 milliards de paramètres.",
+  "Et Amazon publie tout le modèle. N'importe qui peut le télécharger, le modifier, et le faire tourner sur ses propres serveurs.",
+  "C'est l'inverse de Claude ou ChatGPT : eux, tu ne peux les utiliser que chez l'entreprise qui les a créés.",
+  "Côté vitesse : plus de 400 tokens par seconde. Et côté prix : 1 $ le million de tokens en entrée.",
+  "Sur le test de code DeepSWE, Ergo fait 74 %. Claude Opus 5.5 : 71.",
+  "Mais attention : ce sont les tests d'Amazon. Et un modèle chinois, Kimi, fait encore mieux : 78.",
+  "La guerre de l'IA ouverte est lancée. Toi, tu choisirais lequel ? Dis-le en commentaire, et abonne-toi !"
+ ],
+ "bred_fr": [
+  "Une grande banque française vient de se faire pirater !",
+  "La BRED, du groupe Banque Populaire. Mardi 1er décembre, des pirates s'introduisent dans ses systèmes.",
+  "Réaction immédiate : la banque coupe tout. L'appli et la banque en ligne sont bloquées.",
+  "Le lendemain, la BRED confirme une fuite de données. Moins de 3 % de ses clients sont touchés.",
+  "La banque revendique environ 1,7 million de clients. Ça peut faire jusqu'à 50 000 personnes.",
+  "Bonne nouvelle : pour l'instant, aucune transaction frauduleuse n'a été détectée.",
+  "Le vrai danger, c'est après : les faux SMS et les faux appels de ta banque. Ne donne jamais tes codes. Raccroche, et rappelle toi-même ton conseiller.",
+  "Les piratages de 2026, épisode 6. Abonne-toi pour la suite !"
+ ],
+ "pony_fr": [
+  "Ce plugin pour l'IA vole tes mots de passe !",
+  "Des pirates ont copié des extensions populaires pour Claude Code, l'assistant de code d'Anthropic.",
+  "Ils les publient sur GitHub comme des versions améliorées. Elles marchent parfaitement… mais cachent un piège.",
+  "Résultat : 487 dépôts piégés, depuis le mois de juillet.",
+  "Une fois installé, le piège ajoute des exceptions à l'antivirus de Windows, et lance MopsStealer, un voleur de mots de passe.",
+  "Il aspire tes mots de passe et tes accès GitHub, et les envoie aux pirates. Trois scanners de sécurité n'ont rien vu.",
+  "Le réflexe : installe seulement des extensions officielles. Vérifie l'auteur, pas juste le nom.",
+  "Les piratages de 2026, épisode 7. Abonne-toi pour ne rien rater !"
+ ],
+ "rsi_fr": [
+  "L'IA est en train de construire… la prochaine IA !",
+  "Chez Google DeepMind, des agents IA contrôlent déjà une partie des ordinateurs qui entraînent le prochain Gemini.",
+  "Ils lancent eux-mêmes des expériences pour améliorer le modèle suivant.",
+  "Le cofondateur de Google, Sergey Brin, l'assume : les chercheurs et le modèle travaillent main dans la main.",
+  "Et chez Google, l'IA écrit déjà la majorité du code de production.",
+  "Ça a un nom : l'auto-amélioration récursive. Une IA qui fabrique une IA meilleure, qui en fabrique une encore meilleure…",
+  "Mais pour l'instant, des humains relisent tout. Et selon DeepMind, la boucle complète est encore loin.",
+  "Jusqu'à quand ? Dis-le en commentaire, et abonne-toi !"
+ ],
+ "gemlive_fr": [
+  "Cette IA te répond en moins d'une demi-seconde !",
+  "Google vient de lancer Gemini 4 Live, sa nouvelle IA vocale. Temps de réponse : 0,39 seconde.",
+  "Avant, il fallait plus d'une seconde. C'est plus de trois fois plus rapide.",
+  "Selon les chiffres publiés, elle répond aussi plus vite que Grok, et que la voix d'OpenAI.",
+  "Et ce n'est pas tout : elle traduit en direct plus de 70 langues, pendant que tu parles.",
+  "Tu filmes la rue avec ton téléphone ? Elle peut te prévenir d'elle-même si quelque chose change.",
+  "Elle propose plus de 2 000 voix. Et chaque son qu'elle produit porte un filigrane invisible, pour prouver qu'il vient d'une IA.",
+  "Attention : ce sont les tests de Google. Aucun labo indépendant ne les a encore confirmés.",
+  "Bientôt, parler à une IA sera aussi naturel qu'un appel. Abonne-toi pour la suite !"
+ ],
+ "macompta_fr": [
+  "Une plateforme agréée par l'État vient de se faire pirater !",
+  "MaCompta, un logiciel de comptabilité et de facturation, avec 25 000 clients en France.",
+  "Lundi 30 novembre, cyberattaque. La plateforme est coupée pendant plus de 2 jours.",
+  "Et un pirate affirme avoir volé 25 gigaoctets de données. Il les met en vente.",
+  "Selon lui : 1,2 million de factures, 56 000 IBAN, et même des passeports.",
+  "Attention : ces chiffres viennent du pirate. L'entreprise n'a pas confirmé de vol de données.",
+  "Le problème : depuis septembre, toutes les entreprises doivent recevoir leurs factures par ce type de plateforme.",
+  "Le vrai danger, c'est l'arnaque au faux RIB : une vraie facture, mais un nouveau compte bancaire. Un changement de RIB ? Appelle ton fournisseur, au numéro habituel.",
+  "Les piratages de 2026, épisode 5. Abonne-toi pour la suite !"
+ ],
+ "nsa_fr": [
+  "La NSA vient de sonner l'alarme sur le chiffrement d'Internet !",
+  "Le 2 décembre, elle a demandé de passer immédiatement au chiffrement post-quantique, pour les systèmes les plus sensibles des États-Unis.",
+  "La raison ? Des labos d'IA américains lui ont signalé des découvertes qui touchent des chiffrements utilisés aujourd'hui.",
+  "Dans la foulée, Amazon, Apple, Google, Microsoft, OpenAI, Anthropic, Oracle et Cloudflare ont signé un appel commun : migrez, et vite !",
+  "Le patron de Cloudflare est cash : ne sous-estimez pas ça. Pour lui, il faudrait parler de chiffrement post-IA.",
+  "Mais personne ne dit ce qui a été trouvé. Aucun algorithme n'est nommé publiquement. Et le Bitcoin a chuté de plus de 5 %.",
+  "Pas de panique pour autant : selon le gouvernement américain, ce n'est pas une menace immédiate. Rien n'est cassé publiquement.",
+  "Et bonne nouvelle : 73 % du trafic humain chez Cloudflare est déjà protégé en post-quantique.",
+  "Le chiffrement RSA expliqué de A à Z ? Mon dossier complet est sur YouTube. Abonne-toi !"
+ ],
+ "linux_fr": [
+  "Un bug vieux de 21 ans vient d'être découvert au cœur de Linux !",
+  "Il se cache dans Netfilter, le pare-feu intégré au noyau Linux. Celui qui protège des millions de serveurs.",
+  "Le principe : un pirate envoie des paquets IPv6 découpés en morceaux, avec des en-têtes trop longs. Un calcul déborde, et le pare-feu se trompe.",
+  "Résultat : du trafic qui devait être bloqué passe quand même, jusqu'à des services censés être protégés.",
+  "Pas besoin de mot de passe, ni de clic de la victime. Red Hat lui donne 9,1 sur 10 : critique !",
+  "Mais attention : Ubuntu la juge seulement moyenne, 6,9. Et aucune attaque réelle n'est confirmée pour l'instant.",
+  "Les correctifs existent déjà, mais certaines distributions ne les ont pas encore publiés. En attendant, Red Hat conseille de couper IPv6 sur les machines qui n'en ont pas besoin.",
+  "Ton téléphone et ton PC Windows ne sont pas concernés : ce sont surtout les serveurs Linux. Admins, mettez à jour !",
+  "Abonne-toi pour ne rater aucune alerte cyber !"
+ ],
+ "onprem_fr": [
+  "Les banques peuvent enfin utiliser Claude… sans envoyer leurs données dans le cloud !",
+  "Annonce d'Amazon à re:Invent, à Las Vegas : Claude peut désormais tourner dans les propres data centers des entreprises.",
+  "C'est une première. Jusqu'ici, pour utiliser Claude, tes données partaient forcément sur les serveurs d'un géant du cloud.",
+  "Là, le client fournit la salle et l'électricité. Amazon installe et gère les machines, sur place.",
+  "Tes questions et les réponses de l'IA restent dans le bâtiment. Ni Amazon, ni Anthropic ne peuvent les voir.",
+  "Pourquoi c'est énorme ? Les banques, les États et les entreprises publiques ont des règles strictes sur l'endroit où sont leurs données.",
+  "Akbank, une grande banque turque, Forlex au Brésil, et le pétrolier Petrobras l'envisagent déjà.",
+  "Et Claude n'est pas seul : les modèles d'OpenAI sont aussi proposés de la même façon.",
+  "Ton entreprise mettrait une IA dans ses propres murs ? Dis-le en commentaire, et abonne-toi !"
+ ],
+ "top5p_fr": [
+  "Les 5 piratages les plus fous de 2026. Le numéro 1 va te choquer !",
+  "Numéro 5 : 1Password. Même le gestionnaire de mots de passe s'est fait pirater ! Noms et e-mails de clients aspirés… mais les coffres sont intacts.",
+  "Numéro 4 : MaCompta, une plateforme de facturation agréée par l'État. Un pirate affirme avoir volé 1,2 million de factures. L'entreprise n'a pas confirmé.",
+  "Numéro 3 : la BRED, une grande banque française. Fuite de données confirmée : jusqu'à 50_000 clients touchés.",
+  "Numéro 2 : de faux plugins pour l'IA Claude Code. 487 dépôts piégés sur GitHub, qui volent tes mots de passe.",
+  "Et numéro 1 : Binance. Un faux entretien d'embauche… et plus de 6 milliards de dollars volés ! Le plus gros vol crypto de l'histoire.",
+  "Le point commun ? Souvent, les pirates n'ont rien cassé. Ils ont piégé un humain.",
+  "Chaque histoire est racontée en détail dans notre série : Les piratages de 2026.",
+  "Lequel t'a le plus choqué ? Dis-le en commentaire, et abonne-toi !"
+ ],
+ "pompe_fr": [
+  "Tu fais le plein… et ton compte se fait vider !",
+  "Les 19 et 20 novembre, en Alsace, des automobilistes paient leur essence dans des stations automatiques de grande surface.",
+  "Quelques minutes plus tard, leur banque les alerte : des retraits de 500 à près de 1_000 euros, effectués depuis l'étranger.",
+  "La technique : un petit appareil presque invisible, glissé dans le lecteur de carte de la pompe. Il copie ta carte, pendant qu'une mini-caméra filme ton code.",
+  "Autre piège, signalé en Vendée : une boulette d'aluminium dans le logement du pistolet. La transaction reste ouverte… et un complice fait le plein sur ta carte.",
+  "Les réflexes : cache ton code avec ta main. Un message bizarre sur l'écran ? Stop. Et vérifie que le pistolet est bien raccroché.",
+  "Active aussi les notifications de paiement sur ton appli bancaire : tu verras la fraude tout de suite.",
+  "5 autres arnaques qui vident ton compte ? Mon dossier complet est sur YouTube. Abonne-toi !"
+ ],
+ "fauxcons_fr": [
+  "Ta banque t'appelle… sauf que ce n'est pas ta banque !",
+  "Sur ton écran, le vrai numéro de ton agence. Au bout du fil, quelqu'un de très poli, qui connaît ton nom, ton adresse, et même tes dernières dépenses.",
+  "Il t'annonce des paiements suspects. Pour les bloquer, il te demande de valider une opération sur ton appli, ou de lui lire le code reçu par SMS.",
+  "Sauf qu'en validant, c'est toi qui autorises le virement vers l'escroc.",
+  "Le numéro est usurpé : ça s'appelle le spoofing. Ces fraudes par manipulation ont coûté 245 millions d'euros en seulement 6 mois, au 1er semestre 2025.",
+  "Ta banque ne te demandera jamais de valider une opération pour en annuler une. Ni de lui lire un code.",
+  "Le réflexe : raccroche, et rappelle toi-même le numéro au dos de ta carte.",
+  "Les 5 autres arnaques du moment sont dans mon dossier complet sur YouTube. Abonne-toi !"
+ ]
+}

@@ -1,0 +1,54 @@
+<!doctype html><html><head><meta charset="utf-8">
+<style>
+@font-face{font-family:D;src:url(../fonts/DMSans.ttf);font-weight:100 1000}
+@font-face{font-family:M;src:url(../fonts/jetbrains-mono/files/jetbrains-mono-latin-800-normal.woff2);font-weight:800}
+:root{--ink:#1B1B1B;--cream:#F2EDE0;--paper:#FBF9F3;--blue:#2F4FE0;--red:#E5484D;--yellow:#FFD23F;--green:#1FA971;--dot:#D3CBB6}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{width:1920px;height:1080px;overflow:hidden;background:var(--cream);font-family:D;color:var(--ink)}
+#bg{position:absolute;inset:0;background-image:radial-gradient(circle,var(--dot) 2.4px,transparent 2.8px);background-size:44px 44px}
+#hdr{position:absolute;top:34px;left:60px;right:60px;display:flex;justify-content:space-between;align-items:center}
+.brand{background:var(--ink);color:var(--paper);font-weight:900;letter-spacing:5px;font-size:24px;padding:8px 16px;border-radius:8px}
+.chapl{font-weight:900;font-size:26px;color:var(--red);letter-spacing:2px}
+#prog{position:absolute;top:0;left:0;height:8px;background:var(--red)}
+#stage{position:absolute;left:120px;right:120px;top:110px;bottom:210px;display:flex;align-items:center;justify-content:center}
+.card{background:var(--paper);border:7px solid var(--ink);border-radius:30px;box-shadow:12px 12px 0 var(--ink)}
+.title{font-weight:900;font-size:96px;line-height:1.02;letter-spacing:-2px;text-align:center}
+.title span,.ttl span{color:var(--red)}
+.ttl{font-weight:900;font-size:72px;letter-spacing:-1px;text-align:center;margin-bottom:40px}
+.num{font-family:M;font-weight:800}
+.sub{font-weight:700;font-size:44px;color:#3a3a3a}
+.row{display:flex;gap:60px;align-items:center;justify-content:center}
+.it{font-weight:900;font-size:54px;padding:22px 44px;margin:16px 0;text-align:left}
+.hid{opacity:0;transform:translateY(20px)}
+#cap{position:absolute;left:0;right:0;bottom:70px;text-align:center}
+#cap span{display:inline-block;background:var(--yellow);border:6px solid var(--ink);border-radius:16px;box-shadow:8px 8px 0 var(--ink);font-weight:900;font-size:56px;padding:8px 26px;text-transform:uppercase;white-space:nowrap}
+.stamp{display:inline-block;font-weight:900;font-size:120px;color:var(--red);border:12px solid var(--red);border-radius:24px;padding:10px 50px;transform:rotate(-4deg)}
+.chapn{font-family:M;font-weight:800;font-size:220px;color:var(--red);line-height:1}
+</style></head><body><div id="bg"></div><div id="prog"></div>
+<div id="hdr"><span class="brand">TECH EXPLIQUÉE · DOSSIER</span><span class="chapl" id="chapl"></span></div>
+<div id="stage"></div><div id="cap"></div>
+<script>
+const C={red:'var(--red)',green:'var(--green)',blue:'var(--blue)'};
+function R(i,rv,html){return `<div class="${i<rv?'':'hid'}">${html}</div>`}
+function build(s,rv){
+ const col=C[s.c]||'var(--blue)';
+ switch(s.k){
+ case 'hero': return `<div style="text-align:center"><div style="font-size:220px;line-height:1">${s.emo}</div><div class="title" style="margin-top:30px">${s.t}</div></div>`;
+ case 'chap': return `<div class="row"><div class="chapn">${s.n}</div><div class="title" style="text-align:left;font-size:110px">${s.t}</div></div>`;
+ case 'big': return `<div class="row"><div style="font-size:230px;line-height:1">${s.emo}</div><div class="card" style="padding:40px 70px;text-align:center;max-width:1300px"><div class="num" style="white-space:nowrap;font-size:${s.n.length>12?90:s.n.length>8?115:150}px;color:${col};line-height:1.05">${s.n}</div><div class="sub" style="margin-top:14px">${s.l}</div></div></div>`;
+ case 'bul': return `<div><div class="ttl">${s.t}</div>${s.items.map((x,i)=>R(i,rv,`<div class="card it">${x}</div>`)).join('')}</div>`;
+ case 'vs': { const box=(a,g)=>`<div class="card" style="padding:40px 50px;text-align:center;width:640px;${g?'border-color:var(--green)':''}"><div style="font-size:150px;line-height:1">${a[0]}</div><div style="font-weight:900;font-size:60px;margin-top:10px">${a[1]}</div><div class="sub" style="margin-top:8px">${a[2]}</div></div>`;
+   return `<div class="row">${R(0,rv,box(s.a,0))}${R(1,rv,`<div class="num" style="font-size:120px">${s.plus?'+':'≠'}</div>`)}${R(1,rv,box(s.b,1))}</div>`;}
+ case 'vs2': return `<div class="row">${R(0,rv,`<div class="card" style="padding:40px 70px;text-align:center"><div class="num" style="font-size:180px;color:var(--red)">${s.a[0]}</div><div class="sub">${s.a[1]}</div></div>`)}${R(1,rv,`<div class="num" style="font-size:110px">vs</div>`)}${R(1,rv,`<div class="card" style="padding:40px 70px;text-align:center"><div class="num" style="font-size:180px;color:var(--blue)">${s.b[0]}</div><div class="sub">${s.b[1]}</div></div>`)}</div>`;
+ case 'flow': return `<div class="row" style="gap:24px;flex-wrap:nowrap">${s.items.map((x,i)=>R(i,rv,`<div style="display:flex;align-items:center;gap:24px"><div class="card" style="padding:30px 26px;font-weight:900;font-size:40px;text-align:center;width:270px">${x.replace(' ','<br>')}</div>${i<s.items.length-1?'<div class="num" style="font-size:60px">→</div>':''}</div>`)).join('')}</div>`;
+ case 'math': return `<div style="text-align:center"><div class="card" style="display:inline-block;padding:40px 90px"><span class="num" style="font-size:150px">${s.a}</span> <span class="num" style="font-size:150px;color:${col}">${s.b}</span></div>${R(0,rv,`<div style="font-weight:900;font-size:80px;color:${col};margin-top:40px">${s.note}</div>`)}</div>`;
+ case 'tl': return `<div><div class="ttl" style="font-size:60px">${s.t}</div><div class="row" style="gap:36px">${s.rows.map((r,i)=>`<div class="card" style="padding:30px 40px;text-align:center;min-width:330px;${i==s.rows.length-1?'border-color:var(--red)':''}"><div class="num" style="font-size:64px;color:var(--blue)">${r[0]}</div><div style="font-weight:900;font-size:54px;margin-top:8px">${r[1]}</div></div>`).join('')}</div>${s.note?`<div class="sub" style="text-align:center;margin-top:40px;font-size:38px">${s.note}</div>`:''}</div>`;
+ case 'stamp': return `<div style="text-align:center"><div class="ttl">${s.t}</div>${R(0,rv,`<div class="stamp">${s.s}</div>`)}</div>`;
+ case 'cta': return `<div style="text-align:center"><div style="font-size:200px;line-height:1">🔔</div><div class="title" style="margin-top:30px">ABONNE-TOI<br><span>pour le prochain dossier</span></div><div class="sub" style="margin-top:30px">💬 Dis-moi le sujet en commentaire</div></div>`;
+ }}
+window.show=(s,rv,op,cap,chap,prog)=>{
+ const st=document.getElementById('stage');st.innerHTML=build(s,rv);st.style.opacity=op;st.style.transform=`translateY(${(1-op)*30}px)`;
+ document.getElementById('cap').innerHTML=cap?`<span>${cap}</span>`:'';
+ document.getElementById('chapl').textContent=chap||'';document.getElementById('prog').style.width=(prog*100)+'%';
+};
+</script></body></html>

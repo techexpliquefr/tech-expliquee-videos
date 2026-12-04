@@ -244,17 +244,783 @@ def scenes_usa(L, rtl):
  <div class="abs center" style="top:{1230 if not rtl else 1300}px">{A('stamp',0.65,inner=f'<span class="stamp" style="font-size:130px">{L["now"]}</span>')}</div>""")
     return s
 
+TX['onepw'] = {'fr': dict()}
+TX['iaweek'] = {'fr': dict()}
+KEYSVG = """<svg width="300" height="300" viewBox="0 0 300 300"><circle cx="150" cy="150" r="130" fill="#2F4FE0" stroke="#1B1B1B" stroke-width="14"/><circle cx="150" cy="150" r="70" fill="#FBF9F3" stroke="#1B1B1B" stroke-width="12"/><rect x="138" y="110" width="24" height="80" rx="10" fill="#1B1B1B"/></svg>"""
+def scenes_onepw(L, rtl):
+    s=[]
+    s.append(f"""
+ <div class="abs center" style="top:190px">{A('fade',-1,inner='<span class="chip red">LES PIRATAGES DE 2026 · ÉP. 3</span>')}</div>
+ <div class="abs center title" style="top:330px">{A('fade',-1,inner='MÊME LE <span>GESTIONNAIRE</span><br>DE MOTS DE PASSE<br>PIRATÉ !')}</div>
+ <div class="abs center" style="top:800px">{A('shake',-1,inner=KEYSVG)}</div>""")
+    s.append(f"""
+ <div class="abs center" style="top:220px">{A('pop',0,inner='<span style="display:inline-block;font-family:D;font-weight:900;font-size:130px;padding:10px 50px;border:12px solid #1B1B1B;border-radius:30px;box-shadow:16px 16px 0 #1B1B1B;background:#FBF9F3">1Password</span>')}</div>
+ <div class="abs center" style="top:520px">{A('pop',0.2,inner='<span class="chip red">19 NOVEMBRE</span>')}</div>
+ <div class="abs card" style="left:120px;right:120px;top:680px;padding:40px;text-align:center">{A('up',0.35,inner='<div style="font-family:M;font-size:84px">GitHub</div><div class="sub">compte d’un employé</div>')}{A('stamp',0.65,inner='<span class="stamp" style="font-size:80px;margin-top:20px">PIRATÉ</span>')}</div>""")
+    code=['git push origin main','+ steal(customers)','  .send(attacker)']
+    lines=''.join(A('type',0.3+i*0.12,dur=0.4,inner=c) for i,c in enumerate(code))
+    s.append(f"""
+ <div class="abs center title" style="top:200px;font-size:84px">{A('up',0,inner='CODE <span>MALVEILLANT</span><br>DANS LES SERVEURS')}</div>
+ <div class="abs card" style="left:80px;right:80px;top:520px;overflow:hidden"><div style="background:#1B1B1B;color:#FBF9F3;font-family:M;font-size:40px;padding:16px 30px">● ● ●  backend</div><div class="code" style="padding:30px 40px;font-size:50px">{lines}</div></div>
+ <div class="abs center" style="top:980px">{A('shake',0.7,inner=BUG)}</div>""")
+    s.append(f"""
+ <div class="abs center title" style="top:200px">{A('up',0,inner='<span>ASPIRÉS</span> :')}</div>
+ <div class="abs" style="left:110px;right:110px;top:400px">
+   {A('left',0.1,inner='<div class="card check row"><span class="ko">✗</span>Noms</div>')}
+   {A('left',0.3,inner='<div class="card check row"><span class="ko">✗</span>E-mails</div>')}
+   {A('left',0.5,inner='<div class="card check row"><span class="ko">✗</span>Identifiants de comptes</div>')}
+ </div>""")
+    s.append(f"""
+ <div class="abs center" style="top:220px">{A('pop',0,inner=LOCK.replace('width="200" height="230"','width="300" height="345"'))}</div>
+ <div class="abs center title" style="top:640px;font-size:84px">{A('up',0.15,inner='COFFRES & MOTS<br>DE PASSE : <i>INTACTS</i>')}</div>
+ <div class="abs center" style="top:1000px">{A('stamp',0.5,inner='<span class="stamp" style="border-color:#1FA971;color:#1FA971">OUF !</span>')}</div>""")
+    s.append(f"""
+ <div class="abs center" style="top:210px">{A('pop',0,inner='<span class="chip red">ATTENTION</span>')}</div>
+ <div class="abs center title" style="top:360px;font-size:88px">{A('up',0.05,inner='MÉFIE-TOI DES<br><span>FAUX E-MAILS</span><br>« 1PASSWORD »')}</div>
+ <div class="abs center" style="top:900px">{A('pulse',0.55,inner='<span class="chip blue" style="font-size:54px;padding:22px 44px">▶ ABONNE-TOI POUR LA SUITE</span>')}</div>""")
+    return s
+
+def scenes_iaweek(L, rtl):
+    def item(n,head,sub,ic):
+        return f"""
+ <div class="abs center" style="top:190px">{A('pop',0,inner=f'<span style="display:inline-flex;width:170px;height:170px;border-radius:50%;background:#E5484D;color:#fff;border:10px solid #1B1B1B;align-items:center;justify-content:center;font-family:D;font-weight:900;font-size:110px">{n}</span>')}</div>
+ <div class="abs center" style="top:430px">{A('pop',0.1,inner=ic)}</div>
+ <div class="abs center title" style="top:{780}px;font-size:86px">{A('up',0.2,inner=head)}</div>
+ <div class="abs center" style="top:1080px;padding:0 90px">{A('up',0.4,inner=f'<div class="sub">{sub}</div>')}</div>"""
+    s=[]
+    s.append(f"""
+ <div class="abs center" style="top:220px">{A('fade',-1,inner=CPU)}</div>
+ <div class="abs center title" style="top:560px;font-size:120px">{A('fade',-1,inner="L'IA<br><span>CETTE SEMAINE</span>")}</div>
+ <div class="abs center" style="top:900px">{A('fade',-1,inner='<span class="chip yel" style="font-size:60px">EN 30 SECONDES ⏱</span>')}</div>""")
+    s.append(item(1,"ANTHROPIC <span>REPOUSSE</span><br>SON PROCHAIN MODÈLE","+6 semaines minimum, pour la sécurité",gauge().replace('width="600" height="360"','width="500" height="300"')))
+    s.append(item(2,"RUMEUR <span>DÉMENTIE</span>","Le chiffrement actuel n'a pas été cassé",LOCK.replace('width="200" height="230"','width="230" height="265"')))
+    sat='<svg width="340" height="260" viewBox="0 0 340 260"><rect x="120" y="80" width="100" height="100" rx="14" fill="#FBF9F3" stroke="#1B1B1B" stroke-width="12"/><rect x="10" y="100" width="100" height="60" fill="#2F4FE0" stroke="#1B1B1B" stroke-width="10"/><rect x="230" y="100" width="100" height="60" fill="#2F4FE0" stroke="#1B1B1B" stroke-width="10"/><text x="170" y="145" text-anchor="middle" font-family="M" font-weight="800" font-size="40" fill="#E5484D">AI</text><circle cx="290" cy="30" r="10" fill="#FFD23F"/><circle cx="40" cy="230" r="7" fill="#FFD23F"/></svg>'
+    s.append(item(3,"NVIDIA & SPACEX :<br>L'IA <span>DANS L'ESPACE</span>","Des serveurs d'IA en orbite",sat))
+    s.append(item(4,"AMAZON SORT <span>ERGO</span>","Un nouveau modèle ouvert pour coder",'<div class="card code" style="display:inline-block;padding:40px 60px;font-size:70px">&lt;/&gt;</div>'))
+    s.append(f"""
+ <div class="abs center title" style="top:260px">{A('up',0,inner='LAQUELLE TE<br><span>CHOQUE</span> LE PLUS ?')}</div>
+ <div class="abs center" style="top:700px">{A('pop',0.3,inner='<span class="chip" style="font-size:56px">1 · 2 · 3 · 4 ?</span>')}</div>
+ <div class="abs center" style="top:900px">{A('pulse',0.55,inner='<span class="chip blue" style="font-size:52px;padding:22px 44px">💬 RÉPONDS EN COMMENTAIRE</span>')}</div>""")
+    return s
+
+TX['bel0'] = {'fr': dict()}
+def scenes_bel0(L, rtl):
+    s=[]
+    eye='<svg width="260" height="170" viewBox="0 0 260 170"><path d="M10 85 Q130 -20 250 85 Q130 190 10 85 Z" fill="#FBF9F3" stroke="#1B1B1B" stroke-width="12"/><circle cx="130" cy="85" r="42" fill="#2F4FE0" stroke="#1B1B1B" stroke-width="10"/><circle cx="130" cy="85" r="16" fill="#1B1B1B"/></svg>'
+    noeye=eye.replace('</svg>','<path d="M25 160 L235 10" stroke="#E5484D" stroke-width="22" stroke-linecap="round"/></svg>')
+    s.append(f"""
+ <div class="abs center" style="top:190px">{A('fade',-1,inner='<span class="chip blue">IA · VIE PRIVÉE</span>')}</div>
+ <div class="abs center title" style="top:330px">{A('fade',-1,inner="CETTE IA NE PEUT<br>PAS <span>LIRE</span> TA<br>QUESTION")}</div>
+ <div class="abs center" style="top:820px">{A('fade',-1,inner=noeye)}</div>""")
+    s.append(f"""
+ <div class="abs center" style="top:230px">{A('pop',0,inner='<span style="display:inline-block;font-family:D;font-weight:900;font-size:180px;padding:10px 60px;border:12px solid #1B1B1B;border-radius:34px;box-shadow:16px 16px 0 #1B1B1B;background:#FFD23F;transform:rotate(-3deg)">Bel-0</span>')}</div>
+ <div class="abs center" style="top:600px">{A('pop',0.25,inner='<span class="chip">BELFORT · BELGIQUE 🇧🇪</span>')}</div>
+ <div class="abs card" style="left:110px;right:110px;top:780px;padding:34px;text-align:center">{A('up',0.45,inner='<div class="sub">issue du labo qui a créé le chiffrement</div><div class="num" style="font-size:120px;color:#2F4FE0">AES</div>')}</div>""")
+    phone='<svg width="170" height="280" viewBox="0 0 170 280"><rect x="10" y="10" width="150" height="260" rx="28" fill="#FBF9F3" stroke="#1B1B1B" stroke-width="12"/><rect x="35" y="60" width="100" height="26" rx="10" fill="#2F4FE0"/><rect x="35" y="100" width="70" height="26" rx="10" fill="#D3CBB6"/></svg>'
+    s.append(f"""
+ <div class="abs center title" style="top:200px;font-size:84px">{A('up',0,inner='CHIFFRÉE <span>AVANT</span><br>DE PARTIR')}</div>
+ <div class="abs" style="left:80px;right:80px;top:470px;display:flex;align-items:center;justify-content:space-between;direction:ltr">
+   {A('pop',0.1,inner=phone)}
+   {A('pop',0.3,inner='<svg width="150" height="100"><path d="M10 50 H120 M90 15 L130 50 L90 85" fill="none" stroke="#1B1B1B" stroke-width="16" stroke-linecap="round" stroke-linejoin="round"/></svg>')}
+   {A('pop',0.45,inner=CPU.replace('width="260" height="260"','width="230" height="230"'))}
+ </div>
+ <div class="abs card" style="left:110px;right:110px;top:830px;padding:30px;text-align:center;direction:ltr">{A('type',0.35,dur=1.2,cls='num',style='font-size:58px;color:#E5484D;display:block',inner='x9#fQ@2!kZ&7pL%')}</div>""")
+    s.append(f"""
+ <div class="abs center" style="top:230px">{A('pop',0,inner=noeye)}</div>
+ <div class="abs center title" style="top:480px;font-size:88px">{A('up',0.1,inner='LE SERVEUR<br>NE VOIT <span>RIEN</span>')}</div>
+ <div class="abs center" style="top:820px">{A('pop',0.5,inner=KEYSVG.replace('width="300" height="300"','width="180" height="180"'))}</div>
+ <div class="abs center" style="top:1030px">{A('up',0.55,inner='<span class="chip blue">TOI SEUL AS LA CLÉ</span>')}</div>""")
+    s.append(f"""
+ <div class="abs center" style="top:200px">{A('pop',0,inner='<span class="chip red">LA LIMITE</span>')}</div>
+ <div class="abs center" style="top:360px">{A('pop',0.1,inner=gauge().replace('width="600" height="360"','width="520" height="312"').replace('data-r0="75" data-r1="-70"','data-r0="-80" data-r1="-62"'))}</div>
+ <div class="abs center" style="top:730px">{A('up',0.25,inner='<div class="num" style="font-size:110px">≈ 2 tokens/s</div>')}</div>
+ <div class="abs center" style="top:930px">{A('stamp',0.6,inner='<span class="stamp" style="font-size:90px">PROTOTYPE</span>')}</div>""")
+    s.append(f"""
+ <div class="abs center title" style="top:200px;font-size:86px">{A('up',0,inner='DEMAIN : TES DONNÉES<br>SENSIBLES, <span>ILLISIBLES</span>')}</div>
+ <div class="abs" style="left:110px;right:110px;top:520px">
+   {A('left',0.15,inner='<div class="card check row"><span class="ok">✓</span>Dossiers médicaux</div>')}
+   {A('left',0.3,inner='<div class="card check row"><span class="ok">✓</span>Code source</div>')}
+   {A('left',0.45,inner='<div class="card check row"><span class="ok">✓</span>Contrats</div>')}
+ </div>
+ <div class="abs center" style="top:1120px">{A('pulse',0.65,inner='<span class="chip blue" style="font-size:52px;padding:20px 40px">▶ ABONNE-TOI</span>')}</div>""")
+    return s
+
+TX['godf'] = {'fr': dict()}
+def phone_svg(inner, w=300, h=520):
+    return f'<svg width="{w}" height="{h}" viewBox="0 0 300 520"><rect x="10" y="10" width="280" height="500" rx="40" fill="#FBF9F3" stroke="#1B1B1B" stroke-width="14"/><rect x="110" y="28" width="80" height="14" rx="7" fill="#1B1B1B"/>{inner}</svg>'
+def scenes_godf(L, rtl):
+    s=[]
+    sms=''.join(f'<rect x="{40 if i%2==0 else 90}" y="{80+i*80}" width="170" height="56" rx="20" fill="{"#D3CBB6" if i%2==0 else "#2F4FE0"}"/>' for i in range(4))+'<text x="150" y="450" text-anchor="middle" font-family="D" font-weight="900" font-size="90" fill="#E5484D">DH ?</text>'
+    s.append(f"""
+ <div class="abs center" style="top:190px">{A('fade',-1,inner='<span class="chip red">LES PIRATAGES DE 2026 · ÉP. 4</span>')}</div>
+ <div class="abs center title" style="top:330px">{A('fade',-1,inner='CE VIRUS LIT<br>TES <span>SMS</span> !')}</div>
+ <div class="abs center" style="top:640px">{A('shake',-1,inner=phone_svg(sms,260,450))}</div>""")
+    st=lambda n,l,at: A('pop',at,inner=f'<div class="card" style="padding:26px 10px;text-align:center"><div class="num" style="font-size:96px;color:#E5484D">{n}</div><div class="sub" style="font-size:44px">{l}</div></div>')
+    s.append(f"""
+ <div class="abs center" style="top:210px">{A('pop',0,inner='<span style="display:inline-block;font-family:D;font-weight:900;font-size:110px;padding:10px 44px;border:12px solid #1B1B1B;border-radius:30px;box-shadow:16px 16px 0 #1B1B1B;background:#1B1B1B;color:#FBF9F3">Godfather Tech</span>')}</div>
+ <div class="abs center" style="top:480px">{A('pop',0.2,inner='<span class="chip blue">VENDU SUR TELEGRAM</span>')}</div>
+ <div class="abs" style="left:80px;right:80px;top:650px;display:grid;grid-template-columns:1fr 1fr 1fr;gap:28px">{st('182','banques',0.4)}{st('56','pays',0.55)}{st('38','applis crypto',0.7)}</div>""")
+    bank='<rect x="40" y="80" width="220" height="60" rx="14" fill="#2F4FE0"/><text x="150" y="122" text-anchor="middle" font-family="D" font-weight="900" font-size="34" fill="#fff">MA BANQUE</text>'
+    s.append(f"""
+ <div class="abs center title" style="top:200px;font-size:86px">{A('up',0,inner='UN <span>FAUX ÉCRAN</span><br>PAR-DESSUS')}</div>
+ <div class="abs center" style="top:470px;position:absolute">{A('pop',0.1,inner=phone_svg(bank,300,520))}</div>
+ <div class="abs center" style="top:640px">{A('up',0.35,inner='<div class="card" style="display:inline-block;width:330px;padding:24px;border-color:#E5484D;text-align:left"><div style="font-size:40px;font-weight:900">Connexion</div><div style="height:44px;border:5px solid #1B1B1B;border-radius:10px;margin-top:14px"></div><div style="height:44px;border:5px solid #1B1B1B;border-radius:10px;margin-top:12px"></div></div>')}</div>
+ <div class="abs center" style="top:1030px">{A('stamp',0.6,inner='<span class="stamp" style="font-size:62px">IDENTIFIANTS VOLÉS</span>')}</div>""")
+    bars=''.join(f'<div style="display:flex;align-items:center;gap:20px;margin:18px 0"><div style="width:120px;font-size:44px;font-weight:900">#{i+1}</div><div style="flex:1;height:54px;border:6px solid #1B1B1B;border-radius:14px;overflow:hidden"><div class="a" data-a="bar" data-w="{w}" data-at="{0.3+i*0.1}" style="height:100%;background:{c}"></div></div></div>' for i,(w,c) in enumerate([(95,'#E5484D'),(70,'#FFD23F'),(40,'#2F4FE0')]))
+    s.append(f"""
+ <div class="abs center" style="top:200px">{A('pop',0,inner=CPU.replace('width="260" height="260"','width="200" height="200"'))}</div>
+ <div class="abs center title" style="top:440px;font-size:84px">{A('up',0.1,inner="L'IA ESTIME<br>TA <span>FORTUNE</span>")}</div>
+ <div class="abs card" style="left:110px;right:110px;top:720px;padding:20px 40px">{bars}</div>""")
+    s.append(f"""
+ <div class="abs" style="left:80px;right:80px;top:250px;display:flex;gap:40px">
+   <div style="flex:1">{A('pop',0.05,inner='<div class="card" style="padding:40px 10px;text-align:center"><div style="font-size:150px">🏦</div><div class="sub">Banques</div><div class="row" style="justify-content:center;margin-top:16px"><span class="ok">✓</span><span class="sub" style="color:#1FA971">pas piratées</span></div></div>')}</div>
+   <div style="flex:1">{A('pop',0.3,inner='<div class="card" style="padding:40px 10px;text-align:center;border-color:#E5484D"><div style="font-size:150px">📱</div><div class="sub">Ton téléphone</div><div class="row" style="justify-content:center;margin-top:16px"><span class="ko">✗</span><span class="sub" style="color:#E5484D">la cible</span></div></div>')}</div>
+ </div>""")
+    s.append(f"""
+ <div class="abs center title" style="top:200px">{A('up',0,inner='LE <span>RÉFLEXE</span>')}</div>
+ <div class="abs" style="left:100px;right:100px;top:420px">
+   {A('left',0.15,inner='<div class="card check row"><span class="ko">✗</span>Appli hors Play Store</div>')}
+   {A('left',0.4,inner='<div class="card check row"><span class="ko">✗</span>Accès à tes SMS</div>')}
+ </div>
+ <div class="abs center" style="top:900px">{A('pulse',0.7,inner='<span class="chip blue" style="font-size:52px;padding:20px 40px">▶ ABONNE-TOI</span>')}</div>""")
+    return s
+
+TX['rumeur'] = {'fr': dict()}
+def scenes_rumeur(L, rtl):
+    s=[]
+    s.append(f"""
+ <div class="abs center" style="top:190px">{A('fade',-1,inner='<span class="chip red">IA · FAKE NEWS</span>')}</div>
+ <div class="abs center title" style="top:330px">{A('fade',-1,inner="L'IA N'A PAS<br>CASSÉ <span>INTERNET</span>")}</div>
+ <div class="abs center" style="top:720px">{A('fade',-1,inner=LOCK.replace('width="200" height="230"','width="260" height="300"'))}</div>
+ <div class="abs center" style="top:900px">{A('stamp',0.35,inner='<span class="stamp" style="font-size:110px">FAUX</span>')}</div>""")
+    s.append(f"""
+ <div class="abs center" style="top:200px">{A('pop',0,inner='<span class="chip red">RUMEUR DU WEEK-END</span>')}</div>
+ <div class="abs card" style="left:100px;right:100px;top:380px;padding:40px;text-align:left">{A('up',0.1,inner='<div class="sub" style="color:#6b6b6b">📱 Réseaux sociaux</div><div style="font-family:D;font-weight:900;font-size:64px;margin-top:16px">« Un labo d’IA aurait cassé RSA-2048 » 😱</div>')}</div>
+ <div class="abs center" style="top:820px">{A('pop',0.45,inner='<span class="chip yel" style="font-size:54px">🏦 Le chiffrement de ta banque</span>')}</div>
+ <div class="abs center" style="top:1010px">{A('up',0.7,inner='<span class="chip blue" style="font-size:52px">Même Elon Musk la relaie</span>')}</div>""")
+    col=lambda t,sub,ic,cl,at: A('pop',at,inner=f'<div class="card" style="padding:34px 10px;text-align:center;{cl}"><div style="font-size:110px">{ic}</div><div style="font-family:D;font-weight:900;font-size:54px">{t}</div><div class="sub" style="font-size:40px;margin-top:10px">{sub}</div></div>')
+    s.append(f"""
+ <div class="abs center title" style="top:200px;font-size:92px">{A('up',0,inner='ANTHROPIC<br><span>RÉPOND</span>')}</div>
+ <div class="abs" style="left:80px;right:80px;top:520px;display:flex;gap:36px">
+   <div style="flex:1">{col('RSA','aujourd’hui<br><b style="color:#1FA971">✓ intact</b>','🔒','',0.2)}</div>
+   <div style="flex:1">{col('POST-QUANTIQUE','celui de demain<br><b style="color:#E5484D">⚠ attaque théorique</b>','🔮','border-color:#E5484D',0.5)}</div>
+ </div>""")
+    s.append(f"""
+ <div class="abs center title" style="top:200px;font-size:88px">{A('up',0,inner='LE <span>HIC</span>')}</div>
+ <div class="abs center" style="top:400px">{A('pop',0.1,inner='<div style="font-size:230px;line-height:1">⚛️</div>')}</div>
+ <div class="abs center" style="top:700px">{A('up',0.25,inner='<div class="card" style="display:inline-block;padding:26px 44px;font-family:D;font-weight:900;font-size:58px">Ordinateur quantique <span style="color:#E5484D">GÉANT</span></div>')}</div>
+ <div class="abs center" style="top:960px">{A('stamp',0.6,inner='<span class="stamp" style="font-size:80px">« GALACTIQUE »</span>')}</div>""")
+    s.append(f"""
+ <div class="abs center title" style="top:200px;font-size:86px">{A('up',0,inner="RIEN N'EST<br><span>CASSÉ</span> AUJOURD'HUI")}</div>
+ <div class="abs" style="left:120px;right:120px;top:540px">
+   {A('left',0.15,inner='<div class="card check row"><span class="ok">✓</span>RSA</div>')}
+   {A('left',0.3,inner='<div class="card check row"><span class="ok">✓</span>AES</div>')}
+   {A('left',0.45,inner='<div class="card check row"><span class="ok">✓</span>Ta banque</div>')}
+ </div>""")
+    s.append(f"""
+ <div class="abs center" style="top:220px">{A('pop',0,inner=CPU.replace('width="260" height="260"','width="220" height="220"'))}</div>
+ <div class="abs center title" style="top:500px;font-size:84px">{A('up',0.1,inner="MAIS L'IA TROUVE<br>DES FAILLES DE PLUS<br>EN PLUS <span>VITE</span>")}</div>
+ <div class="abs center" style="top:960px">{A('pulse',0.5,inner='<span class="chip blue" style="font-size:52px;padding:20px 40px">▶ ABONNE-TOI</span>')}</div>""")
+    return s
+
+TX['ergo'] = {'fr': dict()}
+def scenes_ergo(L, rtl):
+    s=[]
+    card=lambda t,bg,fg: f'<div class="card" style="padding:40px 20px;text-align:center;background:{bg};color:{fg}"><div style="font-family:D;font-weight:900;font-size:76px">{t}</div></div>'
+    s.append(f"""
+ <div class="abs center" style="top:190px">{A('fade',-1,inner='<span class="chip blue">IA · ACTU</span>')}</div>
+ <div class="abs center title" style="top:330px">{A('fade',-1,inner="AMAZON DÉFIE<br><span>CLAUDE</span> !")}</div>
+ <div class="abs" style="left:90px;right:90px;top:720px;display:flex;align-items:center;gap:30px">
+   <div style="flex:1">{A('fade',-1,inner=card('AMAZON','#FFD23F','#1B1B1B'))}</div>
+   <div>{A('pulse',-1,inner='<span class="num" style="font-size:100px;color:#E5484D">VS</span>')}</div>
+   <div style="flex:1">{A('fade',-1,inner=card('CLAUDE','#FBF9F3','#1B1B1B'))}</div>
+ </div>
+ <div class="abs center" style="top:1010px">{A('stamp',0.4,inner='<span class="stamp" style="font-size:72px">EN LIBRE ACCÈS</span>')}</div>""")
+    s.append(f"""
+ <div class="abs center" style="top:220px">{A('pop',0,inner='<span style="display:inline-block;font-family:D;font-weight:900;font-size:200px;padding:10px 70px;border:12px solid #1B1B1B;border-radius:34px;box-shadow:16px 16px 0 #1B1B1B;background:#FFD23F;transform:rotate(-3deg)">Ergo</span>')}</div>
+ <div class="abs center" style="top:620px">{A('pop',0.2,inner='<div class="card code" style="display:inline-block;padding:30px 60px;font-size:80px">&lt;/&gt; CODE</div>')}</div>
+ <div class="abs card" style="left:110px;right:110px;top:860px;padding:30px;text-align:center">{A('up',0.4,inner='<div class="num" style="font-size:120px;color:#2F4FE0">1 100 Mds</div><div class="sub">de paramètres</div>')}</div>""")
+    dl='<svg width="200" height="200" viewBox="0 0 200 200"><path d="M100 20 V130 M55 90 L100 135 L145 90" fill="none" stroke="#1B1B1B" stroke-width="22" stroke-linecap="round" stroke-linejoin="round"/><rect x="25" y="160" width="150" height="24" rx="10" fill="#2F4FE0"/></svg>'
+    s.append(f"""
+ <div class="abs center title" style="top:200px;font-size:86px">{A('up',0,inner='TOUT LE <span>MODÈLE</span><br>EST PUBLIÉ')}</div>
+ <div class="abs center" style="top:460px">{A('pop',0.15,inner=dl)}</div>
+ <div class="abs" style="left:110px;right:110px;top:720px">
+   {A('left',0.3,inner='<div class="card check row"><span class="ok">✓</span>Téléchargeable</div>')}
+   {A('left',0.5,inner='<div class="card check row"><span class="ok">✓</span>Sur tes serveurs</div>')}
+   {A('left',0.7,inner='<div class="card check row"><span class="ok">✓</span>Modifiable</div>')}
+ </div>""")
+    def bars(rows,at0):
+        out=''
+        for i,(n,v,c) in enumerate(rows):
+            out+=f'<div style="margin:26px 0"><div style="display:flex;justify-content:space-between;font-family:D;font-weight:900;font-size:50px"><span>{n}</span><span>{v}</span></div><div style="height:64px;border:6px solid #1B1B1B;border-radius:16px;overflow:hidden;margin-top:10px"><div class="a" data-a="bar" data-w="{v}" data-at="{at0+i*0.12}" style="height:100%;background:{c}"></div></div></div>'
+        return out
+    s.append(f"""
+ <div class="abs center" style="top:200px">{A('pop',0,inner='<span class="chip">TEST DE CODE · DeepSWE</span>')}</div>
+ <div class="abs card" style="left:90px;right:90px;top:380px;padding:30px 50px">{bars([('Ergo',74.2,'#FFD23F'),('Claude Opus 5.5',71.3,'#2F4FE0')],0.15)}</div>
+ <div class="abs center" style="top:900px">{A('stamp',0.6,inner='<span class="stamp" style="font-size:80px;color:#1FA971;border-color:#1FA971">ERGO DEVANT</span>')}</div>""")
+    s.append(f"""
+ <div class="abs center" style="top:190px">{A('pop',0,inner='<span class="chip red">⚠ CHIFFRES D’AMAZON</span>')}</div>
+ <div class="abs card" style="left:90px;right:90px;top:360px;padding:20px 50px">{bars([('Kimi K3.1 Pro 🇨🇳',77.9,'#E5484D'),('Ergo',74.2,'#FFD23F'),('Claude Opus 5.5',71.3,'#2F4FE0')],0.3)}</div>
+ <div class="abs center" style="top:1010px">{A('up',0.7,inner='<span class="chip blue" style="font-size:52px">Un modèle chinois fait mieux</span>')}</div>""")
+    s.append(f"""
+ <div class="abs center title" style="top:260px;font-size:88px">{A('up',0,inner="LA GUERRE DE<br>L'IA <span>OUVERTE</span><br>EST LANCÉE")}</div>
+ <div class="abs center" style="top:760px">{A('pop',0.3,inner='<div style="font-size:200px;line-height:1">⚔️</div>')}</div>
+ <div class="abs center" style="top:1030px">{A('pulse',0.5,inner='<span class="chip blue" style="font-size:52px;padding:20px 40px">▶ ABONNE-TOI</span>')}</div>""")
+    return s
+
+TX['ergo2'] = {'fr': dict()}
+def scenes_ergo2(L, rtl):
+    b=scenes_ergo(L, rtl)
+    lock='<div style="font-size:120px;line-height:1">🔒</div>'
+    s4=f"""
+ <div class="abs center title" style="top:200px;font-size:86px">{A('up',0,inner="L'INVERSE DE<br><span>CLAUDE</span> &amp; CHATGPT")}</div>
+ <div class="abs" style="left:80px;right:80px;top:560px;display:flex;gap:36px">
+   <div style="flex:1">{A('pop',0.2,inner='<div class="card" style="padding:34px 10px;text-align:center"><div style="font-size:120px">🏢</div><div style="font-family:D;font-weight:900;font-size:50px">Claude, ChatGPT</div><div class="sub" style="font-size:40px;margin-top:10px;color:#E5484D">chez l’entreprise</div></div>')}</div>
+   <div style="flex:1">{A('pop',0.5,inner='<div class="card" style="padding:34px 10px;text-align:center;border-color:#1FA971"><div style="font-size:120px">🏠</div><div style="font-family:D;font-weight:900;font-size:50px">Ergo</div><div class="sub" style="font-size:40px;margin-top:10px;color:#1FA971">chez toi</div></div>')}</div>
+ </div>"""
+    s5=f"""
+ <div class="abs center title" style="top:200px;font-size:86px">{A('up',0,inner='RAPIDE ET <span>PAS CHER</span>')}</div>
+ <div class="abs card" style="left:110px;right:110px;top:440px;padding:30px;text-align:center">{A('pop',0.15,inner='<div style="font-size:90px">⚡</div><div class="num" style="font-size:110px;color:#2F4FE0">400+</div><div class="sub">tokens par seconde</div>')}</div>
+ <div class="abs card" style="left:110px;right:110px;top:910px;padding:30px;text-align:center">{A('pop',0.55,inner='<div class="num" style="font-size:110px;color:#1FA971">1 $</div><div class="sub">le million de tokens (entrée)</div>')}</div>"""
+    last=b[5].replace("EST LANCÉE","EST LANCÉE").replace('▶ ABONNE-TOI','💬 TOI, LEQUEL ? · ▶ ABONNE-TOI').replace('font-size:52px;padding:20px 40px','font-size:44px;padding:20px 34px')
+    return b[:3]+[s4,s5]+b[3:5]+[last]
+
+TX['bred'] = {'fr': dict()}
+TX['pony'] = {'fr': dict()}
+def emo(e,size=200): return f'<div style="font-size:{size}px;line-height:1">{e}</div>'
+def cta(chip):
+    return f"""
+ <div class="abs center" style="top:240px">{A('pop',0,inner=f'<span class="chip red" style="font-size:52px">{chip}</span>')}</div>
+ <div class="abs center title" style="top:420px;font-size:92px">{A('up',0.1,inner="NE RATE PAS<br>LA <span>SUITE</span>")}</div>
+ <div class="abs center" style="top:720px">{A('pop',0.3,inner=emo('🔔',190))}</div>
+ <div class="abs center" style="top:1000px">{A('pulse',0.45,inner='<span class="chip blue" style="font-size:56px;padding:22px 44px">▶ ABONNE-TOI</span>')}</div>"""
+def scenes_bred(L, rtl):
+    s=[]
+    s.append(f"""
+ <div class="abs center" style="top:190px">{A('fade',-1,inner='<span class="chip red">LES PIRATAGES DE 2026 · ÉP. 6</span>')}</div>
+ <div class="abs center title" style="top:330px">{A('fade',-1,inner="UNE BANQUE<br>FRANÇAISE <span>PIRATÉE</span>")}</div>
+ <div class="abs center" style="top:690px">{A('fade',-1,inner=emo('🏦',260))}</div>
+ <div class="abs center" style="top:1010px">{A('stamp',0.35,inner='<span class="stamp" style="font-size:72px">FUITE DE DONNÉES</span>')}</div>""")
+    s.append(f"""
+ <div class="abs center" style="top:220px">{A('pop',0,inner='<span style="display:inline-block;font-family:D;font-weight:900;font-size:130px;padding:10px 60px;border:12px solid #1B1B1B;border-radius:30px;box-shadow:16px 16px 0 #1B1B1B;background:#2F4FE0;color:#FBF9F3">BRED</span>')}</div>
+ <div class="abs center" style="top:500px">{A('up',0.15,inner='<div class="sub" style="font-size:52px">groupe Banque Populaire</div>')}</div>
+ <div class="abs center" style="top:640px">{A('pop',0.35,inner='<span class="chip yel" style="font-size:56px">📅 Mardi 1er décembre</span>')}</div>
+ <div class="abs center" style="top:820px">{A('shake',0.55,inner=emo('💻⚠️',170))}</div>""")
+    off='<rect x="40" y="150" width="220" height="220" rx="30" fill="#E5484D"/><text x="150" y="285" text-anchor="middle" font-family="D" font-weight="900" font-size="130" fill="#FBF9F3">✕</text><text x="150" y="440" text-anchor="middle" font-family="D" font-weight="900" font-size="34" fill="#1B1B1B">INDISPONIBLE</text>'
+    s.append(f"""
+ <div class="abs center title" style="top:190px;font-size:90px">{A('up',0,inner='LA BANQUE<br><span>COUPE TOUT</span>')}</div>
+ <div class="abs" style="left:110px;top:470px">{A('pop',0.15,inner=phone_svg(off,280,485))}</div>
+ <div class="abs" style="left:450px;right:80px;top:560px">
+   {A('left',0.35,inner='<div class="card check row"><span class="ko">✕</span>Appli</div>')}
+   {A('left',0.55,inner='<div class="card check row"><span class="ko">✕</span>Banque en ligne</div>')}
+ </div>""")
+    s.append(f"""
+ <div class="abs center" style="top:210px">{A('pop',0,inner='<span class="chip red">LE LENDEMAIN : FUITE CONFIRMÉE</span>')}</div>
+ <div class="abs card" style="left:150px;right:150px;top:420px;padding:40px;text-align:center">{A('pop',0.2,inner='<div class="num" style="font-size:200px;color:#E5484D">&lt; 3 %</div><div class="sub" style="font-size:56px">des clients touchés</div>')}</div>""")
+    s.append(f"""
+ <div class="abs card" style="left:150px;right:150px;top:230px;padding:30px;text-align:center">{A('pop',0,inner='<div class="num" style="font-size:120px;color:#2F4FE0">1,7 M</div><div class="sub">clients revendiqués</div>')}</div>
+ <div class="abs center" style="top:580px">{A('pop',0.3,inner=emo('⬇️',120))}</div>
+ <div class="abs card" style="left:150px;right:150px;top:760px;padding:30px;text-align:center">{A('pop',0.5,inner='<div class="num" style="font-size:120px;color:#E5484D">≈ 50 000</div><div class="sub">personnes, au maximum (estimation)</div>')}</div>""")
+    s.append(f"""
+ <div class="abs center title" style="top:230px;font-size:90px">{A('up',0,inner='BONNE<br><span style="color:#1FA971">NOUVELLE</span>')}</div>
+ <div class="abs card" style="left:120px;right:120px;top:560px;padding:40px;text-align:center;border-color:#1FA971">{A('pop',0.25,inner='<div class="num" style="font-size:170px;color:#1FA971">0</div><div class="sub" style="font-size:50px">transaction frauduleuse détectée</div><div class="sub" style="font-size:40px;margin-top:10px;color:#6b6b6b">pour l’instant</div>')}</div>""")
+    sms='<rect x="35" y="110" width="230" height="200" rx="24" fill="#D3CBB6"/><text x="55" y="160" font-family="D" font-weight="900" font-size="30" fill="#1B1B1B">Ta banque :</text><text x="55" y="205" font-family="D" font-size="28" fill="#1B1B1B">compte bloqué,</text><text x="55" y="245" font-family="D" font-size="28" fill="#1B1B1B">clique ici 👉</text><text x="150" y="430" text-anchor="middle" font-family="D" font-weight="900" font-size="90" fill="#E5484D">FAUX</text>'
+    s.append(f"""
+ <div class="abs center title" style="top:180px;font-size:84px">{A('up',0,inner='LE VRAI <span>DANGER</span>')}</div>
+ <div class="abs" style="left:90px;top:360px">{A('shake',0.1,inner=phone_svg(sms,260,450))}</div>
+ <div class="abs" style="left:400px;right:60px;top:380px">
+   {A('left',0.35,inner='<div class="card check row" style="font-size:40px"><span class="ko">✕</span>Jamais tes codes</div>')}
+   {A('left',0.55,inner='<div class="card check row" style="font-size:40px"><span class="ok">✓</span>Raccroche</div>')}
+   {A('left',0.75,inner='<div class="card check row" style="font-size:40px"><span class="ok">✓</span>Rappelle ton conseiller</div>')}
+ </div>""")
+    s.append(cta('LES PIRATAGES DE 2026 · ÉP. 6'))
+    return s
+def scenes_pony(L, rtl):
+    s=[]
+    s.append(f"""
+ <div class="abs center" style="top:190px">{A('fade',-1,inner='<span class="chip red">LES PIRATAGES DE 2026 · ÉP. 7</span>')}</div>
+ <div class="abs center title" style="top:330px">{A('fade',-1,inner="CE PLUGIN IA<br>VOLE TES <span>MOTS DE PASSE</span>")}</div>
+ <div class="abs center" style="top:760px">{A('fade',-1,inner=emo('🧩🔑',220))}</div>
+ <div class="abs center" style="top:1050px">{A('stamp',0.35,inner='<span class="stamp" style="font-size:80px">PIÈGE</span>')}</div>""")
+    s.append(f"""
+ <div class="abs center" style="top:220px">{A('pop',0,inner='<div class="card code" style="display:inline-block;padding:30px 60px;font-size:80px">&gt;_ Claude Code</div>')}</div>
+ <div class="abs center" style="top:480px">{A('up',0.15,inner='<div class="sub" style="font-size:50px">l’assistant de code d’Anthropic</div>')}</div>
+ <div class="abs" style="left:110px;right:110px;top:640px;display:flex;gap:40px;align-items:center;justify-content:center">
+   {A('pop',0.35,inner='<div class="card" style="padding:30px;text-align:center">'+emo('🧩',130)+'<div class="sub">original</div></div>')}
+   {A('pop',0.5,inner='<span class="num" style="font-size:90px">→</span>')}
+   {A('pop',0.65,inner='<div class="card" style="padding:30px;text-align:center;border-color:#E5484D">'+emo('🧩',130)+'<div class="sub" style="color:#E5484D">copie piégée</div></div>')}
+ </div>""")
+    s.append(f"""
+ <div class="abs center" style="top:220px">{A('pop',0,inner='<span class="chip">GitHub</span>')}</div>
+ <div class="abs card" style="left:120px;right:120px;top:380px;padding:30px 40px">{A('up',0.1,inner='<div class="code" style="font-size:46px">skill-<b>improved</b> ✨</div><div class="sub" style="font-size:40px;margin-top:10px">« version améliorée »</div>')}</div>
+ <div class="abs center" style="top:690px">{A('pop',0.35,inner='<span class="chip blue" style="font-size:52px">✓ Marche parfaitement</span>')}</div>
+ <div class="abs center" style="top:860px">{A('stamp',0.6,inner='<span class="stamp" style="font-size:72px">… MAIS PIÉGÉ</span>')}</div>""")
+    s.append(f"""
+ <div class="abs card" style="left:150px;right:150px;top:300px;padding:40px;text-align:center">{A('pop',0,inner='<div class="num" style="font-size:200px;color:#E5484D">487</div><div class="sub" style="font-size:56px">dépôts piégés</div>')}</div>
+ <div class="abs center" style="top:800px">{A('up',0.35,inner='<span class="chip yel" style="font-size:52px">📅 depuis juillet</span>')}</div>""")
+    steps=[('🛡️','Exceptions ajoutées à l’antivirus'),('🚀','Lancement de MopsStealer'),('🔑','Vol des mots de passe')]
+    rows=''.join(A('left',0.15+i*0.22,inner=f'<div class="card check row" style="font-size:42px"><span style="font-size:60px;margin-right:16px">{e}</span>{t}</div>') for i,(e,t) in enumerate(steps))
+    s.append(f"""
+ <div class="abs center title" style="top:200px;font-size:84px">{A('up',0,inner='UNE FOIS <span>INSTALLÉ</span>')}</div>
+ <div class="abs" style="left:90px;right:90px;top:430px">{rows}</div>""")
+    s.append(f"""
+ <div class="abs" style="left:90px;right:90px;top:230px;display:flex;gap:30px;justify-content:center">
+   {A('pop',0,inner='<div class="card" style="padding:26px;text-align:center">'+emo('🔑',110)+'<div class="sub">mots de passe</div></div>')}
+   {A('pop',0.15,inner='<div class="card" style="padding:26px;text-align:center">'+emo('🗝️',110)+'<div class="sub">accès GitHub</div></div>')}
+ </div>
+ <div class="abs center" style="top:560px">{A('up',0.3,inner='<span class="chip red" style="font-size:52px">→ envoyés aux pirates</span>')}</div>
+ <div class="abs card" style="left:150px;right:150px;top:740px;padding:30px;text-align:center">{A('pop',0.55,inner='<div class="num" style="font-size:120px">3 / 3</div><div class="sub">scanners de sécurité n’ont rien vu</div>')}</div>""")
+    s.append(f"""
+ <div class="abs center title" style="top:220px;font-size:90px">{A('up',0,inner='LE <span style="color:#1FA971">RÉFLEXE</span>')}</div>
+ <div class="abs" style="left:110px;right:110px;top:480px">
+   {A('left',0.2,inner='<div class="card check row"><span class="ok">✓</span>Extensions officielles</div>')}
+   {A('left',0.45,inner='<div class="card check row"><span class="ok">✓</span>Vérifie l’auteur</div>')}
+   {A('left',0.7,inner='<div class="card check row"><span class="ko">✕</span>Pas juste le nom</div>')}
+ </div>""")
+    s.append(cta('LES PIRATAGES DE 2026 · ÉP. 7'))
+    return s
+
+TX['rsi'] = {'fr': dict()}
+def scenes_rsi(L, rtl):
+    s=[]
+    s.append(f"""
+ <div class="abs center" style="top:190px">{A('fade',-1,inner='<span class="chip blue">IA · ACTU</span>')}</div>
+ <div class="abs center title" style="top:330px">{A('fade',-1,inner="L'IA CONSTRUIT<br>LA PROCHAINE <span>IA</span>")}</div>
+ <div class="abs" style="left:0;right:0;top:720px;display:flex;justify-content:center;align-items:center;gap:30px">
+   {A('fade',-1,inner=CPU.replace('width="260" height="260"','width="200" height="200"'))}
+   {A('pulse',-1,inner='<span class="num" style="font-size:110px;color:#E5484D">→</span>')}
+   {A('pop',0.3,inner=CPU.replace('width="260" height="260"','width="260" height="260"'))}
+ </div>""")
+    s.append(f"""
+ <div class="abs center" style="top:220px">{A('pop',0,inner='<span style="display:inline-block;font-family:D;font-weight:900;font-size:96px;padding:10px 50px;border:12px solid #1B1B1B;border-radius:30px;box-shadow:16px 16px 0 #1B1B1B;background:#2F4FE0;color:#FBF9F3">Google DeepMind</span>')}</div>
+ <div class="abs center" style="top:520px">{A('pop',0.2,inner=emo('🤖🖥️',190))}</div>
+ <div class="abs card" style="left:110px;right:110px;top:800px;padding:30px;text-align:center">{A('up',0.4,inner='<div style="font-family:D;font-weight:900;font-size:54px">Des agents IA pilotent une partie<br>des ordinateurs du <span style="color:#2F4FE0">prochain Gemini</span></div>')}</div>""")
+    s.append(f"""
+ <div class="abs center title" style="top:220px;font-size:88px">{A('up',0,inner='ILS LANCENT<br>LEURS <span>EXPÉRIENCES</span>')}</div>
+ <div class="abs center" style="top:560px">{A('spin',0.15,inner=emo('⚙️',220))}</div>
+ <div class="abs center" style="top:880px">{A('pop',0.4,inner='<span class="chip yel" style="font-size:54px">pour améliorer le modèle suivant</span>')}</div>""")
+    s.append(f"""
+ <div class="abs center" style="top:220px">{A('pop',0,inner='<span class="chip">Sergey Brin · cofondateur de Google</span>')}</div>
+ <div class="abs card" style="left:100px;right:100px;top:420px;padding:44px;text-align:center">{A('up',0.15,inner='<div style="font-size:120px;line-height:1;color:#E5484D;font-family:D;font-weight:900">“</div><div style="font-family:D;font-weight:900;font-size:62px">Les chercheurs et le modèle travaillent <span style="color:#2F4FE0">main dans la main</span></div>')}</div>""")
+    s.append(f"""
+ <div class="abs center" style="top:200px">{A('pop',0,inner='<span class="chip blue">CHEZ GOOGLE</span>')}</div>
+ <div class="abs card code" style="left:120px;right:120px;top:360px;padding:30px 40px;font-size:44px">{A('fade',0.1,inner='def nouveau_code():<br>&nbsp;&nbsp;# écrit par l’IA ✓')}</div>
+ <div class="abs card" style="left:150px;right:150px;top:720px;padding:30px;text-align:center">{A('pop',0.4,inner='<div class="num" style="font-size:110px;color:#E5484D">&gt; 50 %</div><div class="sub">du code de production écrit par l’IA</div>')}</div>""")
+    loop=''.join(A('pop',0.1+i*0.18,inner=f'<div class="card" style="padding:20px 30px;text-align:center;font-family:D;font-weight:900;font-size:56px">IA {n}</div>')+('' if i==2 else A('pop',0.18+i*0.18,inner='<div class="num" style="font-size:70px;text-align:center">↓</div>')) for i,n in enumerate(['v1','v2 ⬆','v3 ⬆⬆']))
+    s.append(f"""
+ <div class="abs center title" style="top:190px;font-size:76px">{A('up',0,inner="L'AUTO-AMÉLIORATION<br><span>RÉCURSIVE</span>")}</div>
+ <div class="abs" style="left:300px;right:300px;top:470px">{loop}</div>""")
+    s.append(f"""
+ <div class="abs center title" style="top:220px;font-size:88px">{A('up',0,inner="POUR L'INSTANT…")}</div>
+ <div class="abs" style="left:110px;right:110px;top:450px">
+   {A('left',0.2,inner='<div class="card check row"><span class="ok">✓</span>Des humains relisent tout</div>')}
+   {A('left',0.45,inner='<div class="card check row"><span class="ko">✕</span>Boucle complète : encore loin</div>')}
+ </div>
+ <div class="abs center" style="top:900px">{A('pop',0.7,inner='<span class="chip">selon DeepMind</span>')}</div>""")
+    s.append(f"""
+ <div class="abs center title" style="top:280px;font-size:110px">{A('pop',0,inner='JUSQU’À<br><span>QUAND</span> ?')}</div>
+ <div class="abs center" style="top:700px">{A('pop',0.25,inner='<span class="chip yel" style="font-size:54px">💬 Dis-le en commentaire</span>')}</div>
+ <div class="abs center" style="top:900px">{A('pulse',0.45,inner='<span class="chip blue" style="font-size:56px;padding:22px 44px">▶ ABONNE-TOI</span>')}</div>""")
+    return s
+
+TX['gemlive'] = {'fr': dict()}
+def hbars(rows,at0):
+    out=''
+    for i,(n,v,w,c) in enumerate(rows):
+        out+=f'<div style="margin:24px 0"><div style="display:flex;justify-content:space-between;font-family:D;font-weight:900;font-size:48px"><span>{n}</span><span>{v}</span></div><div style="height:60px;border:6px solid #1B1B1B;border-radius:16px;overflow:hidden;margin-top:10px"><div class="a" data-a="bar" data-w="{w}" data-at="{at0+i*0.12}" style="height:100%;background:{c}"></div></div></div>'
+    return out
+def scenes_gemlive(L, rtl):
+    s=[]
+    s.append(f"""
+ <div class="abs center" style="top:190px">{A('fade',-1,inner='<span class="chip blue">IA · ACTU</span>')}</div>
+ <div class="abs center title" style="top:330px">{A('fade',-1,inner="CETTE IA RÉPOND<br>EN <span>0,39 S</span>")}</div>
+ <div class="abs center" style="top:720px">{A('fade',-1,inner=emo('🎙️⚡',230))}</div>
+ <div class="abs center" style="top:1030px">{A('stamp',0.35,inner='<span class="stamp" style="font-size:80px">NOUVEAU</span>')}</div>""")
+    s.append(f"""
+ <div class="abs center" style="top:220px">{A('pop',0,inner='<span style="display:inline-block;font-family:D;font-weight:900;font-size:110px;padding:10px 50px;border:12px solid #1B1B1B;border-radius:30px;box-shadow:16px 16px 0 #1B1B1B;background:#FFD23F">Gemini 4 Live</span>')}</div>
+ <div class="abs center" style="top:500px">{A('up',0.15,inner='<div class="sub" style="font-size:54px">la nouvelle IA vocale de Google</div>')}</div>
+ <div class="abs card" style="left:200px;right:200px;top:680px;padding:30px;text-align:center">{A('pop',0.4,inner='<div class="num" style="font-size:150px;color:#2F4FE0">0,39 s</div><div class="sub">pour commencer à répondre</div>')}</div>""")
+    s.append(f"""
+ <div class="abs center" style="top:200px">{A('pop',0,inner='<span class="chip">TEMPS DE RÉPONSE · plus court = mieux</span>')}</div>
+ <div class="abs card" style="left:90px;right:90px;top:360px;padding:20px 50px">{hbars([('Avant (Gemini 3.8 Live)','1,18 s',100,'#D3CBB6'),('Gemini 4 Live','0,39 s',33,'#2F4FE0')],0.15)}</div>
+ <div class="abs center" style="top:840px">{A('stamp',0.6,inner='<span class="stamp" style="font-size:84px;color:#1FA971;border-color:#1FA971">× 3 PLUS RAPIDE</span>')}</div>""")
+    s.append(f"""
+ <div class="abs center" style="top:190px">{A('pop',0,inner='<span class="chip">FACE AUX CONCURRENTS</span>')}</div>
+ <div class="abs card" style="left:90px;right:90px;top:340px;padding:10px 50px">{hbars([('Voix OpenAI','≈ 1,3 s',100,'#D3CBB6'),('Grok Voice','0,81 s',62,'#D3CBB6'),('Gemini 4 Live','0,39 s',30,'#2F4FE0')],0.15)}</div>
+ <div class="abs center" style="top:1020px">{A('up',0.6,inner='<span class="chip yel" style="font-size:44px">selon les chiffres publiés</span>')}</div>""")
+    s.append(f"""
+ <div class="abs center title" style="top:200px;font-size:88px">{A('up',0,inner='TRADUCTION<br><span>EN DIRECT</span>')}</div>
+ <div class="abs center" style="top:500px">{A('spin',0.1,inner=emo('🌍',220))}</div>
+ <div class="abs card" style="left:220px;right:220px;top:800px;padding:24px;text-align:center">{A('pop',0.35,inner='<div class="num" style="font-size:120px;color:#2F4FE0">70+</div><div class="sub">langues</div>')}</div>""")
+    cam='<rect x="35" y="90" width="230" height="300" rx="20" fill="#D3CBB6"/><rect x="60" y="300" width="180" height="50" rx="10" fill="#1B1B1B"/><rect x="200" y="300" width="40" height="50" rx="8" fill="#E5484D"/><rect x="40" y="410" width="220" height="70" rx="22" fill="#2F4FE0"/><text x="150" y="455" text-anchor="middle" font-family="D" font-weight="900" font-size="28" fill="#FBF9F3">« Ça bouchonne ! »</text>'
+    s.append(f"""
+ <div class="abs center title" style="top:190px;font-size:84px">{A('up',0,inner='ELLE TE <span>PRÉVIENT</span>')}</div>
+ <div class="abs center" style="top:380px">{A('pop',0.15,inner=phone_svg(cam,330,570))}</div>
+ <div class="abs center" style="top:990px">{A('up',0.5,inner='<span class="chip yel" style="font-size:48px">📷 elle regarde avec toi</span>')}</div>""")
+    s.append(f"""
+ <div class="abs card" style="left:150px;right:150px;top:230px;padding:30px;text-align:center">{A('pop',0,inner='<div class="num" style="font-size:130px;color:#2F4FE0">2 000+</div><div class="sub">voix au choix</div>')}</div>
+ <div class="abs card" style="left:110px;right:110px;top:640px;padding:30px;text-align:center">{A('pop',0.4,inner=emo('🔏',110)+'<div style="font-family:D;font-weight:900;font-size:50px;margin-top:10px">Filigrane invisible</div><div class="sub">preuve que le son vient d’une IA</div>')}</div>""")
+    s.append(f"""
+ <div class="abs center" style="top:220px">{A('pop',0,inner='<span class="chip red">⚠ ATTENTION</span>')}</div>
+ <div class="abs center title" style="top:380px;font-size:90px">{A('up',0.1,inner='CE SONT LES<br>TESTS DE <span>GOOGLE</span>')}</div>
+ <div class="abs center" style="top:780px">{A('stamp',0.45,inner='<span class="stamp" style="font-size:66px">PAS ENCORE CONFIRMÉ</span>')}</div>""")
+    s.append(f"""
+ <div class="abs center title" style="top:260px;font-size:84px">{A('up',0,inner="PARLER À UNE IA<br>COMME AU <span>TÉLÉPHONE</span>")}</div>
+ <div class="abs center" style="top:620px">{A('pop',0.25,inner=emo('📞',190))}</div>
+ <div class="abs center" style="top:920px">{A('pulse',0.45,inner='<span class="chip blue" style="font-size:56px;padding:22px 44px">▶ ABONNE-TOI</span>')}</div>""")
+    return s
+
+TX['macompta'] = {'fr': dict()}
+def scenes_macompta(L, rtl):
+    s=[]
+    s.append(f"""
+ <div class="abs center" style="top:190px">{A('fade',-1,inner='<span class="chip red">LES PIRATAGES DE 2026 · ÉP. 5</span>')}</div>
+ <div class="abs center title" style="top:330px">{A('fade',-1,inner="UNE PLATEFORME<br>AGRÉÉE <span>PIRATÉE</span>")}</div>
+ <div class="abs center" style="top:700px">{A('fade',-1,inner=emo('🧾',250))}</div>
+ <div class="abs center" style="top:1020px">{A('stamp',0.35,inner='<span class="stamp" style="font-size:68px">AGRÉÉE PAR L’ÉTAT</span>')}</div>""")
+    s.append(f"""
+ <div class="abs center" style="top:220px">{A('pop',0,inner='<span style="display:inline-block;font-family:D;font-weight:900;font-size:120px;padding:10px 56px;border:12px solid #1B1B1B;border-radius:30px;box-shadow:16px 16px 0 #1B1B1B;background:#2F4FE0;color:#FBF9F3">MaCompta</span>')}</div>
+ <div class="abs center" style="top:500px">{A('up',0.15,inner='<div class="sub" style="font-size:52px">comptabilité · facturation · paie</div>')}</div>
+ <div class="abs card" style="left:200px;right:200px;top:660px;padding:30px;text-align:center">{A('pop',0.4,inner='<div class="num" style="font-size:130px;color:#2F4FE0">25 000</div><div class="sub">clients en France</div>')}</div>""")
+    off='<rect x="40" y="150" width="220" height="220" rx="30" fill="#E5484D"/><text x="150" y="285" text-anchor="middle" font-family="D" font-weight="900" font-size="130" fill="#FBF9F3">✕</text><text x="150" y="440" text-anchor="middle" font-family="D" font-weight="900" font-size="38" fill="#1B1B1B">COUPÉE</text>'
+    s.append(f"""
+ <div class="abs center" style="top:200px">{A('pop',0,inner='<span class="chip yel" style="font-size:56px">📅 Lundi 30 novembre</span>')}</div>
+ <div class="abs center" style="top:370px">{A('shake',0.15,inner=phone_svg(off,300,520))}</div>
+ <div class="abs center" style="top:950px">{A('pop',0.5,inner='<span class="chip red" style="font-size:54px">+ de 2 jours sans accès</span>')}</div>""")
+    s.append(f"""
+ <div class="abs center title" style="top:210px;font-size:90px">{A('up',0,inner='UN PIRATE<br><span>AFFIRME</span>')}</div>
+ <div class="abs card" style="left:220px;right:220px;top:530px;padding:30px;text-align:center">{A('pop',0.2,inner='<div class="num" style="font-size:170px;color:#E5484D">25 Go</div><div class="sub">de données volées</div>')}</div>
+ <div class="abs center" style="top:930px">{A('stamp',0.55,inner='<span class="stamp" style="font-size:84px">EN VENTE</span>')}</div>""")
+    st=lambda n,l,c,at: A('left',at,inner=f'<div class="card" style="display:flex;align-items:center;justify-content:space-between;padding:22px 40px;margin:22px 0"><span class="num" style="font-size:84px;color:{c}">{n}</span><span class="sub" style="font-size:48px">{l}</span></div>')
+    s.append(f"""
+ <div class="abs center" style="top:190px">{A('pop',0,inner='<span class="chip">SELON LE PIRATE</span>')}</div>
+ <div class="abs" style="left:110px;right:110px;top:330px">
+   {st('1,2 M','factures','#E5484D',0.1)}
+   {st('56 000','IBAN','#E5484D',0.3)}
+   {st('🪪','passeports','#E5484D',0.55)}
+ </div>""")
+    s.append(f"""
+ <div class="abs center" style="top:220px">{A('pop',0,inner='<span class="chip red">⚠ ATTENTION</span>')}</div>
+ <div class="abs center title" style="top:380px;font-size:88px">{A('up',0.1,inner='CHIFFRES<br>DU <span>PIRATE</span>')}</div>
+ <div class="abs" style="left:110px;right:110px;top:720px">
+   {A('left',0.35,inner='<div class="card check row"><span class="ko">✕</span>Vol non confirmé par l’entreprise</div>')}
+ </div>""")
+    s.append(f"""
+ <div class="abs center" style="top:200px">{A('pop',0,inner='<span class="chip blue" style="font-size:54px">DEPUIS SEPTEMBRE 2026</span>')}</div>
+ <div class="abs" style="left:0;right:0;top:400px;display:flex;justify-content:center;align-items:center;gap:30px">
+   {A('pop',0.15,inner=emo('🏢',150))}{A('pop',0.3,inner='<span class="num" style="font-size:90px">→</span>')}{A('pop',0.45,inner=emo('🧾',150))}{A('pop',0.6,inner='<span class="num" style="font-size:90px">→</span>')}{A('pop',0.75,inner=emo('🏛️',150))}
+ </div>
+ <div class="abs card" style="left:110px;right:110px;top:700px;padding:30px;text-align:center">{A('up',0.5,inner='<div style="font-family:D;font-weight:900;font-size:52px">Factures électroniques <span style="color:#E5484D">obligatoires</span>, via une plateforme agréée</div>')}</div>""")
+    inv='<div class="card" style="padding:28px 36px;text-align:left"><div style="font-family:D;font-weight:900;font-size:46px">🧾 Facture n°2026-118</div><div class="sub" style="font-size:40px;margin-top:8px">Montant : ✓ · Référence : ✓</div><div class="code" style="font-size:38px;margin-top:14px;color:#E5484D">Nouveau RIB : FR76 ••••</div></div>'
+    s.append(f"""
+ <div class="abs center title" style="top:170px;font-size:82px">{A('up',0,inner='L’ARNAQUE AU <span>FAUX RIB</span>')}</div>
+ <div class="abs" style="left:110px;right:110px;top:380px">{A('pop',0.1,inner=inv)}</div>
+ <div class="abs" style="left:110px;right:110px;top:760px">
+   {A('left',0.55,inner='<div class="card check row"><span class="ok">✓</span>📞 Appelle ton fournisseur</div>')}
+   {A('left',0.75,inner='<div class="card check row"><span class="ok">✓</span>Au numéro habituel</div>')}
+ </div>""")
+    s.append(cta('LES PIRATAGES DE 2026 · ÉP. 5'))
+    return s
+
+TX['nsa'] = {'fr': dict()}
+def scenes_nsa(L, rtl):
+    s=[]
+    box=lambda t,bg: f'<span style="display:inline-block;font-family:D;font-weight:900;font-size:110px;padding:10px 54px;border:12px solid #1B1B1B;border-radius:30px;box-shadow:16px 16px 0 #1B1B1B;background:{bg};color:#FBF9F3">{t}</span>'
+    s.append(f"""
+ <div class="abs center" style="top:190px">{A('fade',-1,inner='<span class="chip red">ALERTE · CHIFFREMENT</span>')}</div>
+ <div class="abs center title" style="top:330px">{A('fade',-1,inner="LA NSA SONNE<br>L’<span>ALARME</span>")}</div>
+ <div class="abs center" style="top:720px">{A('fade',-1,inner=emo('🚨',250))}</div>
+ <div class="abs center" style="top:1030px">{A('stamp',0.35,inner='<span class="stamp" style="font-size:72px">INTERNET</span>')}</div>""")
+    s.append(f"""
+ <div class="abs center" style="top:200px">{A('pop',0,inner='<span class="chip yel" style="font-size:56px">📅 2 décembre 2026</span>')}</div>
+ <div class="abs center" style="top:380px">{A('pop',0.1,inner=box('NSA','#2F4FE0'))}</div>
+ <div class="abs card" style="left:110px;right:110px;top:660px;padding:34px;text-align:center">{A('up',0.3,inner='<div style="font-family:D;font-weight:900;font-size:58px">Passer au chiffrement <span style="color:#E5484D">post-quantique</span><br>IMMÉDIATEMENT</div><div class="sub" style="margin-top:14px">systèmes de sécurité nationale</div>')}</div>""")
+    s.append(f"""
+ <div class="abs center title" style="top:200px;font-size:96px">{A('up',0,inner='LA <span>RAISON</span> ?')}</div>
+ <div class="abs" style="left:0;right:0;top:450px;display:flex;justify-content:center;align-items:center;gap:40px">
+   {A('pop',0.15,inner=emo('🤖',180))}{A('pop',0.3,inner='<span class="num" style="font-size:100px">→</span>')}{A('shake',0.45,inner=emo('🔐',180))}
+ </div>
+ <div class="abs card" style="left:110px;right:110px;top:760px;padding:30px;text-align:center">{A('up',0.5,inner='<div style="font-family:D;font-weight:900;font-size:54px">Des labos d’IA ont signalé des découvertes qui touchent des chiffrements <span style="color:#E5484D">utilisés aujourd’hui</span></div>')}</div>""")
+    logos=['Amazon','Apple','Google','Microsoft','OpenAI','Anthropic','Oracle','Cloudflare']
+    grid=''.join(A('pop',0.1+i*0.08,inner=f'<div class="card" style="padding:18px 10px;text-align:center;font-family:D;font-weight:900;font-size:46px">{n}</div>') for i,n in enumerate(logos))
+    s.append(f"""
+ <div class="abs center" style="top:180px">{A('pop',0,inner='<span class="chip blue">APPEL COMMUN</span>')}</div>
+ <div class="abs" style="left:110px;right:110px;top:330px;display:grid;grid-template-columns:1fr 1fr;gap:26px">{grid}</div>
+ <div class="abs center" style="top:1010px">{A('stamp',0.85,inner='<span class="stamp" style="font-size:76px">MIGREZ VITE</span>')}</div>""")
+    s.append(f"""
+ <div class="abs center" style="top:200px">{A('pop',0,inner='<span class="chip">PDG de Cloudflare</span>')}</div>
+ <div class="abs card" style="left:100px;right:100px;top:380px;padding:44px;text-align:center">{A('up',0.15,inner='<div style="font-size:120px;line-height:1;color:#E5484D;font-family:D;font-weight:900">“</div><div style="font-family:D;font-weight:900;font-size:62px">Ne sous-estimez pas ça.</div>')}</div>
+ <div class="abs center" style="top:860px">{A('pop',0.5,inner='<span class="chip yel" style="font-size:60px">chiffrement post-IA</span>')}</div>""")
+    s.append(f"""
+ <div class="abs center title" style="top:190px;font-size:92px">{A('up',0,inner='TROUVÉ <span>QUOI</span> ?')}</div>
+ <div class="abs center" style="top:420px">{A('pop',0.15,inner=emo('❓',200))}</div>
+ <div class="abs" style="left:110px;right:110px;top:690px">
+   {A('left',0.3,inner='<div class="card check row"><span class="ko">✕</span>Aucun algorithme nommé</div>')}
+   {A('left',0.55,inner='<div class="card check row"><span class="ko">📉</span>Bitcoin : plus de −5 %</div>')}
+ </div>""")
+    s.append(f"""
+ <div class="abs center title" style="top:200px;font-size:96px">{A('up',0,inner='PAS DE <span>PANIQUE</span>')}</div>
+ <div class="abs" style="left:110px;right:110px;top:470px">
+   {A('left',0.2,inner='<div class="card check row"><span class="ok">✓</span>Pas une menace immédiate</div>')}
+   {A('left',0.45,inner='<div class="card check row"><span class="ok">✓</span>Rien de cassé publiquement</div>')}
+ </div>
+ <div class="abs center" style="top:900px">{A('pop',0.7,inner='<span class="chip">selon le gouvernement américain</span>')}</div>""")
+    s.append(f"""
+ <div class="abs center" style="top:200px">{A('pop',0,inner='<span class="chip blue">BONNE NOUVELLE</span>')}</div>
+ <div class="abs card" style="left:180px;right:180px;top:380px;padding:30px;text-align:center">{A('pop',0.2,inner='<div class="num" style="font-size:190px;color:#2F4FE0;white-space:nowrap">73&nbsp;%</div><div class="sub">du trafic humain chez Cloudflare</div>')}</div>
+ <div class="abs center" style="top:860px">{A('pop',0.5,inner='<span class="chip yel" style="font-size:56px">🛡️ déjà post-quantique</span>')}</div>""")
+    s.append(f"""
+ <div class="abs center" style="top:220px">{A('pop',0,inner='<span class="chip red" style="font-size:52px">DOSSIER COMPLET</span>')}</div>
+ <div class="abs center title" style="top:400px;font-size:92px">{A('up',0.1,inner="RSA EXPLIQUÉ<br>DE <span>A À Z</span>")}</div>
+ <div class="abs center" style="top:700px">{A('pop',0.3,inner=emo('▶️',190))}</div>
+ <div class="abs center" style="top:980px">{A('pulse',0.45,inner='<span class="chip blue" style="font-size:56px;padding:22px 44px">▶ ABONNE-TOI</span>')}</div>""")
+    return s
+
+TX['linux'] = {'fr': dict()}
+def scenes_linux(L, rtl):
+    s=[]
+    box=lambda t,bg,fs=110: f'<span style="display:inline-block;font-family:D;font-weight:900;font-size:{fs}px;padding:10px 54px;border:12px solid #1B1B1B;border-radius:30px;box-shadow:16px 16px 0 #1B1B1B;background:{bg};color:#FBF9F3">{t}</span>'
+    s.append(f"""
+ <div class="abs center" style="top:190px">{A('fade',-1,inner='<span class="chip red">ALERTE · FAILLE CRITIQUE</span>')}</div>
+ <div class="abs center title" style="top:330px">{A('fade',-1,inner="UN BUG DE<br><span>21 ANS</span><br>DANS LINUX")}</div>
+ <div class="abs center" style="top:820px">{A('fade',-1,inner=emo('⚠️',230))}</div>""")
+    s.append(f"""
+ <div class="abs center" style="top:200px">{A('pop',0,inner=box('Netfilter','#2F4FE0'))}</div>
+ <div class="abs center" style="top:470px">{A('pop',0.2,inner=emo('🧱',200))}</div>
+ <div class="abs card" style="left:150px;right:150px;top:760px;padding:30px;text-align:center">{A('up',0.4,inner='<div style="font-family:D;font-weight:900;font-size:56px">Le pare-feu intégré au noyau</div><div class="sub" style="margin-top:10px">des millions de serveurs 🖥️</div>')}</div>""")
+    frag=''.join(A('pop',0.1+i*0.12,inner=f'<div class="card" style="padding:16px 24px;font-family:D;font-weight:900;font-size:44px">📦 IPv6 · {i+1}/4</div>') for i in range(4))
+    s.append(f"""
+ <div class="abs center title" style="top:170px;font-size:84px">{A('up',0,inner='DES PAQUETS<br><span>DÉCOUPÉS</span>')}</div>
+ <div class="abs" style="left:0;right:0;top:440px;display:flex;flex-wrap:wrap;justify-content:center;gap:24px;padding:0 120px">{frag}</div>
+ <div class="abs center" style="top:900px">{A('shake',0.7,inner='<span class="chip red" style="font-size:56px">⚠ calcul qui déborde</span>')}</div>""")
+    s.append(f"""
+ <div class="abs" style="left:0;right:0;top:300px;display:flex;justify-content:center;align-items:center;gap:30px">
+   {A('pop',0.05,inner=emo('📦',150))}{A('pop',0.2,inner='<span class="num" style="font-size:90px">→</span>')}{A('shake',0.35,inner=emo('🧱',150))}{A('pop',0.5,inner='<span class="num" style="font-size:90px">→</span>')}{A('pop',0.65,inner=emo('🖥️',150))}
+ </div>
+ <div class="abs center" style="top:620px">{A('stamp',0.7,inner='<span class="stamp" style="font-size:80px">ÇA PASSE</span>')}</div>""")
+    s.append(f"""
+ <div class="abs" style="left:110px;right:110px;top:200px">
+   {A('left',0,inner='<div class="card check row"><span class="ko">✕</span>Pas de mot de passe</div>')}
+   {A('left',0.15,inner='<div class="card check row"><span class="ko">✕</span>Pas de clic de la victime</div>')}
+ </div>
+ <div class="abs card" style="left:220px;right:220px;top:620px;padding:30px;text-align:center">{A('pop',0.4,inner='<div class="num" style="font-size:170px;color:#E5484D;white-space:nowrap">9,1/10</div><div class="sub">selon Red Hat · CRITIQUE</div>')}</div>""")
+    s.append(f"""
+ <div class="abs center" style="top:200px">{A('pop',0,inner='<span class="chip red">⚠ ATTENTION</span>')}</div>
+ <div class="abs card" style="left:220px;right:220px;top:360px;padding:30px;text-align:center">{A('pop',0.15,inner='<div class="num" style="font-size:170px;color:#E8A317;white-space:nowrap">6,9/10</div><div class="sub">selon Ubuntu · MOYENNE</div>')}</div>
+ <div class="abs" style="left:110px;right:110px;top:820px">{A('left',0.5,inner='<div class="card check row"><span class="ok">✓</span>Aucune attaque confirmée</div>')}</div>""")
+    s.append(f"""
+ <div class="abs center title" style="top:190px;font-size:88px">{A('up',0,inner='QUE <span>FAIRE</span> ?')}</div>
+ <div class="abs" style="left:110px;right:110px;top:420px">
+   {A('left',0.15,inner='<div class="card check row"><span class="ok">✓</span>Correctifs : déjà là</div>')}
+   {A('left',0.35,inner='<div class="card check row"><span class="ko">⏳</span>Pas encore partout</div>')}
+   {A('left',0.6,inner='<div class="card check row"><span class="ok">✓</span>Couper IPv6 si inutile</div>')}
+ </div>""")
+    s.append(f"""
+ <div class="abs" style="left:0;right:0;top:250px;display:flex;justify-content:center;gap:70px">
+   {A('pop',0,inner=emo('📱',170))}{A('pop',0.15,inner=emo('💻',170))}
+ </div>
+ <div class="abs center" style="top:500px">{A('pop',0.3,inner='<span class="chip yel" style="font-size:56px">✓ pas concernés</span>')}</div>
+ <div class="abs center" style="top:760px">{A('stamp',0.6,inner='<span class="stamp" style="font-size:64px">ADMINS : MISE À JOUR</span>')}</div>""")
+    s.append(f"""
+ <div class="abs center" style="top:240px">{A('pop',0,inner='<span class="chip red" style="font-size:52px">ALERTES CYBER</span>')}</div>
+ <div class="abs center title" style="top:420px;font-size:92px">{A('up',0.1,inner="NE RATE<br>AUCUNE <span>ALERTE</span>")}</div>
+ <div class="abs center" style="top:720px">{A('pop',0.3,inner=emo('🔔',190))}</div>
+ <div class="abs center" style="top:1000px">{A('pulse',0.45,inner='<span class="chip blue" style="font-size:56px;padding:22px 44px">▶ ABONNE-TOI</span>')}</div>""")
+    return s
+
+TX['onprem'] = {'fr': dict()}
+def scenes_onprem(L, rtl):
+    s=[]
+    box=lambda t,bg,fs=100: f'<span style="display:inline-block;font-family:D;font-weight:900;font-size:{fs}px;padding:10px 50px;border:12px solid #1B1B1B;border-radius:30px;box-shadow:16px 16px 0 #1B1B1B;background:{bg};color:#FBF9F3">{t}</span>'
+    s.append(f"""
+ <div class="abs center" style="top:190px">{A('fade',-1,inner='<span class="chip blue">IA · ACTU</span>')}</div>
+ <div class="abs center title" style="top:330px">{A('fade',-1,inner="CLAUDE<br>SANS LE <span>CLOUD</span>")}</div>
+ <div class="abs" style="left:0;right:0;top:720px;display:flex;justify-content:center;align-items:center;gap:40px">
+   {A('fade',-1,inner=emo('☁️',190))}{A('pop',0.2,inner='<span class="num" style="font-size:120px;color:#E5484D">✕</span>')}{A('pop',0.4,inner=emo('🏦',190))}
+ </div>""")
+    s.append(f"""
+ <div class="abs center" style="top:200px">{A('pop',0,inner='<span class="chip yel" style="font-size:54px">📍 re:Invent · Las Vegas</span>')}</div>
+ <div class="abs center" style="top:380px">{A('pop',0.1,inner=box('AWS × Anthropic','#2F4FE0',84))}</div>
+ <div class="abs card" style="left:110px;right:110px;top:660px;padding:34px;text-align:center">{A('up',0.3,inner='<div style="font-family:D;font-weight:900;font-size:58px">Claude tourne <span style="color:#2F4FE0">chez le client</span></div><div class="sub" style="margin-top:12px">dans son propre data center 🏢</div>')}</div>""")
+    s.append(f"""
+ <div class="abs center" style="top:200px">{A('pop',0,inner='<span class="chip red">UNE PREMIÈRE</span>')}</div>
+ <div class="abs center title" style="top:360px;font-size:84px">{A('up',0.1,inner='JUSQU’ICI…')}</div>
+ <div class="abs" style="left:0;right:0;top:560px;display:flex;justify-content:center;align-items:center;gap:30px">
+   {A('pop',0.25,inner=emo('🏢',160))}{A('pop',0.4,inner='<span class="num" style="font-size:90px">→</span>')}{A('pop',0.55,inner=emo('☁️',160))}
+ </div>
+ <div class="abs center" style="top:880px">{A('pop',0.7,inner='<span class="chip" style="font-size:50px">tes données partaient dans le cloud</span>')}</div>""")
+    s.append(f"""
+ <div class="abs center title" style="top:190px;font-size:88px">{A('up',0,inner='QUI FAIT <span>QUOI</span> ?')}</div>
+ <div class="abs" style="left:110px;right:110px;top:420px">
+   {A('left',0.15,inner='<div class="card check row"><span class="ok">🏢</span>Client : salle + électricité</div>')}
+   {A('left',0.45,inner='<div class="card check row"><span class="ok">⚙️</span>Amazon : machines sur place</div>')}
+ </div>""")
+    s.append(f"""
+ <div class="abs center" style="top:220px">{A('pop',0,inner=emo('🔒',220))}</div>
+ <div class="abs card" style="left:120px;right:120px;top:540px;padding:34px;text-align:center">{A('up',0.2,inner='<div style="font-family:D;font-weight:900;font-size:60px">Les données <span style="color:#2F4FE0">restent dans le bâtiment</span></div>')}</div>
+ <div class="abs" style="left:110px;right:110px;top:860px">{A('left',0.5,inner='<div class="card check row"><span class="ko">✕</span>Ni Amazon, ni Anthropic</div>')}</div>""")
+    s.append(f"""
+ <div class="abs center title" style="top:190px;font-size:84px">{A('up',0,inner='POURQUOI C’EST<br><span>ÉNORME</span> ?')}</div>
+ <div class="abs" style="left:0;right:0;top:520px;display:flex;justify-content:center;gap:50px">
+   {A('pop',0.2,inner=emo('🏦',160))}{A('pop',0.35,inner=emo('🏛️',160))}{A('pop',0.5,inner=emo('⚡',160))}
+ </div>
+ <div class="abs center" style="top:800px">{A('pop',0.65,inner='<span class="chip red" style="font-size:52px">règles strictes sur les données</span>')}</div>""")
+    st=lambda n,l,at: A('left',at,inner=f'<div class="card" style="display:flex;align-items:center;justify-content:space-between;padding:22px 40px;margin:22px 0"><span style="font-family:D;font-weight:900;font-size:66px;color:#2F4FE0">{n}</span><span class="sub" style="font-size:44px">{l}</span></div>')
+    s.append(f"""
+ <div class="abs center" style="top:190px">{A('pop',0,inner='<span class="chip">ILS L’ENVISAGENT</span>')}</div>
+ <div class="abs" style="left:110px;right:110px;top:330px">
+   {st('Akbank','banque · Turquie',0.1)}
+   {st('Forlex','juridique · Brésil',0.3)}
+   {st('Petrobras','pétrole · Brésil',0.5)}
+ </div>""")
+    s.append(f"""
+ <div class="abs center title" style="top:220px;font-size:88px">{A('up',0,inner='PAS QUE <span>CLAUDE</span>')}</div>
+ <div class="abs" style="left:0;right:0;top:500px;display:flex;justify-content:center;align-items:center;gap:40px">
+   {A('pop',0.2,inner=box('Claude','#E07A2F',80))}{A('pop',0.4,inner='<span class="num" style="font-size:90px">+</span>')}{A('pop',0.55,inner=box('OpenAI','#1B1B1B',80))}
+ </div>""")
+    s.append(f"""
+ <div class="abs center title" style="top:280px;font-size:96px">{A('pop',0,inner='ET TON<br><span>ENTREPRISE</span> ?')}</div>
+ <div class="abs center" style="top:700px">{A('pop',0.25,inner='<span class="chip yel" style="font-size:54px">💬 Dis-le en commentaire</span>')}</div>
+ <div class="abs center" style="top:900px">{A('pulse',0.45,inner='<span class="chip blue" style="font-size:56px;padding:22px 44px">▶ ABONNE-TOI</span>')}</div>""")
+    return s
+
+TX['top5p'] = {'fr': dict()}
+def scenes_top5p(L, rtl):
+    s=[]
+    def rank(n,name,bg,e,stat,sub,ok=None):
+        badge=f'<span style="display:inline-flex;align-items:center;justify-content:center;width:200px;height:200px;border-radius:50%;background:#E5484D;border:12px solid #1B1B1B;box-shadow:12px 12px 0 #1B1B1B;font-family:D;font-weight:900;font-size:110px;color:#FBF9F3">#{n}</span>'
+        nm=f'<span style="display:inline-block;font-family:D;font-weight:900;font-size:90px;padding:8px 44px;border:12px solid #1B1B1B;border-radius:30px;box-shadow:14px 14px 0 #1B1B1B;background:{bg};color:#FBF9F3">{name}</span>'
+        extra=f'<div class="abs" style="left:110px;right:110px;top:1050px">{A("left",0.6,inner=ok)}</div>' if ok else ''
+        return f"""
+ <div class="abs center" style="top:150px">{A('pop',0,inner=badge)}</div>
+ <div class="abs center" style="top:410px">{A('pop',0.12,inner=nm)}</div>
+ <div class="abs center" style="top:600px">{A('pop',0.25,inner=emo(e,150))}</div>
+ <div class="abs card" style="left:140px;right:140px;top:800px;padding:26px;text-align:center">{A('up',0.35,inner=f'<div class="num" style="font-size:96px;color:#E5484D;white-space:nowrap">{stat}</div><div class="sub">{sub}</div>')}</div>{extra}"""
+    s.append(f"""
+ <div class="abs center" style="top:190px">{A('fade',-1,inner='<span class="chip red">TOP 5 · 2026</span>')}</div>
+ <div class="abs center title" style="top:330px">{A('fade',-1,inner="LES 5 PIRATAGES<br>LES PLUS <span>FOUS</span>")}</div>
+ <div class="abs center" style="top:760px">{A('fade',-1,inner=emo('🔓',240))}</div>
+ <div class="abs center" style="top:1060px">{A('stamp',0.35,inner='<span class="stamp" style="font-size:66px">LE N°1 VA TE CHOQUER</span>')}</div>""")
+    s.append(rank(5,'1Password','#2F4FE0','🔑','Clients','noms et e-mails aspirés','<div class="card check row"><span class="ok">✓</span>Coffres intacts</div>'))
+    s.append(rank(4,'MaCompta','#2F4FE0','🧾','1,2 M','factures, selon le pirate','<div class="card check row"><span class="ko">✕</span>Non confirmé</div>'))
+    s.append(rank(3,'BRED','#2F4FE0','🏦','50 000','clients touchés (max.)','<div class="card check row"><span class="ok">✓</span>Fuite confirmée</div>'))
+    s.append(rank(2,'Claude Code','#E07A2F','🧩','487','dépôts GitHub piégés'))
+    s.append(rank(1,'Binance','#1B1B1B','💰','6 Md$','le plus gros vol crypto','<div class="card check row"><span class="ko">✕</span>Un faux entretien d’embauche</div>'))
+    s.append(f"""
+ <div class="abs center title" style="top:200px;font-size:96px">{A('up',0,inner='LE POINT<br><span>COMMUN</span> ?')}</div>
+ <div class="abs center" style="top:560px">{A('pop',0.2,inner=emo('🪝',220))}</div>
+ <div class="abs center" style="top:900px">{A('stamp',0.5,inner='<span class="stamp" style="font-size:70px">UN HUMAIN PIÉGÉ</span>')}</div>""")
+    eps=''.join(A('pop',0.1+i*0.07,inner=f'<div class="card" style="padding:16px 0;text-align:center;font-family:D;font-weight:900;font-size:50px">ÉP. {i+1}</div>') for i in range(7))
+    s.append(f"""
+ <div class="abs center" style="top:190px">{A('pop',0,inner='<span class="chip red" style="font-size:52px">LES PIRATAGES DE 2026</span>')}</div>
+ <div class="abs" style="left:150px;right:150px;top:360px;display:grid;grid-template-columns:1fr 1fr 1fr;gap:26px">{eps}</div>
+ <div class="abs center" style="top:900px">{A('pop',0.7,inner='<span class="chip yel" style="font-size:54px">▶ chaque histoire en détail</span>')}</div>""")
+    s.append(f"""
+ <div class="abs center title" style="top:280px;font-size:96px">{A('pop',0,inner='LEQUEL T’A<br>LE PLUS <span>CHOQUÉ</span> ?')}</div>
+ <div class="abs center" style="top:700px">{A('pop',0.25,inner='<span class="chip yel" style="font-size:54px">💬 Dis-le en commentaire</span>')}</div>
+ <div class="abs center" style="top:900px">{A('pulse',0.45,inner='<span class="chip blue" style="font-size:56px;padding:22px 44px">▶ ABONNE-TOI</span>')}</div>""")
+    return s
+
+TX['pompe'] = {'fr': dict()}
+def scenes_pompe(L, rtl):
+    s=[]
+    s.append(f"""
+ <div class="abs center" style="top:190px">{A('fade',-1,inner='<span class="chip red">ARNAQUE · CARTE BANCAIRE</span>')}</div>
+ <div class="abs center title" style="top:330px">{A('fade',-1,inner="LE PLEIN QUI<br><span>VIDE</span> TON<br>COMPTE")}</div>
+ <div class="abs center" style="top:860px">{A('fade',-1,inner=emo('⛽',230))}</div>""")
+    s.append(f"""
+ <div class="abs center" style="top:200px">{A('pop',0,inner='<span class="chip yel" style="font-size:54px">📍 Alsace · 19-20 nov.</span>')}</div>
+ <div class="abs center" style="top:430px">{A('pop',0.15,inner=emo('⛽',200))}</div>
+ <div class="abs card" style="left:120px;right:120px;top:760px;padding:30px;text-align:center">{A('up',0.35,inner='<div style="font-family:D;font-weight:900;font-size:56px">Stations automatiques de grande surface</div>')}</div>""")
+    s.append(f"""
+ <div class="abs center" style="top:200px">{A('pop',0,inner=emo('📱',170))}</div>
+ <div class="abs card" style="left:150px;right:150px;top:470px;padding:30px;text-align:center">{A('pop',0.2,inner='<div class="num" style="font-size:92px;color:#E5484D;white-space:nowrap">500 à 1 000 €</div><div class="sub">retirés depuis l’étranger</div>')}</div>
+ <div class="abs center" style="top:860px">{A('stamp',0.55,inner='<span class="stamp" style="font-size:66px">QUELQUES MINUTES APRÈS</span>')}</div>""")
+    s.append(f"""
+ <div class="abs" style="left:0;right:0;top:300px;display:flex;justify-content:center;align-items:center;gap:30px">
+   {A('pop',0.05,inner=emo('💳',150))}{A('pop',0.2,inner='<span class="num" style="font-size:90px">→</span>')}{A('shake',0.35,inner=emo('🔍',150))}
+ </div>
+ <div class="abs" style="left:110px;right:110px;top:640px">
+   {A('left',0.45,inner='<div class="card check row"><span class="ko">✕</span>Ta carte copiée</div>')}
+   {A('left',0.65,inner='<div class="card check row"><span class="ko">✕</span>Ton code filmé</div>')}
+ </div>""")
+    s.append(f"""
+ <div class="abs center" style="top:200px">{A('pop',0,inner='<span class="chip">📍 Vendée</span>')}</div>
+ <div class="abs center" style="top:380px">{A('pop',0.15,inner=emo('⛽',190))}</div>
+ <div class="abs card" style="left:120px;right:120px;top:700px;padding:30px;text-align:center">{A('up',0.3,inner='<div style="font-family:D;font-weight:900;font-size:58px">Aluminium dans le pistolet</div><div class="sub" style="margin-top:10px">la transaction reste ouverte</div>')}</div>""")
+    s.append(f"""
+ <div class="abs center title" style="top:190px;font-size:88px">{A('up',0,inner='LES <span>RÉFLEXES</span>')}</div>
+ <div class="abs" style="left:110px;right:110px;top:420px">
+   {A('left',0.1,inner='<div class="card check row"><span class="ok">✋</span>Cache ton code</div>')}
+   {A('left',0.4,inner='<div class="card check row"><span class="ko">🛑</span>Message bizarre ? Stop</div>')}
+   {A('left',0.7,inner='<div class="card check row"><span class="ok">⛽</span>Pistolet raccroché</div>')}
+ </div>""")
+    s.append(f"""
+ <div class="abs center" style="top:260px">{A('pop',0,inner=emo('🔔',220))}</div>
+ <div class="abs card" style="left:120px;right:120px;top:620px;padding:34px;text-align:center">{A('up',0.2,inner='<div style="font-family:D;font-weight:900;font-size:58px">Active les <span style="color:#2F4FE0">notifications</span> de paiement</div>')}</div>""")
+    s.append(f"""
+ <div class="abs center" style="top:220px">{A('pop',0,inner='<span class="chip red" style="font-size:52px">DOSSIER COMPLET</span>')}</div>
+ <div class="abs center title" style="top:400px;font-size:90px">{A('up',0.1,inner="6 ARNAQUES<br>QUI VIDENT<br>TON <span>COMPTE</span>")}</div>
+ <div class="abs center" style="top:900px">{A('pulse',0.45,inner='<span class="chip blue" style="font-size:56px;padding:22px 44px">▶ SUR YOUTUBE</span>')}</div>""")
+    return s
+
+TX['fauxcons'] = {'fr': dict()}
+def scenes_fauxcons(L, rtl):
+    s=[]
+    s.append(f"""
+ <div class="abs center" style="top:190px">{A('fade',-1,inner='<span class="chip red">ARNAQUE · BANQUE</span>')}</div>
+ <div class="abs center title" style="top:330px">{A('fade',-1,inner="CE N’EST PAS<br>TA <span>BANQUE</span>")}</div>
+ <div class="abs center" style="top:780px">{A('fade',-1,inner=emo('📞',230))}</div>""")
+    s.append(f"""
+ <div class="abs center" style="top:220px">{A('pop',0,inner='<div class="card" style="padding:30px 60px;text-align:center"><div class="sub">Appel entrant</div><div class="num" style="font-size:90px;color:#2F4FE0">Ma Banque</div><div class="sub">01 •• •• •• ••</div></div>')}</div>
+ <div class="abs" style="left:110px;right:110px;top:640px">
+   {A('left',0.3,inner='<div class="card check row"><span class="ko">!</span>Il connaît ton nom</div>')}
+   {A('left',0.5,inner='<div class="card check row"><span class="ko">!</span>… et tes dépenses</div>')}
+ </div>""")
+    s.append(f"""
+ <div class="abs center title" style="top:200px;font-size:84px">{A('up',0,inner='« PAIEMENTS<br><span>SUSPECTS</span> »')}</div>
+ <div class="abs" style="left:110px;right:110px;top:560px">
+   {A('left',0.3,inner='<div class="card check row"><span class="ko">📲</span>Valide sur ton appli</div>')}
+   {A('left',0.6,inner='<div class="card check row"><span class="ko">🔢</span>Lis-moi le code</div>')}
+ </div>""")
+    s.append(f"""
+ <div class="abs center" style="top:330px">{A('pop',0,inner=emo('💸',230))}</div>
+ <div class="abs center" style="top:760px">{A('stamp',0.3,inner='<span class="stamp" style="font-size:66px">TU VALIDES SON VIREMENT</span>')}</div>""")
+    s.append(f"""
+ <div class="abs center" style="top:180px">{A('pop',0,inner='<span class="chip yel" style="font-size:54px">🎭 Spoofing</span>')}</div>
+ <div class="abs card" style="left:150px;right:150px;top:400px;padding:30px;text-align:center">{A('pop',0.3,inner='<div class="num" style="font-size:150px;color:#E5484D;white-space:nowrap">245 M€</div><div class="sub">en 6 mois · 1er semestre 2025</div>')}</div>
+ <div class="abs center" style="top:850px">{A('pop',0.6,inner='<span class="chip">Banque de France · OSMP</span>')}</div>""")
+    s.append(f"""
+ <div class="abs center title" style="top:190px;font-size:88px">{A('up',0,inner='TA BANQUE<br><span>JAMAIS</span>')}</div>
+ <div class="abs" style="left:110px;right:110px;top:520px">
+   {A('left',0.2,inner='<div class="card check row"><span class="ko">✕</span>« Valide pour annuler »</div>')}
+   {A('left',0.5,inner='<div class="card check row"><span class="ko">✕</span>« Lis-moi le code »</div>')}
+ </div>""")
+    s.append(f"""
+ <div class="abs center" style="top:220px">{A('pop',0,inner=emo('📵',200))}</div>
+ <div class="abs" style="left:110px;right:110px;top:560px">
+   {A('left',0.2,inner='<div class="card check row"><span class="ok">✓</span>Raccroche</div>')}
+   {A('left',0.45,inner='<div class="card check row"><span class="ok">💳</span>Rappelle le n° au dos</div>')}
+ </div>""")
+    s.append(f"""
+ <div class="abs center" style="top:220px">{A('pop',0,inner='<span class="chip red" style="font-size:52px">DOSSIER COMPLET</span>')}</div>
+ <div class="abs center title" style="top:400px;font-size:90px">{A('up',0.1,inner="6 ARNAQUES<br>QUI VIDENT<br>TON <span>COMPTE</span>")}</div>
+ <div class="abs center" style="top:900px">{A('pulse',0.45,inner='<span class="chip blue" style="font-size:56px;padding:22px 44px">▶ SUR YOUTUBE</span>')}</div>""")
+    return s
+
 EXTRA_CSS = '''
 .alarm{background:rgba(229,72,77,0);transition:none;pointer-events:none}
 .alarm.on{background:rgba(229,72,77,.28);outline:10px solid #E5484D}
 .dots{display:inline-grid;grid-template-columns:repeat(10,44px);gap:12px}
 .dots i{width:44px;height:44px;border-radius:50%;background:#FBF9F3;border:5px solid #1B1B1B;display:block}
 .dots i.on{background:#2F4FE0}
+#cap{position:absolute;left:70px;right:70px;top:1330px;text-align:center;font-family:D;font-weight:900;font-size:56px;line-height:1.15;color:#1B1B1B;white-space:nowrap}
+#cap span{background:#FFD23F;border:7px solid #1B1B1B;border-radius:22px;padding:10px 26px;box-shadow:10px 10px 0 #1B1B1B;-webkit-box-decoration-break:clone;box-decoration-break:clone}
 '''
 
-def build(video, lang, durs, out):
+def build(video, lang, durs, out, caps=None):
     L = TX[video][lang]; rtl = lang != 'fr'
-    sc = {'binance':scenes_binance,'anthropic':scenes_anthropic,'usa':scenes_usa}[video](L, rtl)
+    sc = {'binance':scenes_binance,'anthropic':scenes_anthropic,'usa':scenes_usa,'onepw':scenes_onepw,'bel0':scenes_bel0,'godf':scenes_godf,'iaweek':scenes_iaweek,'rumeur':scenes_rumeur,'ergo':scenes_ergo,'ergo2':scenes_ergo2,'bred':scenes_bred,'pony':scenes_pony,'rsi':scenes_rsi,'gemlive':scenes_gemlive,'macompta':scenes_macompta,'nsa':scenes_nsa,'linux':scenes_linux,'onprem':scenes_onprem,'top5p':scenes_top5p,'pompe':scenes_pompe,'fauxcons':scenes_fauxcons}[video](L, rtl)
     assert len(sc) == len(durs), (len(sc), len(durs))
     t = 0; secs = []
     for i, (h, d) in enumerate(zip(sc, durs)):
@@ -262,12 +1028,12 @@ def build(video, lang, durs, out):
     html = f'''<!doctype html><html><head><meta charset="utf-8"><link rel="stylesheet" href="../engine/base.css"><style>{EXTRA_CSS}</style></head>
 <body class="{'rtl' if rtl else ''}" dir="{'rtl' if rtl else 'ltr'}" data-total="{t:.3f}"><div id="bg"></div><div id="prog"></div>
 {''.join(secs)}
-<div id="brand" dir="ltr"><b>TECH EXPLIQUÉE</b></div>
+<div id="brand" dir="ltr"><b>TECH EXPLIQUÉE</b></div><div id="cap"></div><script>window.CAPS={json.dumps(caps or [])};</script>
 <script src="../engine/engine.js"></script></body></html>'''
     open(out, 'w').write(html)
     return t
 
 if __name__ == '__main__':
-    v, l, d = sys.argv[1], sys.argv[2], json.loads(sys.argv[3])
+    v, l, d = sys.argv[1], sys.argv[2], json.loads(sys.argv[3]); caps=json.loads(sys.argv[4]) if len(sys.argv)>4 else None
     os.makedirs('/home/claude/te/pages', exist_ok=True)
-    print(build(v, l, d, f'/home/claude/te/pages/{v}_{l}.html'))
+    print(build(v, l, d, f'/home/claude/te/pages/{v}_{l}.html', caps))

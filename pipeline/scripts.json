@@ -1,0 +1,54 @@
+{
+ "binance": {
+  "fr": [
+   "Un entretien d'embauche… qui a coûté six milliards de dollars !",
+   "Septembre. Un ingénieur de Binance cherche un nouveau job. Un recruteur le contacte, sur un vrai site d'emploi. Deux entretiens en visio. Tout a l'air pro.",
+   "Puis on lui donne un petit exercice de code, à faire sur son ordinateur de travail. Sauf que l'exercice… c'est un logiciel espion !",
+   "Le 29 octobre, plus de six milliards de dollars quittent les portefeuilles de Binance. Le plus gros vol crypto de l'histoire ! Le FBI accuse TraderTraitor : des pirates nord-coréens.",
+   "Ils n'ont pas cassé le chiffrement. Ils ont piégé un humain. Un recruteur te demande de lancer un fichier sur ton PC ? C'est NON !",
+   "Mais si demain, c'étaient les maths qui lâchaient ? Une IA a déjà aidé à casser RSA-260, un défi vieux de trente-cinq ans. Ta banque utilise RSA-2048, bien plus solide… pour l'instant. La suite, dans notre vidéo sur RSA !"
+  ],
+  "ar": [
+   "مقابلةُ عمل... كلّفت ستةَ مليارات دولار!",
+   "في سبتمبر، كان مهندسٌ في بايننس يبحث عن عمل جديد. تواصل معه مُجنِّدٌ عبر موقع توظيف حقيقي. مقابلتان عبر الفيديو، وكلُّ شيء يبدو احترافيًا.",
+   "ثم طُلب منه تمرينٌ برمجيٌّ صغير على حاسوب عمله. لكنّ التمرين... كان برنامجَ تجسّس!",
+   "في التاسع والعشرين من أكتوبر، خرج أكثرُ من ستة مليارات دولار من محافظ بايننس. أكبرُ سرقة عملات رقمية في التاريخ! ويتّهم مكتبُ التحقيقات الفيدرالي مجموعةَ تريدر ترايتور: قراصنةً من كوريا الشمالية.",
+   "لم يكسروا التشفير، بل خدعوا إنسانًا. إن طلب منك مُجنِّدٌ تشغيلَ ملف على جهازك... فالجواب: لا!",
+   "لكن ماذا لو انهارت الرياضيات نفسُها غدًا؟ لقد ساعد ذكاءٌ اصطناعي على كسر آر إس إيه مئتين وستين، تحدٍّ عمرُه خمسةٌ وثلاثون عامًا. بنكُك يستخدم آر إس إيه ألفين وثمانيةً وأربعين، وهو أقوى بكثير... حتى الآن. التتمّة في فيديو آر إس إيه!"
+  ],
+  "darija": [
+   "واحد الأونترفيو ديال الخدمة... خسّر ستة دلمليار ديال الدولار!",
+   "فشتنبر، واحد المهندس فبينانس كان كيقلب على خدمة جديدة. تواصل معاه واحد الريكروتور فسيت ديال الخدمة حقيقي. جوج أونترفيوات بالفيديو، وكلشي باين بروفيسيونيل.",
+   "من بعد عطاوه واحد التمرين صغير ديال الكود، يديرو فالبي سي ديال الخدمة. ولكن داك التمرين... كان برنامج ديال التجسس!",
+   "نهار تسعة وعشرين أكتوبر، خرجو كثر من ستة دلمليار ديال الدولار من البزطامات ديال بينانس. أكبر سرقة ديال الكريبتو فالتاريخ! والإف بي آي كيتهم تريدر ترايتور: هاكرز من كوريا الشمالية.",
+   "ما هرسوش التشفير، شمتو بنادم. إلا شي ريكروتور طلب منك تخدم شي فيشيي فالبي سي ديالك... قول ليه: لا!",
+   "ولكن إلا غدا الرياضيات هي اللي طاحت؟ واحد الذكاء الاصطناعي ديجا عاون باش يتهرس آر إس إيه ميتين وستين، تحدي عندو خمسة وتلاتين عام. البنكة ديالك خدامة بآر إس إيه ألفين وتمنية وربعين، قوية بزاف... حتى لدابا. الباقي فالفيديو ديال آر إس إيه!"
+  ]
+ },
+ "anthropic": {
+  "fr": [
+   "Le patron d'une des plus grosses IA du monde vient d'appuyer sur le frein !",
+   "Dario Amodei dirige Anthropic, l'entreprise derrière Claude. Il le dit lui-même : depuis cet été, l'IA avance beaucoup plus vite. Parce que l'IA aide maintenant à construire… la prochaine IA.",
+   "Alors il repousse l'entraînement de son prochain modèle : de novembre à janvier. Au moins six semaines de retard. Et plus de cent ingénieurs passent sur la sécurité.",
+   "Aucun incident n'a déclenché ça. C'est de la prudence.",
+   "Et il va plus loin : il demande une loi pour que l'État puisse tester les IA les plus puissantes… et bloquer leur sortie si la sécurité ne suit pas. Le patron d'OpenAI appelle, lui aussi, à encadrer l'IA.",
+   "Ralentir l'IA : sagesse, ou erreur face à la concurrence ? Dis-le en commentaire !"
+  ],
+  "ar": [
+   "رئيسُ واحدةٍ من أكبر شركات الذكاء الاصطناعي في العالم ضغط للتوّ على الفرامل!",
+   "داريو أمودي يقود أنثروبيك، الشركةَ التي تقف وراء كلود. ويقولها بنفسه: منذ هذا الصيف، يتقدّم الذكاء الاصطناعي أسرعَ بكثير، لأنه صار يساعد في بناء... الذكاء الاصطناعي التالي.",
+   "لذلك أجّل تدريبَ نموذجه القادم من نوفمبر إلى يناير: ستةُ أسابيع على الأقل. وانتقل أكثرُ من مئة مهندس إلى العمل على الأمان.",
+   "لم يقع أيُّ حادث وراء هذا القرار. إنه الحذر فقط.",
+   "بل يذهب أبعد: يطالب بقانون يسمح للدولة باختبار أقوى أنظمة الذكاء الاصطناعي... ومنعِ إطلاقها إذا لم يكن الأمان كافيًا. ورئيسُ أوبن إيه آي يدعو هو أيضًا إلى تقنين الذكاء الاصطناعي.",
+   "إبطاءُ الذكاء الاصطناعي: حكمةٌ أم خطأ أمام المنافسة؟ أخبرنا في التعليقات!"
+  ],
+  "darija": [
+   "المدير ديال وحدة من أكبر شركات الذكاء الاصطناعي فالعالم، يالاه ضغط على الفران!",
+   "داريو أمودي هو اللي كيسيّر أنثروبيك، الشركة اللي وراء كلود. وهو بنفسو كيقولها: من هاد الصيف، الذكاء الاصطناعي ولّا كيمشي بزربة كبيرة، حيت ولّا كيعاون يبني... الذكاء الاصطناعي اللي جاي.",
+   "داكشي علاش أخّر التدريب ديال الموديل الجاي من نونبر ليناير: ستة سيمانات على الأقل. وكثر من مية مهندس دازو يخدمو على الأمان.",
+   "ما وقع حتى شي حادث. غير الحذر.",
+   "وزاد كثر: كيطالب بقانون باش الدولة تقدر تجرب أقوى أنظمة الذكاء الاصطناعي... وتمنع خروجها إلا كان الأمان ماشي كافي. والمدير ديال أوبن إيه آي حتى هو كيطالب يتقنن الذكاء الاصطناعي.",
+   "نبطّأو الذكاء الاصطناعي: حكمة ولا غلطة قدام المنافسة؟ قولها لينا فالكومونتير!"
+  ]
+ }
+}
