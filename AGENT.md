@@ -28,7 +28,7 @@ Comptes : TikTok @tech.explique, Instagram @tech.expliquee, YouTube @techexpliqu
   2. Exécuter tout le contenu de `pipeline/browser/tts_helpers.js` avec `javascript_tool`. La clé (`localStorage.te_key`) et le token GitHub (`localStorage.te_gh`) sont déjà dans ce navigateur : **ne jamais les afficher ni les écrire ailleurs**.
   3. `window.SP={cle:[paragraphes]}; runShorts()`, puis relire `JSON.stringify(SR)` toutes les 1 à 2 min jusqu'à `SR.done`. L'audio est envoyé dans `audio/<cle>_fr.wav` du repo. Ensuite `git pull`.
   4. Dans les paragraphes destinés au TTS, écrire **les nombres en toutes lettres**. Dans `ep.json` (sous-titres), écrire les chiffres. Pour un séparateur de milliers, écrire `1_000` : il devient `1 000`.
-  5. Erreur 429 (quota) : attendre et réessayer plus tard. Si le quota du jour est épuisé, l'indiquer dans le résumé et publier ce qui est prêt.
+  5. Plusieurs clés Gemini sont stockées dans `localStorage.te_keys` : `withKeys()` passe automatiquement à la clé suivante sur une erreur 429. Si toutes les clés sont épuisées : Si le quota du jour est épuisé, l'indiquer dans le résumé et publier ce qui est prêt.
 
 ## 4. Fabriquer un Short (clé = `<k>`)
 1. `ep.json["<k>_fr"]` = liste des paragraphes affichés (avec chiffres).

@@ -1,6 +1,10 @@
 // À exécuter (javascript_tool) dans un onglet du navigateur intégré ouvert sur https://generativelanguage.googleapis.com/v1beta/
 // Prérequis : localStorage.te_key (clé Gemini) et localStorage.te_gh (token GitHub) déjà enregistrés dans ce navigateur.
-window.KEY=localStorage.te_key;
+// Plusieurs clés : localStorage.te_keys = JSON ["cle1","cle2",...] ; rotation automatique sur 429 (quota).
+window.KEYS=(()=>{try{const a=JSON.parse(localStorage.te_keys||'[]');return a.length?a:[localStorage.te_key]}catch(e){return [localStorage.te_key]}})();
+window.KI=+(localStorage.te_ki||0)%KEYS.length;window.KEY=KEYS[KI];
+window.nextKey=()=>{KI=(KI+1)%KEYS.length;localStorage.te_ki=KI;window.KEY=KEYS[KI];return KI};
+window.withKeys=async(fn)=>{let last;for(let n=0;n<KEYS.length;n++){try{return await fn()}catch(e){last=e;if(String(e.message).startsWith('429'))nextKey();else throw e}}throw last};
 window.TAG={"fr":"[voix d'homme, français natif, ton énervé et exaspéré, très rapide et percutant, aucune pause au début] "};
 window.TAGL="[voix d'homme, français natif, ton dynamique, clair et pédagogique de vulgarisateur, rythme soutenu, aucune pause au début] ";
 window.genPCM=async(text)=>{const body={contents:[{parts:[{text:TAG.fr+text}]}],generationConfig:{responseModalities:['AUDIO'],speechConfig:{voiceConfig:{prebuiltVoiceConfig:{voiceName:'Fenrir'}}}}};
@@ -14,5 +18,6 @@ window.ghPut2=async(path,bytes,msg)=>{let s='';for(let i=0;i<bytes.length;i+=327
 // Renvoie un tableau JSON (texte) des temps de début de chaque paragraphe. Modèles : 'gemini-3.5-flash' puis 'gemini-3.5-flash-lite' si 503.
 window.alignP=async(pcm,paras,model)=>{const w=wavFrom(pcm);let s='';for(let i=0;i<w.length;i+=32768)s+=String.fromCharCode.apply(null,w.subarray(i,i+32768));const prompt="Voici un audio et la liste numérotée des paragraphes lus dans l'ordre. Pour chaque paragraphe, donne le temps (en secondes, précision 0,1 s) où il COMMENCE dans l'audio. Réponds uniquement avec un tableau JSON de nombres.\n\n"+paras.map((p,i)=>(i+1)+'. '+p).join('\n');const body={contents:[{parts:[{inlineData:{mimeType:'audio/wav',data:btoa(s)}},{text:prompt}]}],generationConfig:{responseMimeType:'application/json'}};const r=await fetch('/v1beta/models/'+model+':generateContent',{method:'POST',headers:{'x-goog-api-key':KEY,'content-type':'application/json'},body:JSON.stringify(body)});const j=await r.json();return r.ok?j.candidates[0].content.parts.map(p=>p.text).join(''):r.status+JSON.stringify(j).slice(0,200);};
 // Lot pour Shorts : window.SP={cle:[paragraphes TTS]} puis lancer runShorts() ; lire window.SR ensuite (SR.done=true à la fin).
-window.runShorts=()=>{window.SR={};(async()=>{for(const k of Object.keys(SP)){for(let t=0;t<3;t++){try{const pcm=await genPCM(SP[k].join(' '));const g=gapsOf(pcm);const gh=await ghPut2('audio/'+k+'_fr.wav',wavFrom(pcm),k+' audio');SR[k]={dur:pcm.length/48000,gaps:g.gaps,gh};let al=null;for(const m of ['gemini-3.5-flash','gemini-3.5-flash-lite']){al=await alignP(pcm,SP[k],m);if(!/^[45]\d\d/.test(String(al)))break}SR[k].al=al;break}catch(e){SR[k+'_err']=e.message;await new Promise(r=>setTimeout(r,20000))}}}SR.done=true})();return 'started'};
-'helpers ok';
+window.runShorts=()=>{window.SR={};(async()=>{for(const k of Object.keys(SP)){for(let t=0;t<3;t++){try{const pcm=await withKeys(()=>genPCM(SP[k].join(' ')));const g=gapsOf(pcm);const gh=await ghPut2('audio/'+k+'_fr.wav',wavFrom(pcm),k+' audio');SR[k]={dur:pcm.length/48000,gaps:g.gaps,gh};let al=null;for(const m of ['gemini-3.5-flash','gemini-3.5-flash-lite']){al=await alignP(pcm,SP[k],m);if(!/^[45]\d\d/.test(String(al)))break}SR[k].al=al;break}catch(e){SR[k+'_err']=e.message;await new Promise(r=>setTimeout(r,20000))}}}SR.done=true})();return 'started'};
+// Vidéo longue : const pcm=await withKeys(()=>genL(texte));
+'helpers ok · '+KEYS.length+' clé(s)';
