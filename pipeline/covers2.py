@@ -22,17 +22,10 @@ C={
 'top5p':('TOP 5 · 2026','LES 5 PIRATAGES<br>LES PLUS<br><span>FOUS</span>','🔓'),
 'pompe':('ARNAQUE · CARTE BANCAIRE','LE PLEIN QUI<br><span>VIDE</span> TON<br>COMPTE','⛽'),
 'fauxcons':('ARNAQUE · BANQUE','CE N’EST PAS<br>TA <span>BANQUE</span>','📞'),
+'aveu':('OPENAI × ANTHROPIC','LEURS IA ONT<br>TROUVÉ UNE<br><span>FAILLE</span>','🔓'),
+'btcq':('ALERTE · BITCOIN','BITCOIN<br><span>−10 %</span><br>EN 24 H','📉'),
 'cartes':('ALERTE · CARTES BANCAIRES','+ DE <span>700&nbsp;000</span><br>CARTES<br>VOLÉES','💳'),
 'godf':('PIRATAGES 2026 · ÉP.4','CE VIRUS<br>LIT TES <span>SMS</span>&nbsp;!','📱'),
-'chu':('ALERTE · DONNÉES DE SANTÉ','SOIGNÉ À<br><span>BORDEAUX</span>&nbsp;?','🏥'),
-'ps5photo':('ARNAQUE · VINTED','TU PAIES<br>UNE <span>PHOTO</span>&nbsp;?','🎮'),
-'metapub':('ARNAQUE · FACEBOOK','CETTE PUB<br>EST UNE<br><span>ARNAQUE</span>','💰'),
-'gironum':('ALERTE · FUITE','TA <span>MAIRIE</span><br>PIRATÉE&nbsp;?','🏛️'),
-'chromep256':('ALERTE · CHROME','CHROME VA<br><span>BLOQUER</span><br>DES SITES','⛔'),
-'chu2':('ALERTE · DONNÉES DE SANTÉ','SOIGNÉ À<br><span>BORDEAUX</span>&nbsp;?','🏥'),
-'ps52':('ARNAQUE · VINTED','TU PAIES<br>UNE <span>PHOTO</span>&nbsp;?','🎮'),
-'meta2':('ARNAQUE · FACEBOOK','CETTE PUB<br>EST UNE<br><span>ARNAQUE</span>','💰'),
-'meta4':('ARNAQUE · FACEBOOK','CETTE PUB<br>EST UNE<br><span>ARNAQUE</span>','💰'),
 }
 for k,(chip,title,emo) in C.items():
     html=f'''<!doctype html><html><head><meta charset="utf-8"><link rel="stylesheet" href="../engine/base.css"><style>
