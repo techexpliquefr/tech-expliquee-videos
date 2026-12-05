@@ -1305,6 +1305,11 @@ def scenes_chromep256(L, rtl):
  <div class="abs center" style="top:960px">{A('pulse',0.45,inner='<span class="chip blue" style="font-size:56px;padding:22px 44px">▶ ABONNE-TOI</span>')}</div>""")
     return s
 
+TX['chu2']={'fr':dict()}; TX['meta4']={'fr':dict()}; TX['ps52']={'fr':dict()}; TX['meta2']={'fr':dict()}
+def scenes_chu2(L,rtl): s=scenes_chu(L,rtl); return [s[i] for i in (0,1,3,4,6,7,8)]
+def scenes_ps52(L,rtl): s=scenes_ps5photo(L,rtl); return [s[i] for i in (0,1,3,4,6,7,8)]
+def scenes_meta2(L,rtl): s=scenes_metapub(L,rtl); return [s[i] for i in (0,2,3,5,6,7,8)]
+
 EXTRA_CSS = '''
 .alarm{background:rgba(229,72,77,0);transition:none;pointer-events:none}
 .alarm.on{background:rgba(229,72,77,.28);outline:10px solid #E5484D}
@@ -1316,14 +1321,27 @@ EXTRA_CSS = '''
 #cap span{background:#FFD23F;border:7px solid #1B1B1B;border-radius:22px;padding:10px 26px;box-shadow:10px 10px 0 #1B1B1B;-webkit-box-decoration-break:clone;box-decoration-break:clone}
 '''
 
+DARK_CSS = '''
+:root{--ink:#F4F1E8;--cream:#0B0E14;--paper:#161B25;--dot:#1F2633}
+body{color:#F4F1E8}
+.card{box-shadow:14px 14px 0 #E5484D}
+.chip{color:#0B0E14}
+.chip.red,.chip.blue{color:#FFFFFF}
+.chip.yel{color:#0B0E14;border-color:#0B0E14}
+.stamp{background:rgba(11,14,20,.88)}
+.ok,.ko{border-color:#0B0E14}
+#brand b{background:#E5484D;color:#FFFFFF}
+.title{text-shadow:0 6px 0 rgba(0,0,0,.35)}
+'''
+
 def build(video, lang, durs, out, caps=None):
     L = TX[video][lang]; rtl = lang != 'fr'
-    sc = {'binance':scenes_binance,'anthropic':scenes_anthropic,'usa':scenes_usa,'onepw':scenes_onepw,'bel0':scenes_bel0,'godf':scenes_godf,'iaweek':scenes_iaweek,'rumeur':scenes_rumeur,'ergo':scenes_ergo,'ergo2':scenes_ergo2,'bred':scenes_bred,'pony':scenes_pony,'rsi':scenes_rsi,'gemlive':scenes_gemlive,'macompta':scenes_macompta,'nsa':scenes_nsa,'linux':scenes_linux,'onprem':scenes_onprem,'top5p':scenes_top5p,'pompe':scenes_pompe,'fauxcons':scenes_fauxcons,'cartes':scenes_cartes,'chu':scenes_chu,'ps5photo':scenes_ps5photo,'metapub':scenes_metapub,'gironum':scenes_gironum,'chromep256':scenes_chromep256}[video](L, rtl)
+    sc = {'binance':scenes_binance,'anthropic':scenes_anthropic,'usa':scenes_usa,'onepw':scenes_onepw,'bel0':scenes_bel0,'godf':scenes_godf,'iaweek':scenes_iaweek,'rumeur':scenes_rumeur,'ergo':scenes_ergo,'ergo2':scenes_ergo2,'bred':scenes_bred,'pony':scenes_pony,'rsi':scenes_rsi,'gemlive':scenes_gemlive,'macompta':scenes_macompta,'nsa':scenes_nsa,'linux':scenes_linux,'onprem':scenes_onprem,'top5p':scenes_top5p,'pompe':scenes_pompe,'fauxcons':scenes_fauxcons,'cartes':scenes_cartes,'chu':scenes_chu,'ps5photo':scenes_ps5photo,'metapub':scenes_metapub,'gironum':scenes_gironum,'chromep256':scenes_chromep256,'chu2':scenes_chu2,'ps52':scenes_ps52,'meta2':scenes_meta2,'meta4':scenes_meta2}[video](L, rtl)
     assert len(sc) == len(durs), (len(sc), len(durs))
     t = 0; secs = []
     for i, (h, d) in enumerate(zip(sc, durs)):
         secs.append(f'<section class="scene" data-s="{t:.3f}" data-e="{t+d:.3f}">{h}</section>'); t += d
-    html = f'''<!doctype html><html><head><meta charset="utf-8"><link rel="stylesheet" href="../engine/base.css"><style>{EXTRA_CSS}</style></head>
+    html = f'''<!doctype html><html><head><meta charset="utf-8"><link rel="stylesheet" href="../engine/base.css"><style>{EXTRA_CSS}{DARK_CSS if os.environ.get("TE_THEME")=="dark" else ""}</style></head>
 <body class="{'rtl' if rtl else ''}" dir="{'rtl' if rtl else 'ltr'}" data-total="{t:.3f}"><div id="bg"></div><div id="prog"></div>
 {''.join(secs)}
 <div id="brand" dir="ltr"><b>TECH EXPLIQUÉE</b></div><div id="cap"></div><script>window.CAPS={json.dumps(caps or [])};</script>

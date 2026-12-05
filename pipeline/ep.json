@@ -237,5 +237,41 @@
   "Pourquoi ? Le 2 décembre, la NSA et deux autres agences américaines ont indiqué qu'une entreprise d'IA avait signalé une découverte touchant un chiffrement utilisé aujourd'hui. Aucun algorithme n'a été nommé, et certains experts doutent qu'il soit vraiment cassé.",
   "Ton réflexe : garde ton navigateur à jour. Et si une alerte plein écran apparaît, ne clique pas sur « continuer » à la légère.",
   "Abonne-toi pour comprendre la tech avant tout le monde !"
+ ],
+ "chu2_fr": [
+  "Soigné au CHU de Bordeaux ? Tes données sont peut-être sur le dark web.",
+  "Le CHU le confirme : près de 4 millions de personnes concernées. Données personnelles et de santé.",
+  "Selon les pirates : adresses, téléphones, et plus de 3,4 millions de numéros de Sécurité sociale.",
+  "Et aussi des diagnostics et des ordonnances. Ça, ce n'est pas encore vérifié.",
+  "Le vrai danger : de faux appels « Assurance maladie » ou « mutuelle »… qui connaissent déjà ta vie.",
+  "Ton réflexe : ne donne jamais tes codes ni ta carte. Raccroche, et rappelle le numéro officiel.",
+  "Envoie ça à ceux qui ont été soignés à Bordeaux."
+ ],
+ "ps52_fr": [
+  "Tu achètes une PS5 sur Vinted… et tu reçois une photo ?",
+  "Depuis GTA 6, les recherches de PS5 ont presque doublé sur Leboncoin. Les escrocs en profitent.",
+  "Annonce à 380 euros, vraie photo de console. Mais tout en bas : « Vous achetez uniquement une photographie de la PS5. »",
+  "Tu paies une console… et tu reçois une image. Parfois même un carton vide.",
+  "Ton réflexe : lis toute l'annonce, même les hashtags. Prix trop bas ? Méfiance.",
+  "Paie toujours via la plateforme. Sur Vinted, tu as 2 jours après la livraison pour signaler.",
+  "Envoie ça à celui qui veut une PS5 pour Noël."
+ ],
+ "meta2_fr": [
+  "Cette pub avec une star qui te promet de doubler ton argent ? C'est une arnaque.",
+  "Ce sont de fausses vidéos de célébrités, fabriquées par IA. Et l'Europe accuse Meta de ne pas les bloquer.",
+  "Sur 893 pubs suspectes signalées par des associations, seulement 27 % ont été retirées.",
+  "Meta risque jusqu'à 6 % de son chiffre d'affaires mondial. Meta conteste, rien n'est encore tranché.",
+  "Ton réflexe : rendement garanti, offre de 24 heures, star qui recommande ? Arnaque.",
+  "Les lèvres ne collent pas à la voix ? C'est un deepfake. Et jamais ta carte bancaire.",
+  "Envoie ça à quelqu'un qui scrolle Facebook toute la journée."
+ ],
+ "meta4_fr": [
+  "Cette pub avec une star qui te promet de doubler ton argent ? C'est une arnaque.",
+  "Ce sont de fausses vidéos de célébrités, fabriquées par IA. Et l'Europe accuse Meta de ne pas les bloquer.",
+  "Sur 893 pubs suspectes signalées par des associations, seulement 27 % ont été retirées.",
+  "Meta risque jusqu'à 6 % de son chiffre d'affaires mondial. Meta conteste, rien n'est encore tranché.",
+  "Ton réflexe : rendement garanti, offre de 24 heures, star qui recommande ? Arnaque.",
+  "Les lèvres ne collent pas à la voix ? C'est un deepfake. Et jamais ta carte bancaire.",
+  "Envoie ça à quelqu'un qui scrolle Facebook toute la journée."
  ]
 }
