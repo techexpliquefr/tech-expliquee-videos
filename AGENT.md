@@ -8,10 +8,17 @@ Comptes : TikTok @tech.explique, Instagram @tech.expliquee, YouTube @techexpliqu
 - **Sujets** : choisis avec **vidIQ** à chaque run (outliers Shorts en `fr`, keyword_research `matching_terms` / `country_search` FR, trending). Priorité : arnaques du quotidien, alertes cyber, IA grand public, actu tech du jour. **Rien de lié au Maroc.**
 - **Titres et accroches** : mots recherchés (« arnaque », « hacker », « mot de passe », « IA »), on tutoie le spectateur, on nomme le danger concret. Pas de jargon.
 - **Aucun être vivant** dans les visuels : ni humains, ni animaux, ni insectes, ni poissons (ex. pas de 🐞 🎣 🙈 🙋 🗣️ 👂). Utiliser des objets et des symboles.
-- **Shorts : 40 à 50 s**, 8 à 9 paragraphes, environ 150 à 170 mots. Une **cover sombre** (`covers2.py`) est ajoutée en première image (0,3 s).
+- **Shorts : 28 à 35 s** (format v2 du 5 déc. 2026), 6 à 7 paragraphes, environ 90 à 110 mots. Plus de cover collée au début : la 1re image EST l'accroche (`make_short2.sh`). La cover sombre reste générée pour la grille, choisir l'image via `thumbnailOffset` (≈600 ms).
 - **Mention IA** = bouton de la plateforme (`isAiGenerated: true`), **jamais** une ligne dans la légende.
 - Série « Les piratages de 2026 » : la numérotation des épisodes doit rester cohérente (dernier épisode publié : ép. 7 « plugins »).
 - Ne jamais republier un sujet déjà publié : vérifier les posts Buffer des 14 derniers jours avant de choisir.
+
+## 0. Diagnostic du 5 déc. 2026 (à lire avant tout — détail dans `docs/analyse-2026-12-05.md`)
+- **TikTok : ~45 % des vidéos ont fait 0 à 5 vues.** Ça arrive les jours à 5-8 posts et quand deux posts sont à moins de 3 h d'écart : le compte est bridé. → **TikTok : 3 posts/jour MAXIMUM, au moins 4 h d'écart** (12:30, 17:30, 21:30). Instagram : 4/jour max (12:00, 15:00, 18:00, 21:00), jamais deux posts à moins de 2 h.
+- **Rétention trop faible** : 4 à 9 s regardées sur des vidéos de 45-50 s (10-20 %). → vidéos de 28-35 s, une info par phrase, pas de contexte inutile.
+- **Format « diapo beige » sans son** : les Reels/TikTok qui cartonnent dans la niche FR (vidIQ) ont fond sombre très contrasté, musique de fond et bruitages, texte d'accroche visible dès la 1re image. → `make_short2.sh` : thème sombre, musique (`pipeline/music/bed.mp3`), whoosh à chaque scène.
+- **Sujets trop techniques** (post-quantique, Netfilter, Bel-0, Ergo) : 0 partage. Les outliers FR sont des **alertes + solution concrète** sur le téléphone du spectateur (« ATTENTION : tout le monde sur iPhone », « Ton iPhone t'écoute ? voici comment désactiver », « codes secrets »). → **au moins 2 vidéos sur 4 par jour = alerte pratique + réglage/réflexe** (toujours exact et vérifié : pas de mythe type « l'iPhone t'écoute » s'il est faux).
+- **0 partage** : finir par une raison d'envoyer la vidéo à quelqu'un (« Envoie ça à ta mère / à celui qui achète sur Vinted »), pas seulement « abonne-toi ».
 
 ## 1 bis. Rétention : l'objectif n°1 (leçon du Reel RSA : 2 172 vues, 18,9 s regardées en moyenne, 31 enregistrements, contre 7 à 13 s pour les autres)
 - **Objectif : plus de 15 s regardées en moyenne par Reel**, et des enregistrements et partages.
@@ -23,7 +30,7 @@ Comptes : TikTok @tech.explique, Instagram @tech.expliquee, YouTube @techexpliqu
 - **Analyse quotidienne au début de chaque run** : `list_posts` Instagram avec `includeMetrics:true` sur les 7 derniers jours. Classer les Reels selon `averageTimeWatched`, `saves` et `shares`. Noter dans le résumé les 2 meilleurs et les 2 pires, et en tirer une règle (sujet, accroche, format) à appliquer aux vidéos du jour.
 
 ## 2. Cadence
-- **Instagram + TikTok** : 4 vidéos par jour, aux créneaux 12:00, 15:00, 18:00 et 21:00 (heure de Casablanca = UTC+0). Si un créneau du jour est vide, le remplir. Pour une actu urgente, publier tout de suite (`shareNow`).
+- **Instagram** : 4 vidéos par jour max, créneaux 12:00, 15:00, 18:00, 21:00 (Casablanca = UTC+0), jamais deux posts à moins de 2 h. **TikTok** : 3 par jour max, créneaux 12:30, 17:30, 21:30, jamais deux posts à moins de 4 h (au-delà, TikTok donne 0 vue). Pour une actu urgente, `shareNow` en remplaçant un créneau (pas en plus).
 - **YouTube** (Buffer) : **3 vidéos maximum par 24 h glissantes** (sinon erreur « daily posting limit »), et **10 posts programmés maximum** dans la file. Vérifier les 24 h glissantes avant chaque programmation, en comptant les vidéos envoyées et celles programmées.
 - **Vidéo longue YouTube** (« Dossier », 8 à 10 min, pour que YouTube autorise des pubs au milieu) : 1 par semaine environ, sujet validé par vidIQ.
 
@@ -44,14 +51,16 @@ Comptes : TikTok @tech.explique, Instagram @tech.expliquee, YouTube @techexpliqu
 2. Écrire `scenes_<k>(L, rtl)` dans `gen.py` : une scène par paragraphe, en copiant le style de `scenes_pompe` / `scenes_linux` / `scenes_nsa`. Puis l'ajouter au dict (`'pompe':scenes_pompe,...`).
 3. Ajouter la cover dans `covers2.py` : `'<k>':('CHIP','TITRE<br><span>MOT</span>','emoji'),`.
 4. TTS (section 3), puis les frontières de paragraphes : pour chaque temps de début `t` renvoyé par `SR[k].al` (sauf 0), prendre dans `SR[k].gaps` le silence `[s,d]` dont la fin `s+d` est la plus proche de `t`. Si aucun silence n'est à moins d'environ 0,8 s, mettre `[t-0.1, 0.15]`. Il faut exactement `len(paragraphes)-1` frontières, dans l'ordre → `gaps_ep.json["<k>_fr"]={"dur":SR[k].dur,"gaps":[...]}`.
-5. `cd /home/claude/te && ./make_short.sh <k> <nom-fichier-fr>` : génère `videos/<nom>.mp4` et `covers/dark/<k>.png` dans le repo.
+5. `cd /home/claude/te && ./make_short2.sh <k> <nom-fichier-fr>` (format v2 : sombre, musique, whoosh, sans cover au début) : génère `videos/<nom>.mp4` et `covers/dark/<k>.png`. `make_short.sh` = ancien format, ne plus l'utiliser.
+   - Vérifier que la durée audio est cohérente (≈ 2,9-3,3 mots/s) et que les temps `SR[k].al` sont plausibles : si un paragraphe paraît durer 2× trop, la voix a pu lire une consigne ou répéter une phrase → régénérer sous une nouvelle clé.
+   - Dans `scenes_<k>`, le 2e argument de `A()` est une **fraction de la durée de la scène** (0 à 0,9), pas des secondes.
 6. **Vérifier avant de publier** : `python3 shoot.py /home/claude/te/pages/<k>_fr.html /tmp/x <t1> <t2> ...` sur 6 à 8 instants, regarder les images avec Read (texte qui déborde, émoji vivant, scène vide), corriger, refaire.
 7. Commit + push, vérifier l'URL raw (200), puis publier via Buffer.
 
 ## 5. Publication Buffer
 - Organisation `6b0f43874143c65cd42e51bd`. Canaux : TikTok `6b0f44f78541f09ecb10e7d8`, Instagram `6b0f44798541f09ecb10d5f3`, YouTube `6b0f590e8541f09ecb126d3a`.
-- Instagram : `metadata.instagram={type:"reel",shouldShareToFeed:true,isAiGenerated:true}`, vidéo avec `thumbnailOffset:100`. Légende : accroche, 2 ou 3 lignes de faits, une question 💬, « 🔔 Abonne-toi : une vidéo tech expliquée simplement chaque jour. », puis 6 à 8 hashtags.
-- TikTok : `metadata.tiktok={title:"...",isAiGenerated:true}`, `thumbnailOffset:100`, légende courte et hashtags.
+- Instagram : `metadata.instagram={type:"reel",shouldShareToFeed:true,isAiGenerated:true}`, vidéo avec `thumbnailOffset:600`. Légende courte : **1re ligne = mots-clés recherchés + accroche** (ex. « Arnaque Vinted : … »), 2 lignes de faits, le réflexe ✅, un appel au partage 📤, puis **3 à 5 hashtags précis** (#arnaque + 2-3 de niche : #arnaquevinted, #astuceiphone…). Jamais #maroc.
+- TikTok : `metadata.tiktok={title:"...",isAiGenerated:true}`, `thumbnailOffset:600`, légende = phrase recherchable (TikTok est un moteur de recherche) + 3 hashtags.
 - YouTube Short : `metadata.youtube={type:"short",title:"... #shorts",categoryId:"28",madeForKids:false,isAiGenerated:true,privacy:"public"}`.
 - `mode:"customScheduled"` + `dueAt` au format `2026-12-05T12:00:00+00:00` (Casablanca = UTC+0), ou `shareNow` pour l'urgent.
 
