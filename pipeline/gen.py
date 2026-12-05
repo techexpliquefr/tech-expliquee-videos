@@ -1254,6 +1254,57 @@ def scenes_gironum(L, rtl):
  <div class="abs center" style="top:930px">{A('pulse',0.45,inner='<span class="chip blue" style="font-size:56px;padding:22px 44px">▶ ABONNE-TOI</span>')}</div>""")
     return s
 
+TX['chromep256'] = {'fr': dict()}
+def scenes_chromep256(L, rtl):
+    s=[]
+    s.append(f"""
+ <div class="abs center" style="top:190px">{A('fade',-1,inner='<span class="chip red">ALERTE · CHROME</span>')}</div>
+ <div class="abs center title" style="top:330px">{A('fade',-1,inner="CHROME VA<br><span>BLOQUER</span><br>DES SITES")}</div>
+ <div class="abs" style="left:0;right:0;top:900px;display:flex;justify-content:center;gap:40px">{A('fade',-1,inner=emo('🌐',190))}{A('shake',0.4,inner=emo('⛔',190))}</div>""")
+    s.append(f"""
+ <div class="abs center" style="top:200px">{A('pop',0,inner='<span class="chip yel" style="font-size:54px">📅 annonce du 4 décembre</span>')}</div>
+ <div class="abs card" style="left:150px;right:150px;top:400px;padding:30px;text-align:center">{A('pop',0.2,inner='<div class="num" style="font-size:120px;color:#E5484D;white-space:nowrap">15 MARS</div><div class="sub">2027 · Chrome 164</div>')}</div>
+ <div class="abs center" style="top:820px">{A('stamp',0.5,inner='<span class="stamp" style="font-size:80px">P-256</span>')}</div>
+ <div class="abs center" style="top:1020px">{A('up',0.7,inner='<span class="chip" style="font-size:48px">plus de confiance</span>')}</div>""")
+    s.append(f"""
+ <div class="abs center" style="top:240px">{A('pop',0,inner=emo('🔒',230))}</div>
+ <div class="abs card" style="left:110px;right:110px;top:600px;padding:34px;text-align:center">{A('up',0.2,inner='<div style="font-family:D;font-weight:900;font-size:58px">Le petit cadenas =<br>tu es sur le <span style="color:#2F4FE0">vrai site</span></div>')}</div>
+ <div class="abs center" style="top:1000px">{A('pop',0.5,inner=emo('✅',150))}</div>""")
+    s.append(f"""
+ <div class="abs" style="left:110px;right:110px;top:220px">
+   {A('left',0.05,inner='<div class="card" style="display:flex;justify-content:space-between;align-items:center;padding:26px 40px;margin:20px 0"><span class="num" style="font-size:90px;color:#E5484D;white-space:nowrap">≈&nbsp;330</span><span class="sub">certificats d’autorités</span></div>')}
+   {A('left',0.3,inner='<div class="card" style="display:flex;justify-content:space-between;align-items:center;padding:26px 40px;margin:20px 0"><span class="num" style="font-size:90px;color:#2F4FE0">8</span><span class="sub">organisations</span></div>')}
+   {A('left',0.55,inner='<div class="card" style="display:flex;justify-content:space-between;align-items:center;padding:26px 40px;margin:20px 0"><span class="num" style="font-size:90px;color:#E5484D;white-space:nowrap">≈&nbsp;25&nbsp;%</span><span class="sub">des certificats</span></div>')}
+ </div>
+ <div class="abs center" style="top:1000px">{A('pop',0.85,inner='<span class="chip yel" style="font-size:48px">presque tous expirent avant mars</span>')}</div>""")
+    s.append(f"""
+ <div class="abs card" style="left:120px;right:120px;top:260px;padding:40px;text-align:center;background:#E5484D">{A('pop',0.05,inner='<div style="font-size:150px;line-height:1">⚠️</div><div style="font-family:D;font-weight:900;font-size:64px;color:#FBF9F3;margin-top:20px">Alerte de sécurité</div>')}</div>
+ <div class="abs center" style="top:820px">{A('stamp',0.4,inner='<span class="stamp" style="font-size:72px">PLEIN ÉCRAN</span>')}</div>""")
+    s.append(f"""
+ <div class="abs center" style="top:220px">{A('pop',0,inner=emo('🧭',200))}</div>
+ <div class="abs center" style="top:520px">{A('pop',0.2,inner='<span class="chip blue" style="font-size:70px;padding:20px 50px">Firefox aussi</span>')}</div>
+ <div class="abs center" style="top:760px">{A('up',0.45,inner='<span class="chip" style="font-size:56px">mais sans date</span>')}</div>""")
+    s.append(f"""
+ <div class="abs center title" style="top:180px;font-size:90px">{A('up',0,inner='POUR<span>QUOI</span> ?')}</div>
+ <div class="abs" style="left:0;right:0;top:400px;display:flex;justify-content:center;align-items:center;gap:30px">{A('pop',0.15,inner=emo('🤖',160))}{A('pop',0.3,inner='<span class="num" style="font-size:90px">→</span>')}{A('shake',0.45,inner=emo('🔐',160))}</div>
+ <div class="abs" style="left:110px;right:110px;top:660px">
+   {A('left',0.18,inner='<div class="card check row"><span class="ko">🏛️</span>Alerte NSA, 2 décembre</div>')}
+   {A('left',0.45,inner='<div class="card check row"><span class="ko">❓</span>Aucun algorithme nommé</div>')}
+   {A('left',0.72,inner='<div class="card check row"><span class="ok">🔬</span>Experts sceptiques</div>')}
+ </div>""")
+    s.append(f"""
+ <div class="abs center title" style="top:170px;font-size:84px">{A('up',0,inner='TON <span>RÉFLEXE</span>')}</div>
+ <div class="abs" style="left:110px;right:110px;top:400px">
+   {A('left',0.1,inner='<div class="card check row"><span class="ok">🔄</span>Navigateur à jour</div>')}
+   {A('left',0.4,inner='<div class="card check row"><span class="ko">⚠️</span>Alerte ? Ne force pas</div>')}
+ </div>
+ <div class="abs center" style="top:860px">{A('pop',0.7,inner=emo('🛡️',170))}</div>""")
+    s.append(f"""
+ <div class="abs center" style="top:240px">{A('pop',0,inner=emo('🔔',200))}</div>
+ <div class="abs center title" style="top:520px;font-size:84px">{A('up',0.15,inner="LA TECH<br>AVANT <span>TOUT LE MONDE</span>")}</div>
+ <div class="abs center" style="top:960px">{A('pulse',0.45,inner='<span class="chip blue" style="font-size:56px;padding:22px 44px">▶ ABONNE-TOI</span>')}</div>""")
+    return s
+
 EXTRA_CSS = '''
 .alarm{background:rgba(229,72,77,0);transition:none;pointer-events:none}
 .alarm.on{background:rgba(229,72,77,.28);outline:10px solid #E5484D}
@@ -1267,7 +1318,7 @@ EXTRA_CSS = '''
 
 def build(video, lang, durs, out, caps=None):
     L = TX[video][lang]; rtl = lang != 'fr'
-    sc = {'binance':scenes_binance,'anthropic':scenes_anthropic,'usa':scenes_usa,'onepw':scenes_onepw,'bel0':scenes_bel0,'godf':scenes_godf,'iaweek':scenes_iaweek,'rumeur':scenes_rumeur,'ergo':scenes_ergo,'ergo2':scenes_ergo2,'bred':scenes_bred,'pony':scenes_pony,'rsi':scenes_rsi,'gemlive':scenes_gemlive,'macompta':scenes_macompta,'nsa':scenes_nsa,'linux':scenes_linux,'onprem':scenes_onprem,'top5p':scenes_top5p,'pompe':scenes_pompe,'fauxcons':scenes_fauxcons,'cartes':scenes_cartes,'chu':scenes_chu,'ps5photo':scenes_ps5photo,'metapub':scenes_metapub,'gironum':scenes_gironum}[video](L, rtl)
+    sc = {'binance':scenes_binance,'anthropic':scenes_anthropic,'usa':scenes_usa,'onepw':scenes_onepw,'bel0':scenes_bel0,'godf':scenes_godf,'iaweek':scenes_iaweek,'rumeur':scenes_rumeur,'ergo':scenes_ergo,'ergo2':scenes_ergo2,'bred':scenes_bred,'pony':scenes_pony,'rsi':scenes_rsi,'gemlive':scenes_gemlive,'macompta':scenes_macompta,'nsa':scenes_nsa,'linux':scenes_linux,'onprem':scenes_onprem,'top5p':scenes_top5p,'pompe':scenes_pompe,'fauxcons':scenes_fauxcons,'cartes':scenes_cartes,'chu':scenes_chu,'ps5photo':scenes_ps5photo,'metapub':scenes_metapub,'gironum':scenes_gironum,'chromep256':scenes_chromep256}[video](L, rtl)
     assert len(sc) == len(durs), (len(sc), len(durs))
     t = 0; secs = []
     for i, (h, d) in enumerate(zip(sc, durs)):

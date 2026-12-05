@@ -226,5 +226,16 @@
   "Les pirates ne demandent pas de rançon : ils disent vouloir tout diffuser gratuitement.",
   "Ton réflexe : méfie-toi des e-mails et SMS qui citent ta mairie ou un document à signer. Ne clique pas, va toi-même sur le site officiel.",
   "Abonne-toi pour ne rater aucune alerte !"
+ ],
+ "chromep256_fr": [
+  "Ton site préféré pourrait bientôt s'ouvrir sur un gros écran d'alerte dans Chrome. Pourquoi ?",
+  "Le 4 décembre, Google a annoncé qu'à partir du 15 mars 2027, Chrome ne fera plus confiance à certains certificats de sécurité : ceux qui passent par une clé appelée P-256.",
+  "Ces certificats, c'est le petit cadenas : ils prouvent que tu es bien sur le vrai site.",
+  "Concernés : environ 330 autorités de certification, chez 8 organisations. Ça représente environ un quart des certificats en circulation… mais presque tous doivent expirer avant mars.",
+  "Les sites qui n'auront pas changé afficheront une alerte de sécurité en plein écran.",
+  "Firefox aussi s'éloigne de P-256, mais sans date pour l'instant.",
+  "Pourquoi ? Le 2 décembre, la NSA et deux autres agences américaines ont indiqué qu'une entreprise d'IA avait signalé une découverte touchant un chiffrement utilisé aujourd'hui. Aucun algorithme n'a été nommé, et certains experts doutent qu'il soit vraiment cassé.",
+  "Ton réflexe : garde ton navigateur à jour. Et si une alerte plein écran apparaît, ne clique pas sur « continuer » à la légère.",
+  "Abonne-toi pour comprendre la tech avant tout le monde !"
  ]
 }

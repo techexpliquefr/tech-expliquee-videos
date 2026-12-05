@@ -28,6 +28,7 @@ C={
 'ps5photo':('ARNAQUE · VINTED','TU PAIES<br>UNE <span>PHOTO</span>&nbsp;?','🎮'),
 'metapub':('ARNAQUE · FACEBOOK','CETTE PUB<br>EST UNE<br><span>ARNAQUE</span>','💰'),
 'gironum':('ALERTE · FUITE','TA <span>MAIRIE</span><br>PIRATÉE&nbsp;?','🏛️'),
+'chromep256':('ALERTE · CHROME','CHROME VA<br><span>BLOQUER</span><br>DES SITES','⛔'),
 }
 for k,(chip,title,emo) in C.items():
     html=f'''<!doctype html><html><head><meta charset="utf-8"><link rel="stylesheet" href="../engine/base.css"><style>
