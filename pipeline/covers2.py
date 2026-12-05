@@ -24,6 +24,10 @@ C={
 'fauxcons':('ARNAQUE · BANQUE','CE N’EST PAS<br>TA <span>BANQUE</span>','📞'),
 'cartes':('ALERTE · CARTES BANCAIRES','+ DE <span>700&nbsp;000</span><br>CARTES<br>VOLÉES','💳'),
 'godf':('PIRATAGES 2026 · ÉP.4','CE VIRUS<br>LIT TES <span>SMS</span>&nbsp;!','📱'),
+'chu':('ALERTE · DONNÉES DE SANTÉ','SOIGNÉ À<br><span>BORDEAUX</span>&nbsp;?','🏥'),
+'ps5photo':('ARNAQUE · VINTED','TU PAIES<br>UNE <span>PHOTO</span>&nbsp;?','🎮'),
+'metapub':('ARNAQUE · FACEBOOK','CETTE PUB<br>EST UNE<br><span>ARNAQUE</span>','💰'),
+'gironum':('ALERTE · FUITE','TA <span>MAIRIE</span><br>PIRATÉE&nbsp;?','🏛️'),
 }
 for k,(chip,title,emo) in C.items():
     html=f'''<!doctype html><html><head><meta charset="utf-8"><link rel="stylesheet" href="../engine/base.css"><style>

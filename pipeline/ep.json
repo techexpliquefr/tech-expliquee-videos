@@ -182,5 +182,49 @@
   "Avec un numéro de carte et son CVV, un escroc peut faire des achats en ligne… juste avant Noël.",
   "Tes réflexes : active les notifications de paiement, vérifie tes relevés, et fais opposition au moindre achat inconnu. Ta banque doit te rembourser.",
   "Les 6 arnaques qui vident ton compte : dossier complet sur YouTube. Abonne-toi !"
+ ],
+ "chu_fr": [
+  "Tu as déjà été soigné au CHU de Bordeaux ? Tes données sont peut-être sur le dark web.",
+  "Le CHU le confirme : des données personnelles et de santé de près de 4 millions de personnes ont été publiées.",
+  "Derrière l'attaque : le groupe de pirates Scarlettgroup. Il a revendiqué le piratage le 22 novembre, puis tout mis en ligne gratuitement.",
+  "Selon les pirates : noms, adresses, téléphones, et plus de 3,4 millions de numéros de Sécurité sociale.",
+  "Ils affirment aussi détenir des diagnostics, des ordonnances et des résultats d'analyses. Ces volumes ne sont pas vérifiés.",
+  "Le CHU a porté plainte et prévenu la CNIL et l'ANSSI. Les soins, eux, continuent normalement.",
+  "Le vrai danger maintenant : de faux appels ou SMS de l'hôpital, de l'Assurance maladie ou de ta mutuelle, qui connaissent déjà ta vie.",
+  "Ton réflexe : ne donne jamais tes codes ni ta carte bancaire. En cas de doute, raccroche et rappelle le numéro officiel.",
+  "Partage à ceux qui ont été soignés à Bordeaux. Et abonne-toi !"
+ ],
+ "ps5photo_fr": [
+  "Tu achètes une PS5 sur Vinted… et tu reçois une photo ?",
+  "Depuis la sortie de GTA 6, le 19 novembre, les PS5 s'arrachent. Sur Leboncoin, les recherches ont presque doublé en une semaine.",
+  "Les escrocs en profitent : des annonces de PS5 entre 250 et 380 euros, avec une vraie photo de console.",
+  "Mais tout en bas, caché dans le texte : « Vous achetez uniquement une photographie de la PS5. Aucune console n'est incluse. »",
+  "Résultat : tu paies le prix d'une console… pour une image. Parfois, c'est même un carton vide.",
+  "Selon un avocat interrogé par TF1, cette petite mention ne suffit pas forcément à protéger le vendeur.",
+  "Ton réflexe : lis toute l'annonce, jusqu'aux hashtags, et méfie-toi d'un prix trop bas.",
+  "Paie toujours via la plateforme, jamais en dehors. Sur Vinted, signale le problème dans les 2 jours après la livraison.",
+  "Envoie ça à celui qui cherche une PS5 pour Noël. Et abonne-toi !"
+ ],
+ "metapub_fr": [
+  "Cette pub avec une star qui te promet de doubler ton argent ? C'est une arnaque.",
+  "Le 3 décembre, la Commission européenne a accusé Meta de mal protéger les utilisateurs de Facebook et d'Instagram contre les publicités frauduleuses.",
+  "En cause : de fausses vidéos de célébrités, fabriquées par IA, qui vantent des placements « garantis ».",
+  "Des associations de consommateurs ont signalé 893 pubs suspectes. Seulement 27 % ont été retirées.",
+  "Selon des documents internes de Meta révélés l'an dernier, ces pubs pour arnaques ou produits interdits auraient rapporté environ 16 milliards de dollars en 2024. Meta conteste.",
+  "Meta risque une amende allant jusqu'à 6 % de son chiffre d'affaires mondial. Mais ce sont des conclusions provisoires : Meta peut se défendre.",
+  "Ton réflexe : rendement garanti, offre valable 24 heures, célébrité qui recommande ? Arnaque.",
+  "Regarde la bouche : si les lèvres ne collent pas à la voix, c'est un deepfake. Et ne donne jamais ta carte bancaire.",
+  "Abonne-toi pour repérer les arnaques avant qu'elles te trouvent !"
+ ],
+ "gironum_fr": [
+  "Tu as signé un document en ligne avec ta mairie ? Il est peut-être entre les mains de pirates.",
+  "Vendredi 4 décembre, Gironde Numérique, un organisme public qui gère l'informatique de collectivités de Gironde, a détecté une intrusion.",
+  "Le groupe de pirates BlackHatSect0r revendique le vol de plus de 210_000 fichiers.",
+  "Selon le site Fuites Infos, environ 55_000 personnes seraient concernées : surtout des adresses e-mail, mais aussi des noms et des numéros de mobile.",
+  "Dans les fichiers analysés : des extraits de casier judiciaire, des jugements et des ordonnances médicales.",
+  "Gironde Numérique n'a pas confirmé le vol des données. Une enquête est en cours, et plusieurs services en ligne sont coupés par précaution.",
+  "Les pirates ne demandent pas de rançon : ils disent vouloir tout diffuser gratuitement.",
+  "Ton réflexe : méfie-toi des e-mails et SMS qui citent ta mairie ou un document à signer. Ne clique pas, va toi-même sur le site officiel.",
+  "Abonne-toi pour ne rater aucune alerte !"
  ]
 }
