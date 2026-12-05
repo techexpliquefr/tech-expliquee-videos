@@ -39,7 +39,7 @@ Comptes : TikTok @tech.explique, Instagram @tech.expliquee, YouTube @techexpliqu
 - Outils nécessaires : python3, playwright + chromium (`pip install playwright --break-system-packages && python3 -m playwright install chromium`), ffmpeg, Pillow.
 - Commits : `git -c user.name="techexpliquefr" -c user.email="tech.explique.fr@gmail.com" commit ...`, puis push avec `git -c push.negotiate=true push origin HEAD:main`.
 - URL publique d'une vidéo : `https://raw.githubusercontent.com/techexpliquefr/tech-expliquee-videos/main/videos/<nom>.mp4` (vérifier `HTTP/2 200` avant de publier ; GitHub refuse les fichiers de plus de 100 Mo).
-- **Voix (TTS)** : Gemini `gemini-3.8-flash-tts`, voix Fenrir, exécuté dans le **navigateur intégré** du PC (outils `mcp__remote-devices__Claude_Browser__*`).
+- **Voix (TTS)** : Gemini `gemini-3.8-flash-tts`, voix **Charon** avec la consigne `TAGC` (ton calme et posé, sans énervement : décision du propriétaire, 5 déc. ; ne plus utiliser Fenrir ni le ton énervé), exécuté dans le **navigateur intégré** du PC (outils `mcp__remote-devices__Claude_Browser__*`).
   1. Ouvrir ou réutiliser l'onglet `https://generativelanguage.googleapis.com/v1beta/` (avec `preview_start` si absent).
   2. Exécuter tout le contenu de `pipeline/browser/tts_helpers.js` avec `javascript_tool`. La clé (`localStorage.te_key`) et le token GitHub (`localStorage.te_gh`) sont déjà dans ce navigateur : **ne jamais les afficher ni les écrire ailleurs**.
   3. `window.SP={cle:[paragraphes]}; runShorts()`, puis relire `JSON.stringify(SR)` toutes les 1 à 2 min jusqu'à `SR.done`. L'audio est envoyé dans `audio/<cle>_fr.wav` du repo. Ensuite `git pull`.
