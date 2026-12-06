@@ -1315,6 +1315,8 @@ EXTRA_CSS = '''
 #cap span{background:#FFD23F;border:7px solid #1B1B1B;border-radius:22px;padding:10px 26px;box-shadow:10px 10px 0 #1B1B1B;-webkit-box-decoration-break:clone;box-decoration-break:clone}
 '''
 
+TX['coursiervx']={'fr':dict()}
+TX['colisvx']={'fr':dict()}
 DARK_CSS = '''
 :root{--ink:#F4F1E8;--cream:#0B0E14;--paper:#161B25;--dot:#1F2633}
 body{color:#F4F1E8}
@@ -1330,7 +1332,7 @@ body{color:#F4F1E8}
 
 def build(video, lang, durs, out, caps=None):
     L = TX[video][lang]; rtl = lang != 'fr'
-    sc = {'binance':scenes_binance,'anthropic':scenes_anthropic,'usa':scenes_usa,'onepw':scenes_onepw,'bel0':scenes_bel0,'godf':scenes_godf,'iaweek':scenes_iaweek,'rumeur':scenes_rumeur,'ergo':scenes_ergo,'ergo2':scenes_ergo2,'bred':scenes_bred,'pony':scenes_pony,'rsi':scenes_rsi,'gemlive':scenes_gemlive,'macompta':scenes_macompta,'nsa':scenes_nsa,'linux':scenes_linux,'onprem':scenes_onprem,'top5p':scenes_top5p,'pompe':scenes_pompe,'fauxcons':scenes_fauxcons,'cartes':scenes_cartes,'aveu':scenes_aveu,'btcq':scenes_btcq,'andro12':scenes_andro12,'colis':scenes_colis,'coursier':scenes_coursier,'ujuh':scenes_ujuh}[video](L, rtl)
+    sc = {'binance':scenes_binance,'anthropic':scenes_anthropic,'usa':scenes_usa,'onepw':scenes_onepw,'bel0':scenes_bel0,'godf':scenes_godf,'iaweek':scenes_iaweek,'rumeur':scenes_rumeur,'ergo':scenes_ergo,'ergo2':scenes_ergo2,'bred':scenes_bred,'pony':scenes_pony,'rsi':scenes_rsi,'gemlive':scenes_gemlive,'macompta':scenes_macompta,'nsa':scenes_nsa,'linux':scenes_linux,'onprem':scenes_onprem,'top5p':scenes_top5p,'pompe':scenes_pompe,'fauxcons':scenes_fauxcons,'cartes':scenes_cartes,'aveu':scenes_aveu,'btcq':scenes_btcq,'andro12':scenes_andro12,'colis':scenes_colis,'coursier':scenes_coursier,'ujuh':scenes_ujuh,'coursiervx':scenes_coursier,'colisvx':scenes_colis}[video](L, rtl)
     assert len(sc) == len(durs), (len(sc), len(durs))
     t = 0; secs = []
     for i, (h, d) in enumerate(zip(sc, durs)):

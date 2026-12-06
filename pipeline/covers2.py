@@ -1,5 +1,7 @@
 import subprocess,sys
 C={
+'colisvx':('ARNAQUE · NOËL','CE SMS<br>« COLIS »<br>EST UN <span>PIÈGE</span>','📦'),
+'coursiervx':('ARNAQUE · FAUX COURSIER','ON SONNE POUR<br>TA <span>CARTE</span>&nbsp;?','🚪'),
 'andro12':('ALERTE · ANDROID','TOUT LE MONDE<br>SUR <span>ANDROID</span>','📱'),
 'colis':('ARNAQUE · NOËL','CE SMS<br>« COLIS »<br>EST UN <span>PIÈGE</span>','📦'),
 'coursier':('ARNAQUE · FAUX COURSIER','ON SONNE POUR<br>TA <span>CARTE</span>&nbsp;?','🚪'),
