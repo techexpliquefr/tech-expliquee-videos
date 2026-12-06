@@ -1,6 +1,15 @@
 import subprocess,sys
 C={
 'colisvx':('ARNAQUE · NOËL','CE SMS<br>« COLIS »<br>EST UN <span>PIÈGE</span>','📦'),
+'chuvx':('ALERTE · DONNÉES DE SANTÉ','SOIGNÉ À<br><span>BORDEAUX</span>&nbsp;?','🏥'),
+'ps5vx':('ARNAQUE · VINTED','TU PAIES<br>UNE <span>PHOTO</span>&nbsp;?','🎮'),
+'metavx':('ARNAQUE · FACEBOOK','CETTE PUB<br>EST UNE<br><span>ARNAQUE</span>','💰'),
+'bredvx':('PIRATAGES 2026 · ÉP.6','UNE BANQUE<br>FRANÇAISE<br><span>PIRATÉE</span>','🏦'),
+'ponyvx':('PIRATAGES 2026 · ÉP.7','CE PLUGIN IA<br>VOLE TES<br><span>MOTS DE PASSE</span>','🧩'),
+'colisvx2':('ARNAQUE · NOËL','CE SMS<br>« COLIS »<br>EST UN <span>PIÈGE</span>','📦'),
+'coursiervx2':('ARNAQUE · FAUX COURSIER','ON SONNE POUR<br>TA <span>CARTE</span>&nbsp;?','🚪'),
+'andro12vx':('ALERTE · ANDROID','TOUT LE MONDE<br>SUR <span>ANDROID</span>','📱'),
+'ujuhvx':('PIRATAGES 2026 · ÉP.8','TU AS ACHETÉ<br>SUR <span>CE SITE</span>&nbsp;?','🛒'),
 'coursiervx':('ARNAQUE · FAUX COURSIER','ON SONNE POUR<br>TA <span>CARTE</span>&nbsp;?','🚪'),
 'andro12':('ALERTE · ANDROID','TOUT LE MONDE<br>SUR <span>ANDROID</span>','📱'),
 'colis':('ARNAQUE · NOËL','CE SMS<br>« COLIS »<br>EST UN <span>PIÈGE</span>','📦'),

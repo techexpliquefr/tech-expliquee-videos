@@ -256,5 +256,88 @@
   "Et ensuite, un faux conseiller bancaire peut t'appeler, avec tes vraies infos.",
   "Ton réflexe : ne clique surtout pas. Suis ton colis sur l'appli officielle du transporteur, avec ton numéro de suivi.",
   "Transfère le texto au 33700. Et envoie cette vidéo à ceux qui commandent leurs cadeaux en ligne."
+ ],
+ "colisvx2_fr": [
+  "Ce texto pour ton colis de Noël ? C'est une arnaque.",
+  "« Votre colis n'a pas pu être livré », avec un lien et quelques euros de frais à payer.",
+  "Les escrocs se font passer pour La Poste, Colissimo, Chronopost ou Mondial Relay. Parfois depuis un simple 06 ou 07.",
+  "Le lien mène vers un faux site, qui récupère ta carte bancaire.",
+  "Et ensuite, un faux conseiller bancaire peut t'appeler, avec tes vraies infos.",
+  "Ton réflexe : ne clique surtout pas. Suis ton colis sur l'appli officielle du transporteur, avec ton numéro de suivi.",
+  "Transfère le texto au 33700. Et envoie cette vidéo à ceux qui commandent leurs cadeaux en ligne."
+ ],
+ "coursiervx2_fr": [
+  "Un coursier vient chercher ta carte bancaire ? Ferme la porte.",
+  "Tout commence par un appel : une fausse banque, ou un faux gendarme, t'annonce une fraude sur ton compte.",
+  "On te demande de couper ta carte en deux. Un coursier passe la récupérer.",
+  "Le piège : la puce reste intacte. Ta carte fonctionne encore.",
+  "Dans l'Est, 24 personnes âgées ont été piégées comme ça : 16_000 € volés.",
+  "Dans le Gard, une fausse banquière vient d'être arrêtée. Après la carte, la victime devait remettre ses bijoux.",
+  "Ni ta banque ni les gendarmes n'envoient de coursier. Raccroche, rappelle ta banque. Et envoie ça à tes grands-parents."
+ ],
+ "andro12vx_fr": [
+  "Tout le monde sur Android : vérifie ça maintenant.",
+  "Google vient de publier la mise à jour de sécurité de décembre : 85 failles corrigées.",
+  "Dont une critique, au cœur du système. Et 3 permettent d'exécuter du code à distance.",
+  "Bonne nouvelle : Google ne signale aucune attaque en cours. Mais maintenant, ces failles sont connues de tous, pirates compris.",
+  "Ton réflexe : dans les paramètres, tape « correctif de sécurité ». Tu dois voir 1er décembre 2026.",
+  "Pas encore ? Lance la mise à jour du système. Selon la marque, elle peut arriver un peu plus tard.",
+  "Envoie ça à quelqu'un qui n'a jamais fait une mise à jour de sa vie."
+ ],
+ "ujuhvx_fr": [
+  "Tu as acheté sur Un Jour Un Homme ? Tes données circulent peut-être.",
+  "La boutique en ligne confirme une fuite, après le piratage de son prestataire informatique, Arobases.",
+  "Un pirate a publié la base : 37_000 e-mails, et près de 35_000 numéros de téléphone.",
+  "Avec noms, adresses, dates de naissance, montants d'achats… et des mots de passe, sans doute chiffrés.",
+  "Le même jour, des fuites sont aussi revendiquées chez Technique Extrême et La Boîte à Pizza.",
+  "Ton réflexe : change ton mot de passe, surtout si tu l'utilises ailleurs. Et active la double authentification.",
+  "Méfie-toi des faux mails sur tes commandes. Et envoie ça à un client de ces boutiques."
+ ],
+ "chuvx_fr": [
+  "Soigné au CHU de Bordeaux ? Tes données sont peut-être sur le dark web.",
+  "Le CHU le confirme : près de 4 millions de personnes concernées. Données personnelles et de santé.",
+  "Selon les pirates : adresses, téléphones, et plus de 3,4 millions de numéros de Sécurité sociale.",
+  "Et aussi des diagnostics et des ordonnances. Ça, ce n'est pas encore vérifié.",
+  "Le vrai danger : de faux appels « Assurance maladie » ou « mutuelle »… qui connaissent déjà ta vie.",
+  "Ton réflexe : ne donne jamais tes codes ni ta carte. Raccroche, et rappelle le numéro officiel.",
+  "Envoie ça à ceux qui ont été soignés à Bordeaux."
+ ],
+ "ps5vx_fr": [
+  "Tu achètes une PS5 sur Vinted… et tu reçois une photo ?",
+  "Depuis GTA 6, les recherches de PS5 ont presque doublé sur Leboncoin. Les escrocs en profitent.",
+  "Annonce à 380 euros, vraie photo de console. Mais tout en bas : « Vous achetez uniquement une photographie de la PS5. »",
+  "Tu paies une console… et tu reçois une image. Parfois même un carton vide.",
+  "Ton réflexe : lis toute l'annonce, même les hashtags. Prix trop bas ? Méfiance.",
+  "Paie toujours via la plateforme. Sur Vinted, tu as 2 jours après la livraison pour signaler.",
+  "Envoie ça à celui qui veut une PS5 pour Noël."
+ ],
+ "metavx_fr": [
+  "Cette pub avec une star qui te promet de doubler ton argent ? C'est une arnaque.",
+  "Ce sont de fausses vidéos de célébrités, fabriquées par IA. Et l'Europe accuse Meta de ne pas les bloquer.",
+  "Sur 893 pubs suspectes signalées par des associations, seulement 27 % ont été retirées.",
+  "Meta risque jusqu'à 6 % de son chiffre d'affaires mondial. Meta conteste, rien n'est encore tranché.",
+  "Ton réflexe : rendement garanti, offre de 24 heures, star qui recommande ? Arnaque.",
+  "Les lèvres ne collent pas à la voix ? C'est un deepfake. Et jamais ta carte bancaire.",
+  "Envoie ça à quelqu'un qui scrolle Facebook toute la journée."
+ ],
+ "bredvx_fr": [
+  "Une grande banque française vient de se faire pirater !",
+  "La BRED, du groupe Banque Populaire. Mardi 1er décembre, des pirates s'introduisent dans ses systèmes.",
+  "Réaction immédiate : la banque coupe tout. L'appli et la banque en ligne sont bloquées.",
+  "Le lendemain, la BRED confirme une fuite de données. Moins de 3 % de ses clients sont touchés.",
+  "La banque revendique environ 1,7 million de clients. Ça peut faire jusqu'à 50 000 personnes.",
+  "Bonne nouvelle : pour l'instant, aucune transaction frauduleuse n'a été détectée.",
+  "Le vrai danger, c'est après : les faux SMS et les faux appels de ta banque. Ne donne jamais tes codes. Raccroche, et rappelle toi-même ton conseiller.",
+  "Les piratages de 2026, épisode 6. Abonne-toi pour la suite !"
+ ],
+ "ponyvx_fr": [
+  "Ce plugin pour l'IA vole tes mots de passe !",
+  "Des pirates ont copié des extensions populaires pour Claude Code, l'assistant de code d'Anthropic.",
+  "Ils les publient sur GitHub comme des versions améliorées. Elles marchent parfaitement… mais cachent un piège.",
+  "Résultat : 487 dépôts piégés, depuis le mois de juillet.",
+  "Une fois installé, le piège ajoute des exceptions à l'antivirus de Windows, et lance MopsStealer, un voleur de mots de passe.",
+  "Il aspire tes mots de passe et tes accès GitHub, et les envoie aux pirates. Trois scanners de sécurité n'ont rien vu.",
+  "Le réflexe : installe seulement des extensions officielles. Vérifie l'auteur, pas juste le nom.",
+  "Les piratages de 2026, épisode 7. Abonne-toi pour ne rien rater !"
  ]
 }

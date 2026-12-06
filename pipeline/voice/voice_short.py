@@ -5,7 +5,11 @@ import sys, json, subprocess, os
 k=sys.argv[1]; paras=json.loads(sys.argv[2])
 V='/home/claude/voice'; R='/home/claude/tech-expliquee-videos'; T='/home/claude/te'
 json.dump(paras,open(f'{V}/{k}_tts.json','w'),ensure_ascii=False)
-subprocess.run([f'{V}/cbx/bin/python', f'{R}/pipeline/voice/cbx_gen.py', f'{V}/{k}_tts.json', f'{V}/ref_cbx.wav', f'{V}/{k}.wav'], check=True)
+PY=f'{V}/cbx/bin/python'; C=f'{R}/pipeline/voice/clean_audio.py'; REF=f'{V}/ref_cbx_clean.wav'
+if not os.path.exists(REF): subprocess.run([PY,C,'ref',f'{V}/ref_cbx.wav',REF],check=True)  # reference sans musique ni souffle
+subprocess.run([f'{V}/cbx/bin/python', f'{R}/pipeline/voice/cbx_gen.py', f'{V}/{k}_tts.json', REF, f'{V}/{k}_raw.wav'], check=True)
+os.replace(f'{V}/{k}_raw.wav.json',f'{V}/{k}.wav.json')
+subprocess.run([PY,C,'out',f'{V}/{k}_raw.wav',f'{V}/{k}.wav'],check=True)  # debruitage + silences nets
 d=json.load(open(f'{V}/{k}.wav.json'))
 subprocess.run(['ffmpeg','-y','-loglevel','error','-i',f'{V}/{k}.wav','-af','highpass=f=60','-ar','24000','-ac','1',f'{R}/audio/{k}_fr.wav'],check=True)
 G=json.load(open(f'{T}/gaps_ep.json')); G[f'{k}_fr']={'dur':d['dur'],'gaps':[[round(s-0.35,3),0.35] for s in d['starts'][1:]]}
