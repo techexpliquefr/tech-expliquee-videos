@@ -1,5 +1,9 @@
 import subprocess,sys
 C={
+'andro12':('ALERTE · ANDROID','TOUT LE MONDE<br>SUR <span>ANDROID</span>','📱'),
+'colis':('ARNAQUE · NOËL','CE SMS<br>« COLIS »<br>EST UN <span>PIÈGE</span>','📦'),
+'coursier':('ARNAQUE · FAUX COURSIER','ON SONNE POUR<br>TA <span>CARTE</span>&nbsp;?','🚪'),
+'ujuh':('PIRATAGES 2026 · ÉP.8','TU AS ACHETÉ<br>SUR <span>CE SITE</span>&nbsp;?','🛒'),
 'rsa':('RUMEUR','RSA-2048<br>A-T-IL <span>TOMBÉ</span>&nbsp;?','🔐'),
 'artex':('ALERTE FBI','UNE IA PIRATE<br>UN RÉSEAU<br>EN <span>3&nbsp;H</span>','🤖'),
 'pqc':('CHIFFREMENT','LE CHIFFREMENT<br>DE <span>DEMAIN</span><br>DÉJÀ FRAGILE&nbsp;?','⚛️'),

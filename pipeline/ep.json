@@ -202,5 +202,41 @@
   "Samedi après-midi, le Bitcoin tombait autour de 43_500 dollars.",
   "Ton réflexe : pas de panique, et méfie-toi des faux messages qui te demandent ta phrase secrète. C'est toujours une arnaque.",
   "Le dossier complet est sur YouTube. Abonne-toi !"
+ ],
+ "andro12_fr": [
+  "Tout le monde sur Android : vérifie ça maintenant.",
+  "Google vient de publier la mise à jour de sécurité de décembre : 85 failles corrigées.",
+  "Dont une critique, au cœur du système. Et 3 permettent d'exécuter du code à distance.",
+  "Bonne nouvelle : Google ne signale aucune attaque en cours. Mais maintenant, ces failles sont connues de tous, pirates compris.",
+  "Ton réflexe : dans les paramètres, tape « correctif de sécurité ». Tu dois voir 1er décembre 2026.",
+  "Pas encore ? Lance la mise à jour du système. Selon la marque, elle peut arriver un peu plus tard.",
+  "Envoie ça à quelqu'un qui n'a jamais fait une mise à jour de sa vie."
+ ],
+ "colis_fr": [
+  "Ce SMS pour ton colis de Noël ? C'est une arnaque.",
+  "« Votre colis n'a pas pu être livré. » Avec un lien, et parfois quelques euros de frais à payer.",
+  "Les escrocs se font passer pour La Poste, Colissimo, Chronopost ou Mondial Relay. Parfois depuis un simple 06 ou 07.",
+  "Le lien mène vers un faux site, qui récupère ta carte bancaire.",
+  "Et ensuite, un faux conseiller bancaire peut t'appeler, avec tes vraies infos.",
+  "Ton réflexe : ne clique jamais. Suis ton colis sur l'appli officielle du transporteur, avec ton numéro de suivi.",
+  "Transfère le SMS au 33700. Et envoie cette vidéo à ceux qui commandent leurs cadeaux en ligne."
+ ],
+ "coursier_fr": [
+  "Un coursier vient chercher ta carte bancaire ? Ferme la porte.",
+  "Tout commence par un appel : une fausse banque, ou un faux gendarme, t'annonce une fraude sur ton compte.",
+  "On te demande de couper ta carte en deux. Un coursier passe la récupérer.",
+  "Le piège : la puce reste intacte. Ta carte fonctionne encore.",
+  "Dans l'Est, 24 personnes âgées ont été piégées comme ça : 16_000 € volés.",
+  "Dans le Gard, une fausse banquière vient d'être arrêtée. Après la carte, la victime devait remettre ses bijoux.",
+  "Ni ta banque ni les gendarmes n'envoient de coursier. Raccroche, rappelle ta banque. Et envoie ça à tes grands-parents."
+ ],
+ "ujuh_fr": [
+  "Tu as acheté sur Un Jour Un Homme ? Tes données circulent peut-être.",
+  "La boutique en ligne confirme une fuite, après le piratage de son prestataire informatique, Arobases.",
+  "Un pirate a publié la base : 37_000 e-mails, et près de 35_000 numéros de téléphone.",
+  "Avec noms, adresses, dates de naissance, montants d'achats… et des mots de passe, sans doute chiffrés.",
+  "Le même jour, des fuites sont aussi revendiquées chez Technique Extrême et La Boîte à Pizza.",
+  "Ton réflexe : change ton mot de passe, surtout si tu l'utilises ailleurs. Et active la double authentification.",
+  "Méfie-toi des faux mails sur tes commandes. Et envoie ça à un client de ces boutiques."
  ]
 }
