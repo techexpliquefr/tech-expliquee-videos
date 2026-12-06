@@ -6,15 +6,39 @@ torch.set_num_threads(2)
 from chatterbox.mtl_tts import ChatterboxMultilingualTTS
 paras=json.load(open(sys.argv[1])); ref=sys.argv[2]; out=sys.argv[3]
 m=ChatterboxMultilingualTTS.from_pretrained(device='cpu'); sr=m.sr
+import gc; torch.set_grad_enabled(False)
+m.prepare_conditionals(ref, exaggeration=0.45)  # une seule fois (evite la fuite memoire)
+# controle par transcription de chaque paragraphe (relance si le texte prononce ne correspond pas)
+import re, difflib, unicodedata, librosa
+from faster_whisper import WhisperModel
+from num2words import num2words
+W=WhisperModel('small',device='cpu',compute_type='int8')
+def norm(t):
+    t=re.sub(r'(\d+)[,.](\d+)', lambda g: num2words(int(g.group(1)),lang='fr')+' virgule '+num2words(int(g.group(2)),lang='fr'), t.replace('\u202f','').replace(' 000',' mille'))
+    t=re.sub(r'\d+', lambda g: num2words(int(g.group(0)),lang='fr'), t)
+    t=unicodedata.normalize('NFD',t.lower()); t=''.join(c for c in t if unicodedata.category(c)!='Mn')
+    return re.sub(r'[^a-z]+','',t)
+def score(w,p):
+    y=librosa.resample(w,orig_sr=sr,target_sr=16000)
+    seg,_=W.transcribe(y,language='fr',beam_size=1)
+    h=' '.join(x.text for x in seg)
+    return difflib.SequenceMatcher(None,norm(h),norm(p)).ratio(), h
 pieces=[]; starts=[]; cur=0.0; gap=np.zeros(int(0.35*sr),dtype=np.float32)
 for i,p in enumerate(paras):
     t=time.time()
     nw=len(p.split()); lo,hi=nw/4.2, nw/1.8+1.5   # duree plausible (s) ; hors bornes = hallucination / coupure
+    best=None
     for essai in range(4):
-        w=m.generate(p, language_id='fr', audio_prompt_path=ref, exaggeration=0.45, cfg_weight=0.5).squeeze(0).numpy().astype(np.float32)
+        w=m.generate(p, language_id='fr', exaggeration=0.45, cfg_weight=0.5).squeeze(0).numpy().astype(np.float32)
         a=np.abs(w); idx=np.where(a>a.max()*0.02)[0]; w=w[max(0,idx[0]-int(0.03*sr)):idx[-1]+int(0.08*sr)]
-        if lo <= len(w)/sr <= hi: break
-        print('  rejet', i, round(len(w)/sr,1), 's (attendu', round(lo,1), '-', round(hi,1), ') -> nouvel essai', flush=True)
+        if not (lo <= len(w)/sr <= hi):
+            print('  rejet duree', i, round(len(w)/sr,1), 's (attendu', round(lo,1), '-', round(hi,1), ')', flush=True); continue
+        sc,h=score(w,p)
+        if best is None or sc>best[0]: best=(sc,w)
+        if sc>=0.92: break
+        print('  rejet texte', i, round(sc,2), '|', h.strip()[:120], flush=True)
+    if best is not None: w=best[1]
+    gc.collect()
     starts.append(round(cur,3)); pieces.append(w); cur+=len(w)/sr
     if i<len(paras)-1: pieces.append(gap); cur+=len(gap)/sr
     print(i, round(len(w)/sr,2),'s', round(time.time()-t),'s', flush=True)
