@@ -47,6 +47,7 @@ Comptes : TikTok @tech.explique, Instagram @tech.expliquee, YouTube @techexpliqu
   5. Ne jamais committer `audio/` des tests ni la clé.
   6. **UNIQUEMENT la voix du propriétaire** (consigne du 6 déc. 2026 : « n'utilise que ma voix dorénavant »). **Aucune autre voix, plus de repli Gemini/Charon.** Si Chatterbox échoue (installation, domaine bloqué, temps), ne rien publier avec une autre voix : envoyer une notification qui explique le blocage, et laisser le planning tel quel.
   6 bis. **Mémoire (7 déc.)** : Chatterbox prend ~5,7 Go sur 7. Ne JAMAIS lancer `make_short2.sh` (Chromium) pendant une génération de voix : le processus est tué (SIGKILL) ou Chromium plante. Générer toutes les voix d'abord, puis tous les rendus.
+  6 ter. **Marmonnements (7 déc.)** : le « bruit » signalé par le propriétaire venait de Chatterbox qui continue à marmonner 1 à 5 s après chaque phrase. `cbx_gen.py` coupe maintenant chaque paragraphe juste après le dernier mot reconnu (horodatage Whisper) et raccourcit les blancs > 0,45 s. Ne pas retirer cette étape. Effet : la voix parle ~3 mots/s, viser 90 à 105 mots pour 32-38 s.
   7. Nettoyage du bruit (demande du 6 déc.) : `voice_short.py` utilise `ref_cbx_clean.wav` (référence sans musique ni souffle, créée par `clean_audio.py ref`) et passe la narration dans `clean_audio.py out` (débruitage + silences nets). Ne pas retirer ces étapes.
 
 ## 4. Fabriquer un Short (clé = `<k>`)
