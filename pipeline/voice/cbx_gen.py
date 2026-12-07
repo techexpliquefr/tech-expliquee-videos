@@ -20,9 +20,27 @@ def norm(t):
     return re.sub(r'[^a-z]+','',t)
 def score(w,p):
     y=librosa.resample(w,orig_sr=sr,target_sr=16000)
-    seg,_=W.transcribe(y,language='fr',beam_size=1)
+    seg,_=W.transcribe(y,language='fr',beam_size=1,word_timestamps=True)
+    seg=list(seg); words=[x for s_ in seg for x in (s_.words or [])]
     h=' '.join(x.text for x in seg)
-    return difflib.SequenceMatcher(None,norm(h),norm(p)).ratio(), h
+    return difflib.SequenceMatcher(None,norm(h),norm(p)).ratio(), h, words
+def trim_words(w,words):
+    """7 dec. : le modele continue de marmonner apres la phrase (bruit grave, 1 a 5 s).
+    On coupe juste apres le dernier mot reconnu et on raccourcit les blancs > 0,45 s entre les mots."""
+    if not words: return w, 0.0
+    longest=max(x.end-x.start for x in words)
+    keep=[(max(0.0,words[0].start-0.05), words[0].end)]
+    for a,b in zip(words,words[1:]):
+        if b.start-a.end>0.45: keep[-1]=(keep[-1][0], a.end+0.12); keep.append((b.start-0.12, b.end))
+        else: keep[-1]=(keep[-1][0], b.end)
+    keep[-1]=(keep[-1][0], min(len(w)/sr, keep[-1][1]+0.15))
+    out=[]; f=int(0.012*sr)
+    for k,(a,b) in enumerate(keep):
+        c=w[int(a*sr):int(b*sr)].copy()
+        if len(c)>2*f: c[:f]*=np.linspace(0,1,f); c[-f:]*=np.linspace(1,0,f)
+        out.append(c)
+        if k<len(keep)-1: out.append(np.zeros(int(0.25*sr),np.float32))
+    return np.concatenate(out), longest
 pieces=[]; starts=[]; cur=0.0; gap=np.zeros(int(0.35*sr),dtype=np.float32)
 for i,p in enumerate(paras):
     t=time.time()
@@ -33,7 +51,9 @@ for i,p in enumerate(paras):
         a=np.abs(w); idx=np.where(a>a.max()*0.02)[0]; w=w[max(0,idx[0]-int(0.03*sr)):idx[-1]+int(0.08*sr)]
         if not (lo <= len(w)/sr <= hi):
             print('  rejet duree', i, round(len(w)/sr,1), 's (attendu', round(lo,1), '-', round(hi,1), ')', flush=True); continue
-        sc,h=score(w,p)
+        sc,h,words=score(w,p)
+        w,longest=trim_words(w,words)
+        if longest>1.2: sc-=0.1; print('  mot etire', i, round(longest,1), 's', flush=True)  # marmonnement dans un mot
         if best is None or sc>best[0]: best=(sc,w)
         if sc>=0.92: break
         print('  rejet texte', i, round(sc,2), '|', h.strip()[:120], flush=True)
