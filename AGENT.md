@@ -46,6 +46,7 @@ Comptes : TikTok @tech.explique, Instagram @tech.expliquee, YouTube @techexpliqu
   4. La voix clonée parle à ~2,6 mots/s : viser **80 à 95 mots** par Short pour rester vers 35-40 s. Nombres en toutes lettres dans le texte TTS.
   5. Ne jamais committer `audio/` des tests ni la clé.
   6. **UNIQUEMENT la voix du propriétaire** (consigne du 6 déc. 2026 : « n'utilise que ma voix dorénavant »). **Aucune autre voix, plus de repli Gemini/Charon.** Si Chatterbox échoue (installation, domaine bloqué, temps), ne rien publier avec une autre voix : envoyer une notification qui explique le blocage, et laisser le planning tel quel.
+  6 bis. **Mémoire (7 déc.)** : Chatterbox prend ~5,7 Go sur 7. Ne JAMAIS lancer `make_short2.sh` (Chromium) pendant une génération de voix : le processus est tué (SIGKILL) ou Chromium plante. Générer toutes les voix d'abord, puis tous les rendus.
   7. Nettoyage du bruit (demande du 6 déc.) : `voice_short.py` utilise `ref_cbx_clean.wav` (référence sans musique ni souffle, créée par `clean_audio.py ref`) et passe la narration dans `clean_audio.py out` (débruitage + silences nets). Ne pas retirer ces étapes.
 
 ## 4. Fabriquer un Short (clé = `<k>`)
@@ -63,6 +64,7 @@ Comptes : TikTok @tech.explique, Instagram @tech.expliquee, YouTube @techexpliqu
 - Organisation `6b0f43874143c65cd42e51bd`. Canaux : TikTok `6b0f44f78541f09ecb10e7d8`, Instagram `6b0f44798541f09ecb10d5f3`, YouTube `6b0f590e8541f09ecb126d3a`.
 - Instagram : `metadata.instagram={type:"reel",shouldShareToFeed:true,isAiGenerated:true}`, vidéo avec `thumbnailOffset:600`. Légende courte : **1re ligne = mots-clés recherchés + accroche** (ex. « Arnaque Vinted : … »), 2 lignes de faits, le réflexe ✅, un appel au partage 📤, puis **3 à 5 hashtags précis** (#arnaque + 2-3 de niche : #arnaquevinted, #astuceiphone…). Jamais #maroc.
 - TikTok : `metadata.tiktok={title:"...",isAiGenerated:true}`, `thumbnailOffset:600`, légende = phrase recherchable (TikTok est un moteur de recherche) + 3 hashtags.
+- YouTube : la description ne doit contenir **ni `<` ni `>`** (Buffer refuse le post) : écrire « Réglages, Général, … » et pas « Réglages > Général ».
 - YouTube Short : `metadata.youtube={type:"short",title:"... #shorts",categoryId:"28",madeForKids:false,isAiGenerated:true,privacy:"public"}`.
 - `mode:"customScheduled"` + `dueAt` au format `2026-12-05T12:00:00+00:00` (Casablanca = UTC+0), ou `shareNow` pour l'urgent.
 
