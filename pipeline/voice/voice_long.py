@@ -15,12 +15,24 @@ AL = json.load(open(alp)) if os.path.exists(alp) else {}
 for name, ps in ns['CH']:
     out = f'{R}/audio/{PFX}_{name}.wav'
     if name in LR and os.path.exists(out): print('deja fait', name); continue
-    tj = f'{V}/{PFX}_{name}_tts.json'
-    json.dump([p for p, _ in ps], open(tj, 'w'), ensure_ascii=False)
     raw = f'{V}/{PFX}_{name}_raw.wav'
-    subprocess.run([PY, f'{R}/pipeline/voice/cbx_gen.py', tj, REF, raw], check=True)
+    paras = [p for p, _ in ps]; parts = []
+    for gi in range(0, len(paras), 3):  # 3 paragraphes par processus (la memoire grimpe a chaque paragraphe)
+        tj = f'{V}/{PFX}_{name}_{gi}_tts.json'; pr = f'{V}/{PFX}_{name}_{gi}_raw.wav'
+        if not os.path.exists(pr + '.json'):
+            json.dump(paras[gi:gi + 3], open(tj, 'w'), ensure_ascii=False)
+            for essai in range(3):
+                if subprocess.run([PY, f'{R}/pipeline/voice/cbx_gen.py', tj, REF, pr]).returncode == 0: break
+            else: sys.exit(f'echec {name} {gi}')
+        parts.append(pr)
+    import numpy as np, soundfile as sf
+    gap = np.zeros(int(0.35 * 24000), np.float32); ys, starts, cur = [], [], 0.0
+    for j, pr in enumerate(parts):
+        y, sr = sf.read(pr, dtype='float32'); dd = json.load(open(pr + '.json'))
+        starts += [round(cur + s, 3) for s in dd['starts']]; ys.append(y); cur += len(y) / sr
+        if j < len(parts) - 1: ys.append(gap); cur += len(gap) / sr
+    sf.write(raw, np.concatenate(ys), 24000); d = {'dur': cur, 'starts': starts}
     subprocess.run([PY, C, 'out', raw, out], check=True)
-    d = json.load(open(raw + '.json'))
     LR[name] = {'dur': d['dur'], 'gaps': [[round(s - 0.35, 3), 0.35] for s in d['starts'][1:]]}
     AL[name] = d['starts']
     json.dump(LR, open(lrp, 'w'), indent=1); json.dump(AL, open(alp, 'w'), indent=1)
