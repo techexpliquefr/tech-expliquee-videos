@@ -44,6 +44,8 @@ C={
 'simswap':('ARNAQUE · CARTE SIM','PLUS DE<br><span>RÉSEAU</span>&nbsp;?<br>DANGER','📵'),
 'nestle':('PIRATAGES 2026 · ÉP.8','NESTLÉ<br>RANÇONNÉ<br><span>80&nbsp;M$</span>','☕'),
 'gglia':('IA · VIE PRIVÉE','GOOGLE<br>ET TES<br><span>RECHERCHES</span>','🔍'),
+'primenoel':('ARNAQUE · PRIME DE NOËL','CE SMS VEUT<br>TA <span>PRIME</span>','🎁'),
+'voixclone':('ARNAQUE · IA','TA VOIX<br>APPELLE<br>TA <span>MÈRE</span>','📞'),
 'godf':('PIRATAGES 2026 · ÉP.4','CE VIRUS<br>LIT TES <span>SMS</span>&nbsp;!','📱'),
 }
 for k,(chip,title,emo) in C.items():

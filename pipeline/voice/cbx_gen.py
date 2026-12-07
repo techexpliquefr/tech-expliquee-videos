@@ -29,11 +29,13 @@ def trim_words(w,words):
     On coupe juste apres le dernier mot reconnu et on raccourcit les blancs > 0,45 s entre les mots."""
     if not words: return w, 0.0
     longest=max(x.end-x.start for x in words)
-    keep=[(max(0.0,words[0].start-0.05), words[0].end)]
+    keep=[(0.0, words[0].end)]  # ne jamais couper le debut : Whisper rate parfois les premiers mots (7 dec.)
     for a,b in zip(words,words[1:]):
-        if b.start-a.end>0.45: keep[-1]=(keep[-1][0], a.end+0.12); keep.append((b.start-0.12, b.end))
+        seg_=w[int((a.end+0.05)*sr):int((b.start-0.05)*sr)]
+        quiet=len(seg_)>0 and np.sqrt(np.mean(seg_**2))<0.03*np.abs(w).max()  # vrai blanc, pas un mot rate par Whisper
+        if b.start-a.end>0.45 and quiet: keep[-1]=(keep[-1][0], a.end+0.12); keep.append((b.start-0.12, b.end))
         else: keep[-1]=(keep[-1][0], b.end)
-    keep[-1]=(keep[-1][0], min(len(w)/sr, keep[-1][1]+0.15))
+    keep[-1]=(keep[-1][0], min(len(w)/sr, keep[-1][1]+0.25))
     out=[]; f=int(0.012*sr)
     for k,(a,b) in enumerate(keep):
         c=w[int(a*sr):int(b*sr)].copy()
