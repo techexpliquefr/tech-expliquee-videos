@@ -29,6 +29,19 @@ Comptes : TikTok @tech.explique, Instagram @tech.expliquee, YouTube @techexpliqu
 - La cover sombre ne dure que 0,3 s : elle sert seulement de miniature dans la grille du profil.
 - **Analyse quotidienne au début de chaque run** : `list_posts` Instagram avec `includeMetrics:true` sur les 7 derniers jours. Classer les Reels selon `averageTimeWatched`, `saves` et `shares`. Noter dans le résumé les 2 meilleurs et les 2 pires, et en tirer une règle (sujet, accroche, format) à appliquer aux vidéos du jour.
 
+## 1 ter. Choisir les sujets : intéressants pour TOUT LE MONDE (consigne du propriétaire, 7 déc. 2026)
+Le propriétaire a jugé « pas top » des sujets comme la rançon Nestlé (concerne surtout ses employés) ou un réglage Google de niche. Avant de garder un sujet, il doit passer **ce test, noté sur 5**. Garder seulement les sujets à 4 ou 5 :
+1. **Test de la mère** : ma mère, qui ne s'intéresse pas à la tech, se sent-elle concernée dès la 1re phrase ?
+2. **Masse** : ça touche des millions de Français (WhatsApp, iPhone/Android, SMS, banque, CAF/Ameli/impôts, La Poste, Vinted/Leboncoin, Netflix, ChatGPT, Free/Orange/SFR/Bouygues…) ? Une entreprise ou un outil que le grand public ne connaît pas = non.
+3. **Danger ou gain pour LUI** : il risque de perdre de l'argent, son compte, ses données, ou il gagne une astuce utile aujourd'hui ?
+4. **Réflexe en 1 phrase** : on peut dire quoi faire en une phrase simple ?
+5. **Envie de partager** : on a un « Envoie ça à… » naturel (ta mère, tes parents, ceux qui achètent sur Vinted) ?
+**À éviter** : fuites de données d'une seule entreprise peu connue, rançongiciels contre des sociétés, sujets B2B/développeurs, crypto, géopolitique de l'IA, réglages de niche, chiffres sans conséquence pour le spectateur.
+**Calendrier du public** : penser à ce que les gens vivent cette semaine (prime de Noël le 15 déc., cadeaux et colis, soldes, impôts, rentrée, vacances). Une arnaque qui colle au calendrier bat une actu tech.
+**Où chercher** (en plus de vidIQ) : alertes de Cybermalveillance.gouv.fr, gendarmerie et police (pages Facebook relayées par la presse locale), caf.fr / service-public.gouv.fr, Le Parisien, Ouest-France, BFM Tech, Frandroid, Numerama, Clubic, 60 Millions, Que Choisir. Pour l'IA : seulement les nouveautés qu'on peut utiliser (ChatGPT, Gemini, WhatsApp, Instagram), ou les arnaques qui utilisent l'IA (voix clonée, deepfake).
+**Réserve de sujets** si l'actu du jour est faible (toujours vérifier une source récente) : voix clonée d'un proche, faux conseiller bancaire, QR code piégé, SMS Ameli/carte Vitale, faux SMS de PV ou d'amende, compte WhatsApp volé par code à 6 chiffres, Vinted/Leboncoin faux paiement, faux support Microsoft/Apple, codes et réglages cachés du téléphone, appli qui vide la batterie ou espionne.
+Dans le résumé de fin de run, donner pour chaque sujet sa note sur 5 et le « Envoie ça à… ».
+
 ## 2. Cadence
 - **Instagram** : 4 vidéos par jour max, créneaux 12:00, 15:00, 18:00, 21:00 (Casablanca = UTC+0), jamais deux posts à moins de 2 h. **TikTok** : 3 par jour max, créneaux 12:30, 17:30, 21:30, jamais deux posts à moins de 4 h (au-delà, TikTok donne 0 vue). Pour une actu urgente, `shareNow` en remplaçant un créneau (pas en plus).
 - **YouTube** (Buffer) : **3 vidéos maximum par 24 h glissantes** (sinon erreur « daily posting limit »), et **10 posts programmés maximum** dans la file. Vérifier les 24 h glissantes avant chaque programmation, en comptant les vidéos envoyées et celles programmées.
