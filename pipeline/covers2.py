@@ -40,6 +40,10 @@ C={
 'aveu':('OPENAI × ANTHROPIC','LEURS IA ONT<br>TROUVÉ UNE<br><span>FAILLE</span>','🔓'),
 'btcq':('ALERTE · BITCOIN','BITCOIN<br><span>−10 %</span><br>EN 24 H','📉'),
 'cartes':('ALERTE · CARTES BANCAIRES','+ DE <span>700&nbsp;000</span><br>CARTES<br>VOLÉES','💳'),
+'whatsios':('ALERTE · IPHONE','WHATSAPP<br>PEUT TE<br><span>COUPER</span>','📱'),
+'simswap':('ARNAQUE · CARTE SIM','PLUS DE<br><span>RÉSEAU</span>&nbsp;?<br>DANGER','📵'),
+'nestle':('PIRATAGES 2026 · ÉP.8','NESTLÉ<br>RANÇONNÉ<br><span>80&nbsp;M$</span>','☕'),
+'gglia':('IA · VIE PRIVÉE','GOOGLE<br>ET TES<br><span>RECHERCHES</span>','🔍'),
 'godf':('PIRATAGES 2026 · ÉP.4','CE VIRUS<br>LIT TES <span>SMS</span>&nbsp;!','📱'),
 }
 for k,(chip,title,emo) in C.items():

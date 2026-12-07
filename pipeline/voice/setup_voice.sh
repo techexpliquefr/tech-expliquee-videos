@@ -7,7 +7,7 @@ V=/home/claude/voice; mkdir -p $V; cd $V
 command -v uv >/dev/null || pip install --break-system-packages -q uv
 [ -d cbx ] || uv venv -q -p 3.12 cbx
 source cbx/bin/activate
-uv pip install -q chatterbox-tts==0.1.7 "setuptools<81" soundfile librosa faster-whisper noisereduce
+uv pip install -q chatterbox-tts==0.1.7 "setuptools<81" soundfile librosa faster-whisper noisereduce num2words
 deactivate
 printf %s "$CLE" > /tmp/cle_voix
 openssl enc -d -aes-256-cbc -pbkdf2 -iter 200000 -in /home/claude/tech-expliquee-videos/pipeline/voice/voix_ref.opus.enc -out $V/voix_ref.opus -pass file:/tmp/cle_voix

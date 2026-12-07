@@ -339,5 +339,41 @@
   "Il aspire tes mots de passe et tes accès GitHub, et les envoie aux pirates. Trois scanners de sécurité n'ont rien vu.",
   "Le réflexe : installe seulement des extensions officielles. Vérifie l'auteur, pas juste le nom.",
   "Les piratages de 2026, épisode 7. Abonne-toi pour ne rien rater !"
+ ],
+ "whatsios_fr": [
+  "Tout le monde sur iPhone : WhatsApp peut te déconnecter !",
+  "WhatsApp alerte : des logiciels malveillants infectent des iPhone restés sur une vieille version d'iOS.",
+  "Parfois, visiter un site piégé suffit.",
+  "WhatsApp déconnecte déjà les comptes jugés compromis. Pour revenir : mettre l'iPhone à jour.",
+  "Et dans les semaines à venir, ce sera exigé pour tous les iPhone pas à jour, même sans attaque.",
+  "Ton réflexe : Réglages, Général, Mise à jour logicielle. C'est iOS qu'il faut mettre à jour, pas WhatsApp. Et active la vérification en deux étapes.",
+  "Envoie ça à celui qui repousse toujours ses mises à jour. Abonne-toi !"
+ ],
+ "simswap_fr": [
+  "Ton téléphone n'a plus de réseau ? Ton compte est peut-être en train d'être vidé.",
+  "Dans le Nord, un buraliste s'est fait voler 10 980 €.",
+  "Un escroc s'est fait passer pour lui chez son opérateur, SFR, et a obtenu une nouvelle carte SIM à son nom.",
+  "Avec sa ligne, il reçoit les codes SMS de la banque. Un 2e virement de 13 000 € a été bloqué.",
+  "Pour l'instant, le Crédit Agricole refuse de le rembourser.",
+  "Ton réflexe : plus de réseau sans raison ? Appelle ton opérateur et ta banque tout de suite. Et préfère une appli d'authentification aux codes SMS.",
+  "Envoie ça à ceux qui gèrent leur compte sur leur téléphone. Abonne-toi !"
+ ],
+ "nestle_fr": [
+  "Nescafé, KitKat, Nespresso… des pirates réclament 80 millions de dollars à Nestlé !",
+  "Dimanche 6 décembre, le groupe de pirates Emperador revendique une attaque contre Nestlé.",
+  "Il affirme avoir volé 51 Go de données : environ 360 000 fichiers.",
+  "Parmi eux, selon les pirates : près d'un million de dossiers d'employés, et 138 000 photos d'identité.",
+  "Ils donnent une vingtaine de jours pour payer, sinon tout sera publié avant les fêtes. Nestlé n'a encore rien confirmé.",
+  "Tu as travaillé pour Nestlé ? Méfie-toi des faux mails et des faux appels. Ne donne jamais tes codes.",
+  "Les piratages de 2026, épisode 8. Abonne-toi pour la suite !"
+ ],
+ "gglia_fr": [
+  "Tes recherches Google entraînent l'IA de Google. Voici comment dire non.",
+  "Jusqu'ici, pour refuser, il fallait couper tout ton historique de recherche.",
+  "Le 30 novembre, Google a annoncé un nouveau réglage : tu gardes ton historique, sans qu'il serve à entraîner l'IA.",
+  "Il couvre la Recherche, Maps, Shopping, Traduction et Actualités.",
+  "Attention : il arrive sur les comptes en plusieurs mois, et il ne vaut que pour tes recherches futures.",
+  "Ton réflexe : ton compte Google, Historique des services de recherche, et décoche « Autoriser l'entraînement du modèle ».",
+  "Envoie ça à celui qui cherche tout sur Google. Abonne-toi !"
  ]
 }
