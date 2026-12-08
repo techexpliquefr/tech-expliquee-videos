@@ -1699,14 +1699,16 @@ def scenes_voixclone(L, rtl):
     s.append(share("ENVOIE ÇA<br>À TA <span>MÈRE</span>,<br>MAINTENANT",'📞','🔑'))
     return s
 
+def hook_card(kicker, title, summary, e, stamp):
+    """1re scene facon 'carte d'actu' (inspiree de The Hacker News) : tout tient entre y=440 et y=1290 (miniature + sous-titres a 1330)."""
+    return f"""
+ <div class="abs" style="left:90px;right:90px;top:440px">{A('fade',-1,inner=f'<div style="border-radius:28px;overflow:hidden;border:4px solid #2A3242;box-shadow:14px 14px 0 #E5484D"><div style="height:300px;background:radial-gradient(circle at 50% 45%,#26324A 0,#0F141E 70%);display:flex;align-items:center;justify-content:center">{emo(e,190)}</div><div style="height:12px;background:#FFD23F"></div><div style="background:#F4F1E8;padding:30px 40px 36px"><div style="font-family:D;font-weight:900;font-size:28px;letter-spacing:2px;color:#3A4A6B">⚠️ {kicker} <span style="font-weight:600;letter-spacing:0">— tech expliquée</span></div><div style="font-family:D;font-weight:900;font-size:60px;line-height:1.1;color:#0B0E14;margin-top:14px;white-space:normal">{title}</div><div style="font-size:32px;line-height:1.3;color:#4A4F5C;margin-top:18px;border-left:8px solid #E5484D;padding-left:18px;white-space:normal">{summary}</div></div></div>')}</div>
+ <div class="abs center" style="top:500px;left:560px;right:60px">{A('stamp',0.35,inner=f'<span class="stamp" style="font-size:48px">{stamp}</span>')}</div>"""
+
 for _k in ['paie269','leclercnoel','amelivitale','fauxsites']: TX[_k]={'fr':dict()}
 def scenes_paie269(L, rtl):
     s=[]
-    s.append(f"""
- <div class="abs center" style="top:450px">{A('fade',-1,inner='<span class="chip red">ARNAQUE · SMS</span>')}</div>
- <div class="abs center title" style="top:560px">{A('fade',-1,inner="TU VIENS<br>DE PAYER<br><span>269 €</span> ?")}</div>
- <div class="abs center" style="top:910px">{A('fade',-1,inner=emo('📱',170))}</div>
- <div class="abs center" style="top:1130px">{A('stamp',0.3,inner='<span class="stamp" style="font-size:72px">C’EST FAUX</span>')}</div>""")
+    s.append(hook_card('ALERTE ARNAQUE · SMS','Faux SMS « Paiement accepté : 269 € » : la gendarmerie alerte','Aucun paiement n’a eu lieu : le lien vole ta carte bancaire.','📱','FAUX'))
     s.append(f"""
  <div class="abs" style="left:120px;right:120px;top:230px">{A('pop',0,inner='<div class="card" style="padding:34px 40px"><div class="sub">SMS · 38163</div><div style="font-family:D;font-weight:900;font-size:62px;margin-top:12px">Paiement accepte : 269 EUR.</div><div class="sub" style="color:#FFD23F;margin-top:14px">👉 Pour annuler : lien…</div></div>')}</div>
  <div class="abs" style="left:110px;right:110px;top:760px">
@@ -1737,11 +1739,7 @@ def scenes_paie269(L, rtl):
 
 def scenes_leclercnoel(L, rtl):
     s=[]
-    s.append(f"""
- <div class="abs center" style="top:450px">{A('fade',-1,inner='<span class="chip red">ARNAQUE · NOËL</span>')}</div>
- <div class="abs center title" style="top:560px">{A('fade',-1,inner="CARTE CADEAU<br><span>LECLERC</span><br>OFFERTE ?")}</div>
- <div class="abs center" style="top:910px">{A('fade',-1,inner=emo('🎁',170))}</div>
- <div class="abs center" style="top:1130px">{A('stamp',0.3,inner='<span class="stamp" style="font-size:72px">C’EST UN PIÈGE</span>')}</div>""")
+    s.append(hook_card('ALERTE ARNAQUE · NOËL','Fausse carte cadeau Leclerc de 100 € : le jeu de Noël est un piège','Il circule sur Facebook et WhatsApp pour voler tes données.','🎁','PIÈGE'))
     s.append(f"""
  <div class="abs center" style="top:200px">{A('pop',0,inner='<span class="chip" style="font-size:48px">Facebook · WhatsApp · Messenger</span>')}</div>
  <div class="abs" style="left:0;right:0;top:420px;display:flex;justify-content:center;gap:40px">
@@ -1780,11 +1778,7 @@ def scenes_leclercnoel(L, rtl):
 
 def scenes_amelivitale(L, rtl):
     s=[]
-    s.append(f"""
- <div class="abs center" style="top:450px">{A('fade',-1,inner='<span class="chip red">ARNAQUE · AMELI</span>')}</div>
- <div class="abs center title" style="top:560px">{A('fade',-1,inner="RENOUVELER<br>TA CARTE<br><span>VITALE</span> ?")}</div>
- <div class="abs center" style="top:910px">{A('fade',-1,inner=emo('💳',170))}</div>
- <div class="abs center" style="top:1130px">{A('stamp',0.3,inner='<span class="stamp" style="font-size:72px">ARNAQUE</span>')}</div>""")
+    s.append(hook_card('ALERTE ARNAQUE · AMELI','Faux SMS Ameli : « renouvelle ta carte Vitale » est une arnaque','L’Assurance maladie ne demande jamais ta carte bancaire par SMS.','💳','ARNAQUE'))
     s.append(f"""
  <div class="abs center" style="top:180px">{A('pop',0,inner='<span class="chip yel" style="font-size:52px">Faux « Assurance maladie »</span>')}</div>
  <div class="abs" style="left:110px;right:110px;top:380px">
@@ -1819,11 +1813,7 @@ def scenes_amelivitale(L, rtl):
 
 def scenes_fauxsites(L, rtl):
     s=[]
-    s.append(f"""
- <div class="abs center" style="top:450px">{A('fade',-1,inner='<span class="chip red">ARNAQUE · CADEAUX</span>')}</div>
- <div class="abs center title" style="top:560px">{A('fade',-1,inner="AMAZON,<br>TEMU, <span>SHEIN</span> ?")}</div>
- <div class="abs center" style="top:910px">{A('fade',-1,inner=emo('🛒',170))}</div>
- <div class="abs center" style="top:1130px">{A('stamp',0.3,inner='<span class="stamp" style="font-size:72px">ATTENTION</span>')}</div>""")
+    s.append(hook_card('ALERTE ARNAQUE · NOËL','38 % des Français piégés par une arnaque aux achats de Noël','Amazon, Temu et Shein sont les marques les plus imitées.','🛒','ATTENTION'))
     s.append(f"""
  <div class="abs center" style="top:180px">{A('pop',0,inner='<span class="chip yel" style="font-size:48px">Étude McAfee · Français</span>')}</div>
  <div class="abs" style="left:0;right:0;top:400px;display:flex;justify-content:center;align-items:center;gap:40px">
