@@ -79,10 +79,17 @@ Dans le résumé de fin de run, donner pour chaque sujet sa note sur 5 et le « 
 ## 5. Publication Buffer
 - Organisation `6b0f43874143c65cd42e51bd`. Canaux : TikTok `6b0f44f78541f09ecb10e7d8`, Instagram `6b0f44798541f09ecb10d5f3`, YouTube `6b0f590e8541f09ecb126d3a`.
 - Instagram : `metadata.instagram={type:"reel",shouldShareToFeed:true,isAiGenerated:true}`, vidéo avec `thumbnailOffset:600`. Légende courte : **1re ligne = mots-clés recherchés + accroche** (ex. « Arnaque Vinted : … »), 2 lignes de faits, le réflexe ✅, un appel au partage 📤, puis **3 à 5 hashtags précis** (#arnaque + 2-3 de niche : #arnaquevinted, #astuceiphone…). Jamais #maroc.
-- TikTok : `metadata.tiktok={title:"...",isAiGenerated:true}`, `thumbnailOffset:600`, légende = phrase recherchable (TikTok est un moteur de recherche) + 3 hashtags.
+- TikTok : `metadata.tiktok={title:"...",isAiGenerated:true}`, **`thumbnailOffset:100`** (constat du 8 déc. : avec 600, TikTok affiche l'image vers 6 s, donc la 2e scène, au lieu de l'accroche ; avec 100, l'accroche s'affiche), légende = phrase recherchable (TikTok est un moteur de recherche) + 3 hashtags.
 - YouTube : la description ne doit contenir **ni `<` ni `>`** (Buffer refuse le post) : écrire « Réglages, Général, … » et pas « Réglages > Général ».
 - YouTube Short : `metadata.youtube={type:"short",title:"... #shorts",categoryId:"28",madeForKids:false,isAiGenerated:true,privacy:"public"}`.
 - `mode:"customScheduled"` + `dueAt` au format `2026-12-05T12:00:00+00:00` (Casablanca = UTC+0), ou `shareNow` pour l'urgent.
+
+## 5 ter. Reels d'essai Instagram (décision du propriétaire, 8 déc. 2026 : option 1)
+- La fonction « Essai » d'Instagram montre un Reel d'abord UNIQUEMENT à des non-abonnés ; il n'apparaît pas sur le profil, et il est partagé à tous s'il marche. Buffer ne sait pas l'activer ; vidIQ oui (gratuit, 0 crédit), mais seulement en publication immédiate.
+- Les 4 Reels du jour restent programmés sur Buffer comme d'habitude. **En plus**, chaque run publie **1 Reel d'essai** via vidIQ : une variante d'un Short du jour avec une **autre accroche** (1er paragraphe et 1re scène différents, nouvelle clé `<k>b`, même voix clonée), pour tester quelle accroche marche le mieux.
+- Étapes : `vidiq_social_account_list` (platform INSTAGRAM, prendre le compte @tech.expliquee avec canPublish=true) → `vidiq_video_upload` avec l'URL raw GitHub de la vidéo → `vidiq_instagram_publish_reel` avec `videoUrl` (le videoUrl rendu par l'upload), la légende, `isAiGenerated:true`, `trialParams:{graduationStrategy:"SS_PERFORMANCE"}` (partage automatique à tous s'il performe), puis continuer avec `containerId` / `mcpJobId` jusqu'à PUBLISHED. Ne jamais relancer un échec automatiquement.
+- Si aucun compte Instagram n'est relié à vidIQ (ou canPublish=false), ne pas publier d'essai et le signaler dans le résumé.
+- Au run suivant, comparer les stats de l'essai et du Reel normal du même sujet (temps regardé, partages) et en tirer la règle d'accroche du jour.
 
 ## 6. Fin de run
 Résumé bref en français : sujets choisis (et pourquoi, chiffres vidIQ), vidéos créées, créneaux programmés par plateforme, sources principales, problèmes (quota TTS, limite YouTube…).
