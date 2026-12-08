@@ -393,5 +393,41 @@
   "Ils misent sur la panique, pour qu'on n'ait pas le temps de réfléchir.",
   "Ton réflexe : raccroche, et rappelle la personne sur son numéro habituel. Et choisissez un mot secret de famille.",
   "Envoie ça à ta mère, maintenant. Abonne-toi !"
+ ],
+ "paie269_fr": [
+  "Ce SMS dit que tu viens de payer 269 €. C'est faux !",
+  "« Paiement accepté : 269 € ». Aucun nom de magasin, juste un lien pour annuler.",
+  "La gendarmerie de Saône-et-Loire alerte : aucun paiement n'a eu lieu.",
+  "Le lien mène à un faux site qui vole ta carte bancaire ou tes mots de passe.",
+  "Ton réflexe : ne clique pas. Vérifie toi-même dans l'appli de ta banque.",
+  "Et transfère le SMS au 33700, c'est gratuit.",
+  "Envoie ça à tes parents avant qu'ils cliquent. Abonne-toi !"
+ ],
+ "leclercnoel_fr": [
+  "Une carte cadeau Leclerc offerte pour Noël ? C'est un piège.",
+  "Sur Facebook, WhatsApp et Messenger, un faux jeu promet 100 €, parfois même 400 €.",
+  "Quelques questions… et tu as « gagné » avant même de répondre.",
+  "Puis il faut partager le lien à 5 ou 20 contacts.",
+  "Et à la fin, on te demande tes données, ta carte bancaire, ou tes codes Facebook.",
+  "Leclerc n'est pas derrière ce jeu. Ton réflexe : ne partage pas, ferme la page.",
+  "Envoie ça à ceux qui partagent tout sur Facebook. Abonne-toi !"
+ ],
+ "amelivitale_fr": [
+  "Un SMS te demande de renouveler ta carte Vitale ? C'est une arnaque.",
+  "Les escrocs imitent l'Assurance maladie : carte à renouveler, frais de livraison, remboursement à confirmer.",
+  "Le lien mène à un faux site Ameli qui te demande ta carte bancaire.",
+  "Mais l'Assurance maladie ne te demande jamais ta carte bancaire par SMS ou par mail.",
+  "Ton réflexe : ne clique pas. Va toi-même sur ton compte Ameli.",
+  "Tu as donné ta carte ? Fais opposition tout de suite, et appelle le 36 46.",
+  "Envoie ça à tes grands-parents. Abonne-toi !"
+ ],
+ "fauxsites_fr": [
+  "Tu achètes tes cadeaux sur Amazon, Temu ou Shein ? Attention.",
+  "Selon McAfee, 38 % des Français disent avoir été piégés par une arnaque aux achats de fin d'année. Contre 17 % l'an dernier.",
+  "Les marques qu'ils voient le plus souvent imitées : Amazon, Temu et Shein.",
+  "Fausse promo, faux site copié, faux SMS de suivi… et ta carte est volée.",
+  "Ton réflexe : passe toujours par l'appli officielle, jamais par un lien reçu.",
+  "Un prix beaucoup trop bas ? C'est trop beau pour être vrai.",
+  "Envoie ça à celui qui fait tous ses cadeaux en ligne. Abonne-toi !"
  ]
 }

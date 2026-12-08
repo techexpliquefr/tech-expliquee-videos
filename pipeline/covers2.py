@@ -46,6 +46,10 @@ C={
 'gglia':('IA · VIE PRIVÉE','GOOGLE<br>ET TES<br><span>RECHERCHES</span>','🔍'),
 'primenoel':('ARNAQUE · PRIME DE NOËL','CE SMS VEUT<br>TA <span>PRIME</span>','🎁'),
 'voixclone':('ARNAQUE · IA','TA VOIX<br>APPELLE<br>TA <span>MÈRE</span>','📞'),
+'paie269':('ARNAQUE · SMS','TU VIENS DE<br>PAYER <span>269 €</span> ?','📱'),
+'leclercnoel':('ARNAQUE · NOËL','CARTE CADEAU<br><span>LECLERC</span> ?','🎁'),
+'amelivitale':('ARNAQUE · AMELI','TA CARTE<br><span>VITALE</span> ?','💳'),
+'fauxsites':('ARNAQUE · CADEAUX','AMAZON, TEMU,<br><span>SHEIN</span>','🛒'),
 'godf':('PIRATAGES 2026 · ÉP.4','CE VIRUS<br>LIT TES <span>SMS</span>&nbsp;!','📱'),
 }
 for k,(chip,title,emo) in C.items():
