@@ -1703,10 +1703,10 @@ for _k in ['paie269','leclercnoel','amelivitale','fauxsites']: TX[_k]={'fr':dict
 def scenes_paie269(L, rtl):
     s=[]
     s.append(f"""
- <div class="abs center" style="top:190px">{A('fade',-1,inner='<span class="chip red">ARNAQUE · SMS</span>')}</div>
- <div class="abs center title" style="top:330px">{A('fade',-1,inner="TU VIENS<br>DE PAYER<br><span>269 €</span> ?")}</div>
- <div class="abs center" style="top:880px">{A('fade',-1,inner=emo('📱',230))}</div>
- <div class="abs center" style="top:1170px">{A('stamp',0.3,inner='<span class="stamp" style="font-size:72px">C’EST FAUX</span>')}</div>""")
+ <div class="abs center" style="top:450px">{A('fade',-1,inner='<span class="chip red">ARNAQUE · SMS</span>')}</div>
+ <div class="abs center title" style="top:560px">{A('fade',-1,inner="TU VIENS<br>DE PAYER<br><span>269 €</span> ?")}</div>
+ <div class="abs center" style="top:910px">{A('fade',-1,inner=emo('📱',170))}</div>
+ <div class="abs center" style="top:1130px">{A('stamp',0.3,inner='<span class="stamp" style="font-size:72px">C’EST FAUX</span>')}</div>""")
     s.append(f"""
  <div class="abs" style="left:120px;right:120px;top:230px">{A('pop',0,inner='<div class="card" style="padding:34px 40px"><div class="sub">SMS · 38163</div><div style="font-family:D;font-weight:900;font-size:62px;margin-top:12px">Paiement accepte : 269 EUR.</div><div class="sub" style="color:#FFD23F;margin-top:14px">👉 Pour annuler : lien…</div></div>')}</div>
  <div class="abs" style="left:110px;right:110px;top:760px">
@@ -1738,10 +1738,10 @@ def scenes_paie269(L, rtl):
 def scenes_leclercnoel(L, rtl):
     s=[]
     s.append(f"""
- <div class="abs center" style="top:190px">{A('fade',-1,inner='<span class="chip red">ARNAQUE · NOËL</span>')}</div>
- <div class="abs center title" style="top:330px">{A('fade',-1,inner="CARTE CADEAU<br><span>LECLERC</span><br>OFFERTE ?")}</div>
- <div class="abs center" style="top:880px">{A('fade',-1,inner=emo('🎁',230))}</div>
- <div class="abs center" style="top:1170px">{A('stamp',0.3,inner='<span class="stamp" style="font-size:72px">C’EST UN PIÈGE</span>')}</div>""")
+ <div class="abs center" style="top:450px">{A('fade',-1,inner='<span class="chip red">ARNAQUE · NOËL</span>')}</div>
+ <div class="abs center title" style="top:560px">{A('fade',-1,inner="CARTE CADEAU<br><span>LECLERC</span><br>OFFERTE ?")}</div>
+ <div class="abs center" style="top:910px">{A('fade',-1,inner=emo('🎁',170))}</div>
+ <div class="abs center" style="top:1130px">{A('stamp',0.3,inner='<span class="stamp" style="font-size:72px">C’EST UN PIÈGE</span>')}</div>""")
     s.append(f"""
  <div class="abs center" style="top:200px">{A('pop',0,inner='<span class="chip" style="font-size:48px">Facebook · WhatsApp · Messenger</span>')}</div>
  <div class="abs" style="left:0;right:0;top:420px;display:flex;justify-content:center;gap:40px">
@@ -1781,10 +1781,10 @@ def scenes_leclercnoel(L, rtl):
 def scenes_amelivitale(L, rtl):
     s=[]
     s.append(f"""
- <div class="abs center" style="top:190px">{A('fade',-1,inner='<span class="chip red">ARNAQUE · AMELI</span>')}</div>
- <div class="abs center title" style="top:330px">{A('fade',-1,inner="RENOUVELER<br>TA CARTE<br><span>VITALE</span> ?")}</div>
- <div class="abs center" style="top:880px">{A('fade',-1,inner=emo('💳',230))}</div>
- <div class="abs center" style="top:1170px">{A('stamp',0.3,inner='<span class="stamp" style="font-size:72px">ARNAQUE</span>')}</div>""")
+ <div class="abs center" style="top:450px">{A('fade',-1,inner='<span class="chip red">ARNAQUE · AMELI</span>')}</div>
+ <div class="abs center title" style="top:560px">{A('fade',-1,inner="RENOUVELER<br>TA CARTE<br><span>VITALE</span> ?")}</div>
+ <div class="abs center" style="top:910px">{A('fade',-1,inner=emo('💳',170))}</div>
+ <div class="abs center" style="top:1130px">{A('stamp',0.3,inner='<span class="stamp" style="font-size:72px">ARNAQUE</span>')}</div>""")
     s.append(f"""
  <div class="abs center" style="top:180px">{A('pop',0,inner='<span class="chip yel" style="font-size:52px">Faux « Assurance maladie »</span>')}</div>
  <div class="abs" style="left:110px;right:110px;top:380px">
@@ -1820,10 +1820,10 @@ def scenes_amelivitale(L, rtl):
 def scenes_fauxsites(L, rtl):
     s=[]
     s.append(f"""
- <div class="abs center" style="top:190px">{A('fade',-1,inner='<span class="chip red">ARNAQUE · CADEAUX</span>')}</div>
- <div class="abs center title" style="top:330px">{A('fade',-1,inner="AMAZON,<br>TEMU, <span>SHEIN</span> ?")}</div>
- <div class="abs center" style="top:820px">{A('fade',-1,inner=emo('🛒',230))}</div>
- <div class="abs center" style="top:1150px">{A('stamp',0.3,inner='<span class="stamp" style="font-size:72px">ATTENTION</span>')}</div>""")
+ <div class="abs center" style="top:450px">{A('fade',-1,inner='<span class="chip red">ARNAQUE · CADEAUX</span>')}</div>
+ <div class="abs center title" style="top:560px">{A('fade',-1,inner="AMAZON,<br>TEMU, <span>SHEIN</span> ?")}</div>
+ <div class="abs center" style="top:910px">{A('fade',-1,inner=emo('🛒',170))}</div>
+ <div class="abs center" style="top:1130px">{A('stamp',0.3,inner='<span class="stamp" style="font-size:72px">ATTENTION</span>')}</div>""")
     s.append(f"""
  <div class="abs center" style="top:180px">{A('pop',0,inner='<span class="chip yel" style="font-size:48px">Étude McAfee · Français</span>')}</div>
  <div class="abs" style="left:0;right:0;top:400px;display:flex;justify-content:center;align-items:center;gap:40px">
