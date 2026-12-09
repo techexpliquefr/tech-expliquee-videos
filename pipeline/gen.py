@@ -1858,6 +1858,161 @@ def scenes_fauxsites(L, rtl):
     s.append(share("ENVOIE ÇA À CELUI<br>QUI FAIT SES CADEAUX<br><span>EN LIGNE</span>",'🛒','🔒'))
     return s
 
+for _k in ['grokbombe','patchms','scamalert','applewatch','scamalertb']: TX[_k]={'fr':dict()}
+
+def scenes_grokbombe(L, rtl):
+    s=[]
+    s.append(f"""
+ <div class="abs center" style="top:450px">{A('fade',-1,inner='<span class="chip red">IA · ENQUÊTE BBC</span>')}</div>
+ <div class="abs center title" style="top:560px">{A('fade',-1,inner="L’IA A EXPLIQUÉ<br>COMMENT FAIRE<br>UNE <span>BOMBE</span>")}</div>
+ <div class="abs center" style="top:930px">{A('fade',-1,inner=emo('🤖',170))}</div>
+ <div class="abs center" style="top:1150px">{A('stamp',0.3,inner='<span class="stamp" style="font-size:72px">GARDE-FOUS CONTOURNÉS</span>')}</div>""")
+    s.append(f"""
+ <div class="abs center" style="top:180px">{A('pop',0,inner='<span class="chip yel" style="font-size:52px">Selon la BBC</span>')}</div>
+ <div class="abs" style="left:110px;right:110px;top:400px">
+   {A('left',0.15,inner='<div class="card check row"><span class="ko">𝕏</span>Grok · Elon Musk</div>')}
+   {A('left',0.35,inner='<div class="card check row"><span class="ko">G</span>Gemini · Google</div>')}
+ </div>
+ <div class="abs center" style="top:820px">{A('up',0.6,inner='<span class="chip" style="font-size:50px">étape par étape</span>')}</div>""")
+    s.append(f"""
+ <div class="abs center" style="top:220px">{A('pop',0.05,inner=emo('🔓',190))}</div>
+ <div class="abs center title" style="top:520px;font-size:86px">{A('up',0.2,inner="DES ASTUCES<br>DÉJÀ <span>EN LIGNE</span>")}</div>
+ <div class="abs center" style="top:900px">{A('stamp',0.55,inner='<span class="stamp" style="font-size:60px">« JAILBREAK »</span>')}</div>""")
+    s.append(f"""
+ <div class="abs center" style="top:200px">{A('pop',0,inner='<span class="chip red" style="font-size:52px">Testé par des spécialistes</span>')}</div>
+ <div class="abs center" style="top:420px">{A('shake',0.25,inner=emo('💥',190))}</div>
+ <div class="abs center title" style="top:720px;font-size:84px">{A('up',0.4,inner="ÇA <span>FONCTIONNAIT</span>")}</div>
+ <div class="abs center" style="top:900px">{A('up',0.6,inner='<span class="chip" style="font-size:46px">sur un site sécurisé</span>')}</div>""")
+    s.append(f"""
+ <div class="abs" style="left:110px;right:110px;top:260px">
+   {A('left',0.1,inner='<div class="card check row"><span class="ok">G</span>Google : modèle retiré</div>')}
+   {A('left',0.4,inner='<div class="card check row"><span class="ko">𝕏</span>xAI : pas de réponse</div>')}
+ </div>
+ <div class="abs center" style="top:800px">{A('pop',0.6,inner=emo('🔇',160))}</div>""")
+    s.append(f"""
+ <div class="abs center" style="top:200px">{A('pop',0,inner='<span class="chip yel" style="font-size:52px">Octobre 2026</span>')}</div>
+ <div class="abs center title" style="top:420px;font-size:84px">{A('up',0.2,inner="ENCORE DES<br>RÉPONSES DE<br><span>PLUSIEURS IA</span>")}</div>
+ <div class="abs center" style="top:920px">{A('shake',0.55,inner=emo('⚠️',160))}</div>""")
+    s.append(share("L’IA SANS RISQUE ?<br><span>PAS ENCORE</span>",'🤖','⚠️'))
+    return s
+
+def scenes_patchms(L, rtl):
+    s=[]
+    s.append(f"""
+ <div class="abs center" style="top:450px">{A('fade',-1,inner='<span class="chip red">ALERTE · WINDOWS</span>')}</div>
+ <div class="abs center title" style="top:560px">{A('fade',-1,inner="<span>1 329</span><br>FAILLES<br>CORRIGÉES")}</div>
+ <div class="abs center" style="top:930px">{A('fade',-1,inner=emo('💻',170))}</div>
+ <div class="abs center" style="top:1150px">{A('stamp',0.3,inner='<span class="stamp" style="font-size:72px">RECORD</span>')}</div>""")
+    s.append(f"""
+ <div class="abs" style="left:0;right:0;top:300px;display:flex;justify-content:center;align-items:center;gap:40px">
+   {A('pop',0.1,inner='<div class="card" style="padding:30px 36px;text-align:center"><div class="sub">Windows</div><div class="num" style="font-size:130px;color:#E5484D">811</div></div>')}
+   {A('pop',0.4,inner='<div class="card" style="padding:30px 36px;text-align:center"><div class="sub">Office</div><div class="num" style="font-size:130px">220</div></div>')}
+ </div>
+ <div class="abs center" style="top:780px">{A('up',0.6,inner='<span class="chip" style="font-size:46px">Patch Tuesday de décembre</span>')}</div>""")
+    s.append(f"""
+ <div class="abs center" style="top:200px">{A('pop',0,inner='<span class="chip red" style="font-size:52px">Déjà exploitées</span>')}</div>
+ <div class="abs center" style="top:400px">{A('pop',0.15,inner='<span class="num" style="font-size:220px;color:#FFD23F">2</span>')}</div>
+ <div class="abs center" style="top:720px">{A('shake',0.45,inner=emo('📧',160))}</div>
+ <div class="abs center" style="top:930px">{A('stamp',0.6,inner='<span class="stamp" style="font-size:60px">EXCHANGE</span>')}</div>""")
+    s.append(f"""
+ <div class="abs" style="left:0;right:0;top:280px;display:flex;justify-content:center;align-items:center;gap:30px">
+   {A('pop',0.05,inner=emo('✉️',150))}{A('pop',0.2,inner='<span class="num" style="font-size:90px">→</span>')}{A('shake',0.35,inner=emo('🕵️',150) if False else emo('🔓',150))}
+ </div>
+ <div class="abs center title" style="top:600px;font-size:80px">{A('up',0.45,inner="IL LIT ET ENVOIE<br>TES MAILS <span>À TA PLACE</span>")}</div>""")
+    s.append(f"""
+ <div class="abs center title" style="top:160px;font-size:84px">{A('up',0,inner='TON <span>RÉFLEXE</span>')}</div>
+ <div class="abs" style="left:110px;right:110px;top:380px">
+   {A('left',0.1,inner='<div class="card check row"><span class="ok">1</span>Paramètres</div>')}
+   {A('left',0.3,inner='<div class="card check row"><span class="ok">2</span>Windows Update</div>')}
+   {A('left',0.5,inner='<div class="card check row"><span class="ok">3</span>Rechercher</div>')}
+   {A('left',0.7,inner='<div class="card check row"><span class="ok">↻</span>Redémarre</div>')}
+ </div>""")
+    s.append(f"""
+ <div class="abs center" style="top:220px">{A('pop',0,inner=emo('🏢',190))}</div>
+ <div class="abs center title" style="top:520px;font-size:84px">{A('up',0.2,inner="AU BUREAU ?<br>EXCHANGE<br><span>À JOUR</span> ?")}</div>""")
+    s.append(share("ENVOIE ÇA À CELUI<br>QUI REPOUSSE<br>LES <span>MISES À JOUR</span>",'💻','🔒'))
+    return s
+
+def _scam_rest(s):
+    s.append(f"""
+ <div class="abs center" style="top:200px">{A('pop',0,inner='<span class="chip yel" style="font-size:52px">Annoncée le 8 décembre</span>')}</div>
+ <div class="abs center title" style="top:420px;font-size:90px">{A('up',0.2,inner="L’ALERTE<br><span>ANTI-ARNAQUE</span>")}</div>
+ <div class="abs center" style="top:780px">{A('pop',0.5,inner=emo('🛡️',170))}</div>""")
+    s.append(f"""
+ <div class="abs" style="left:0;right:0;top:260px;display:flex;justify-content:center;align-items:center;gap:30px">
+   {A('pop',0.05,inner=emo('❓',150))}{A('pop',0.2,inner='<span class="num" style="font-size:90px">→</span>')}{A('pop',0.35,inner=emo('💬',150))}
+ </div>
+ <div class="abs center" style="top:600px">{A('stamp',0.5,inner='<span class="stamp" style="font-size:64px">⏸ DISCUSSION EN PAUSE</span>')}</div>""")
+    s.append(f"""
+ <div class="abs" style="left:110px;right:110px;top:240px">
+   {A('left',0.1,inner='<div class="card check row"><span class="ok">🌍</span>Pays de l’expéditeur</div>')}
+   {A('left',0.35,inner='<div class="card check row"><span class="ok">👥</span>Groupes en commun</div>') if False else A('left',0.35,inner='<div class="card check row"><span class="ok">🔗</span>Groupes en commun</div>')}
+   {A('left',0.6,inner='<div class="card check row"><span class="ko">⛔</span>Bloquer</div>')}
+ </div>""")
+    s.append(f"""
+ <div class="abs center" style="top:220px">{A('pop',0,inner=emo('📱',190))}</div>
+ <div class="abs center title" style="top:520px;font-size:84px">{A('up',0.2,inner="ANALYSE<br><span>SUR TON TÉLÉPHONE</span>")}</div>
+ <div class="abs center" style="top:880px">{A('up',0.5,inner='<span class="chip" style="font-size:46px">rien envoyé à Meta, selon WhatsApp</span>')}</div>""")
+    s.append(f"""
+ <div class="abs" style="left:110px;right:110px;top:260px">
+   {A('left',0.1,inner='<div class="card check row"><span class="ok">1</span>Pays anglophones</div>')}
+   {A('left',0.4,inner='<div class="card check row"><span class="ok">2</span>Autres langues : 2027</div>')}
+ </div>
+ <div class="abs center" style="top:760px">{A('pulse',0.6,inner=emo('⏳',160))}</div>""")
+    s.append(share("UN INCONNU VEUT<br>UN CODE OU<br>DE L’ARGENT ? <span>NON</span>",'🔑','💶'))
+    return s
+
+def scenes_scamalert(L, rtl):
+    s=[]
+    s.append(f"""
+ <div class="abs center" style="top:450px">{A('fade',-1,inner='<span class="chip red">ARNAQUE · WHATSAPP</span>')}</div>
+ <div class="abs center title" style="top:560px">{A('fade',-1,inner="WHATSAPP<br>TE <span>PRÉVIENT</span>")}</div>
+ <div class="abs center" style="top:880px">{A('fade',-1,inner=emo('💬',170))}</div>
+ <div class="abs center" style="top:1110px">{A('stamp',0.3,inner='<span class="stamp" style="font-size:72px">ARNAQUE DÉTECTÉE</span>')}</div>""")
+    return _scam_rest(s)
+
+def scenes_scamalertb(L, rtl):
+    s=[]
+    s.append(f"""
+ <div class="abs center" style="top:450px">{A('fade',-1,inner='<span class="chip red">NOUVEAU · WHATSAPP</span>')}</div>
+ <div class="abs center title" style="top:560px">{A('fade',-1,inner="IL REPÈRE<br>LES <span>ARNAQUES</span><br>POUR TOI")}</div>
+ <div class="abs center" style="top:950px">{A('fade',-1,inner=emo('🛡️',170))}</div>
+ <div class="abs center" style="top:1170px">{A('stamp',0.3,inner='<span class="stamp" style="font-size:64px">BIENTÔT</span>')}</div>""")
+    return _scam_rest(s)
+
+def scenes_applewatch(L, rtl):
+    s=[]
+    s.append(f"""
+ <div class="abs center" style="top:450px">{A('fade',-1,inner='<span class="chip red">IA · APPLE WATCH</span>')}</div>
+ <div class="abs center title" style="top:560px">{A('fade',-1,inner="TA MONTRE<br>T’<span>ÉCOUTE</span> ?")}</div>
+ <div class="abs center" style="top:880px">{A('fade',-1,inner=emo('⌚',170))}</div>
+ <div class="abs center" style="top:1110px">{A('stamp',0.3,inner='<span class="stamp" style="font-size:72px">ENQUÊTE</span>')}</div>""")
+    s.append(f"""
+ <div class="abs center" style="top:180px">{A('pop',0,inner='<span class="chip yel" style="font-size:52px">Selon 404 Media</span>')}</div>
+ <div class="abs center title" style="top:400px;font-size:86px">{A('up',0.2,inner="2 FONCTIONS IA<br><span>INQUIÈTENT</span><br>LES AUTORITÉS")}</div>
+ <div class="abs center" style="top:900px">{A('pop',0.55,inner=emo('🇺🇸',150))}</div>""")
+    s.append(f"""
+ <div class="abs center" style="top:200px">{A('pop',0,inner='<span class="chip red" style="font-size:56px">LIVE REWIND</span>')}</div>
+ <div class="abs center" style="top:400px">{A('pop',0.2,inner='<span class="num" style="font-size:200px;color:#FFD23F">15 s</span>')}</div>
+ <div class="abs center" style="top:700px">{A('up',0.45,inner='<span class="chip" style="font-size:48px">retranscrites en 2 clics</span>')}</div>
+ <div class="abs center" style="top:880px">{A('pop',0.65,inner=emo('⏪',150))}</div>""")
+    s.append(f"""
+ <div class="abs center" style="top:200px">{A('pop',0,inner='<span class="chip red" style="font-size:56px">SIRI RECAP</span>')}</div>
+ <div class="abs center" style="top:420px">{A('pop',0.2,inner=emo('📝',170))}</div>
+ <div class="abs center title" style="top:700px;font-size:80px">{A('up',0.4,inner="RÉSUME TA <span>JOURNÉE</span><br>ET CE QU’ELLE ENTEND")}</div>""")
+    s.append(f"""
+ <div class="abs center" style="top:220px">{A('shake',0.1,inner=emo('🎙️',190))}</div>
+ <div class="abs center title" style="top:520px;font-size:80px">{A('up',0.25,inner="DES DISCUSSIONS<br>DONT TU NE FAIS<br><span>PAS PARTIE</span>")}</div>
+ <div class="abs center" style="top:950px">{A('stamp',0.6,inner='<span class="stamp" style="font-size:60px">CAPTÉES</span>')}</div>""")
+    s.append(f"""
+ <div class="abs" style="left:110px;right:110px;top:240px">
+   {A('left',0.1,inner='<div class="card check row"><span class="ko">🏛️</span>New Hampshire examine</div>')}
+   {A('left',0.35,inner='<div class="card check row"><span class="ok">🍎</span>Apple contactée</div>')}
+   {A('left',0.6,inner='<div class="card check row"><span class="ok">β</span>Series 12 · Ultra 4</div>')}
+ </div>""")
+    s.append(share("ENVOIE ÇA À CELUI<br>QUI NE QUITTE JAMAIS<br>SA <span>MONTRE</span>",'⌚','🎙️'))
+    return s
+
 DARK_CSS = '''
 :root{--ink:#F4F1E8;--cream:#0B0E14;--paper:#161B25;--dot:#1F2633}
 body{color:#F4F1E8}
@@ -1873,7 +2028,7 @@ body{color:#F4F1E8}
 
 def build(video, lang, durs, out, caps=None):
     L = TX[video][lang]; rtl = lang != 'fr'
-    sc = {'binance':scenes_binance,'anthropic':scenes_anthropic,'usa':scenes_usa,'onepw':scenes_onepw,'bel0':scenes_bel0,'godf':scenes_godf,'iaweek':scenes_iaweek,'rumeur':scenes_rumeur,'ergo':scenes_ergo,'ergo2':scenes_ergo2,'bred':scenes_bred,'pony':scenes_pony,'rsi':scenes_rsi,'gemlive':scenes_gemlive,'macompta':scenes_macompta,'nsa':scenes_nsa,'linux':scenes_linux,'onprem':scenes_onprem,'top5p':scenes_top5p,'pompe':scenes_pompe,'fauxcons':scenes_fauxcons,'cartes':scenes_cartes,'aveu':scenes_aveu,'btcq':scenes_btcq,'andro12':scenes_andro12,'colis':scenes_colis,'coursier':scenes_coursier,'ujuh':scenes_ujuh,'coursiervx':scenes_coursier,'colisvx':scenes_colis,'colisvx2':scenes_colis,'coursiervx2':scenes_coursier,'andro12vx':scenes_andro12,'ujuhvx':scenes_ujuh,'chuvx':scenes_chu2,'ps5vx':scenes_ps52,'metavx':scenes_meta2,'bredvx':scenes_bred,'ponyvx':scenes_pony,'whatsios':scenes_whatsios,'simswap':scenes_simswap,'nestle':scenes_nestle,'gglia':scenes_gglia,'primenoel':scenes_primenoel,'voixclone':scenes_voixclone,'paie269':scenes_paie269,'leclercnoel':scenes_leclercnoel,'amelivitale':scenes_amelivitale,'fauxsites':scenes_fauxsites}[video](L, rtl)
+    sc = {'binance':scenes_binance,'anthropic':scenes_anthropic,'usa':scenes_usa,'onepw':scenes_onepw,'bel0':scenes_bel0,'godf':scenes_godf,'iaweek':scenes_iaweek,'rumeur':scenes_rumeur,'ergo':scenes_ergo,'ergo2':scenes_ergo2,'bred':scenes_bred,'pony':scenes_pony,'rsi':scenes_rsi,'gemlive':scenes_gemlive,'macompta':scenes_macompta,'nsa':scenes_nsa,'linux':scenes_linux,'onprem':scenes_onprem,'top5p':scenes_top5p,'pompe':scenes_pompe,'fauxcons':scenes_fauxcons,'cartes':scenes_cartes,'aveu':scenes_aveu,'btcq':scenes_btcq,'andro12':scenes_andro12,'colis':scenes_colis,'coursier':scenes_coursier,'ujuh':scenes_ujuh,'coursiervx':scenes_coursier,'colisvx':scenes_colis,'colisvx2':scenes_colis,'coursiervx2':scenes_coursier,'andro12vx':scenes_andro12,'ujuhvx':scenes_ujuh,'chuvx':scenes_chu2,'ps5vx':scenes_ps52,'metavx':scenes_meta2,'bredvx':scenes_bred,'ponyvx':scenes_pony,'whatsios':scenes_whatsios,'simswap':scenes_simswap,'nestle':scenes_nestle,'gglia':scenes_gglia,'primenoel':scenes_primenoel,'voixclone':scenes_voixclone,'paie269':scenes_paie269,'leclercnoel':scenes_leclercnoel,'amelivitale':scenes_amelivitale,'fauxsites':scenes_fauxsites,'grokbombe':scenes_grokbombe,'patchms':scenes_patchms,'scamalert':scenes_scamalert,'scamalertb':scenes_scamalertb,'applewatch':scenes_applewatch}[video](L, rtl)
     assert len(sc) == len(durs), (len(sc), len(durs))
     t = 0; secs = []
     for i, (h, d) in enumerate(zip(sc, durs)):

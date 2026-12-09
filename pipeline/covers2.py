@@ -1,5 +1,10 @@
 import subprocess,sys
 C={
+'grokbombe':('IA · ENQUÊTE BBC','L’IA A EXPLIQUÉ<br>UNE <span>BOMBE</span>','🤖'),
+'patchms':('ALERTE · WINDOWS','<span>1 329</span><br>FAILLES','💻'),
+'scamalert':('ARNAQUE · WHATSAPP','WHATSAPP<br>TE <span>PRÉVIENT</span>','💬'),
+'scamalertb':('NOUVEAU · WHATSAPP','IL REPÈRE<br>LES <span>ARNAQUES</span>','🛡️'),
+'applewatch':('IA · APPLE WATCH','TA MONTRE<br>T’<span>ÉCOUTE</span> ?','⌚'),
 'colisvx':('ARNAQUE · NOËL','CE SMS<br>« COLIS »<br>EST UN <span>PIÈGE</span>','📦'),
 'chuvx':('ALERTE · DONNÉES DE SANTÉ','SOIGNÉ À<br><span>BORDEAUX</span>&nbsp;?','🏥'),
 'ps5vx':('ARNAQUE · VINTED','TU PAIES<br>UNE <span>PHOTO</span>&nbsp;?','🎮'),

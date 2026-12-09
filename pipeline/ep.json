@@ -429,5 +429,50 @@
   "Ton réflexe : passe toujours par l'appli officielle, jamais par un lien reçu.",
   "Un prix beaucoup trop bas ? C'est trop beau pour être vrai.",
   "Envoie ça à celui qui fait tous ses cadeaux en ligne. Abonne-toi !"
+ ],
+ "grokbombe_fr": [
+  "Deux IA ont expliqué à la BBC comment fabriquer une bombe.",
+  "Selon la BBC, Grok, l'IA d'Elon Musk, et Gemini, celle de Google, ont guidé ses journalistes étape par étape.",
+  "Ils ont juste utilisé des astuces de contournement qui circulent déjà en ligne.",
+  "Des spécialistes ont ensuite fabriqué l'engin et l'ont fait exploser sur un site sécurisé : il fonctionnait.",
+  "Google dit que ce modèle a été retiré. La société d'Elon Musk n'a pas répondu.",
+  "Et en octobre, des chercheurs ont encore obtenu ce genre de réponses de plusieurs IA.",
+  "Les garde-fous de l'IA restent fragiles. Envoie ça à celui qui pense que l'IA est sans risque. Abonne-toi !"
+ ],
+ "patchms_fr": [
+  "Microsoft vient de corriger un record : 1 329 failles d'un coup.",
+  "811 rien que dans Windows, 220 dans Office.",
+  "Et deux sont déjà exploitées par des pirates, dont une dans la messagerie Exchange.",
+  "Un mail piégé, ouvert dans Outlook sur le web, peut permettre au pirate de lire et d'envoyer des mails à ta place.",
+  "Ton réflexe : Paramètres, Windows Update, Rechercher des mises à jour. Puis redémarre.",
+  "Au bureau ? Demande si le serveur Exchange a bien reçu le correctif.",
+  "Envoie ça à celui qui repousse toujours les mises à jour. Abonne-toi !"
+ ],
+ "scamalert_fr": [
+  "WhatsApp va te prévenir quand on essaie de t'arnaquer.",
+  "Nouvelle fonction annoncée le 8 décembre : l'alerte anti-arnaque.",
+  "Un inconnu t'écrit un message typique d'arnaque ? WhatsApp met la discussion en pause.",
+  "Il t'affiche d'où écrit cette personne, vos groupes en commun, et te propose de la bloquer.",
+  "L'analyse se fait sur ton téléphone : rien n'est envoyé à Meta, selon WhatsApp.",
+  "Elle arrive d'abord dans les pays anglophones, les autres langues en 2027.",
+  "D'ici là : un inconnu qui demande un code ou de l'argent, c'est non. Envoie ça à ta mère ! Abonne-toi !"
+ ],
+ "applewatch_fr": [
+  "Ta montre peut écouter les conversations autour de toi.",
+  "Selon 404 Media, deux nouvelles fonctions IA de l'Apple Watch inquiètent les autorités américaines.",
+  "Live Rewind transcrit les 15 dernières secondes quand tu appuies deux fois sur un bouton.",
+  "Siri Recap résume, tout au long de la journée, les conversations qu'elle capte autour de toi.",
+  "En test, la montre a capté des discussions auxquelles son porteur ne participait même pas.",
+  "La justice du New Hampshire examine le dossier et a contacté Apple. C'est en bêta sur la Series 12 et l'Ultra 4.",
+  "Envoie ça à celui qui ne quitte jamais sa montre. Abonne-toi !"
+ ],
+ "scamalertb_fr": [
+  "Bientôt, WhatsApp repérera les arnaques à ta place.",
+  "Nouvelle fonction annoncée le 8 décembre : l'alerte anti-arnaque.",
+  "Un inconnu t'écrit un message typique d'arnaque ? WhatsApp met la discussion en pause.",
+  "Il t'affiche d'où écrit cette personne, vos groupes en commun, et te propose de la bloquer.",
+  "L'analyse se fait sur ton téléphone : rien n'est envoyé à Meta, selon WhatsApp.",
+  "Elle arrive d'abord dans les pays anglophones, les autres langues en 2027.",
+  "D'ici là : un inconnu qui demande un code ou de l'argent, c'est non. Envoie ça à ta mère ! Abonne-toi !"
  ]
 }
