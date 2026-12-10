@@ -474,5 +474,50 @@
   "L'analyse se fait sur ton téléphone : rien n'est envoyé à Meta, selon WhatsApp.",
   "Elle arrive d'abord dans les pays anglophones, les autres langues en 2027.",
   "D'ici là : un inconnu qui demande un code ou de l'argent, c'est non. Envoie ça à ta mère ! Abonne-toi !"
+ ],
+ "numavion_fr": [
+  "Ce numéro de service client trouvé sur Google peut vider ton compte.",
+  "Des escrocs déposent de faux guides « contacter la compagnie » sur des sites d'universités et d'administrations.",
+  "Leur faux numéro remonte alors dans les recherches, et même dans des résumés d'IA, selon Check Point.",
+  "Plus de 20 marques de voyage sont imitées : compagnies aériennes, agences, réservation d'hôtels.",
+  "Au téléphone, on te demande des frais, ta carte ou des cartes cadeaux. Au Canada, une victime a vu partir 6 000 dollars.",
+  "Ton réflexe : prends le numéro uniquement sur le site officiel, l'appli ou ta confirmation de réservation.",
+  "Envoie ça à celui qui part en vacances à Noël ! Abonne-toi !"
+ ],
+ "nanob3_fr": [
+  "Google peut maintenant modifier un seul objet sur ta photo, sans toucher au reste.",
+  "C'est Nano Banana 3, la nouvelle IA d'images de Google, lancée le 8 décembre.",
+  "Tu touches un objet, tu décris le changement : seul cet objet est modifié.",
+  "Elle découpe aussi une image en calques, et peut rendre le fond transparent.",
+  "Elle est déployée dans le monde entier, dans l'appli Gemini et dans la recherche Google.",
+  "Le revers : truquer une photo devient très facile. Google dit que chaque image porte un filigrane invisible, SynthID.",
+  "Une photo choc ? Vérifie-la avant de la partager. Envoie ça à ton pote graphiste ! Abonne-toi !"
+ ],
+ "hackia9k_fr": [
+  "Un pirate aidé par l'IA a volé environ 9 000 clés de double authentification.",
+  "C'est CrowdStrike qui le révèle : trois entreprises visées en octobre, dont deux assureurs.",
+  "Il est entré par une faille de CAS, un outil de connexion unique, pourtant corrigée en septembre.",
+  "L'IA l'a aidé à s'adapter à chaque réseau en temps réel, à la vitesse d'une machine.",
+  "Dans une entreprise, il a décortiqué un chiffrement maison en moins de 6 minutes.",
+  "Et ce n'est pas isolé : la police fédérale américaine, le FBI, alerte sur des outils de piratage par IA autonomes, comme ARTEX.",
+  "Les failles s'exploitent maintenant en quelques heures : mets tout à jour vite. Envoie ça à ton collègue informaticien ! Abonne-toi !"
+ ],
+ "msloi_fr": [
+  "Microsoft réclame une loi pour encadrer l'IA. Oui, Microsoft.",
+  "Le 8 décembre, son président Brad Smith a publié un texte : « La sécurité de l'IA ne peut pas attendre ».",
+  "Il demande au Congrès américain de voter une loi au premier semestre 2027.",
+  "Au programme : interdire les capacités les plus dangereuses, comme une IA conçue pour casser le chiffrement.",
+  "Faire tester les IA les plus puissantes par l'État avant leur sortie, et vérifier qui loue les gros serveurs.",
+  "Seules les IA les plus avancées seraient visées, pas les petits modèles ouverts.",
+  "Une loi sur l'IA, t'es pour ou contre ? Dis-le en commentaire, envoie ça à un pote, et abonne-toi !"
+ ],
+ "numavionb_fr": [
+  "Tu appelles ta compagnie aérienne… mais ce n'est pas elle qui répond.",
+  "Des escrocs déposent de faux guides « contacter la compagnie » sur des sites d'universités et d'administrations.",
+  "Leur faux numéro remonte alors dans les recherches, et même dans des résumés d'IA, selon Check Point.",
+  "Plus de 20 marques de voyage sont imitées : compagnies aériennes, agences, réservation d'hôtels.",
+  "Au téléphone, on te demande des frais, ta carte ou des cartes cadeaux. Au Canada, une victime a vu partir 6 000 dollars.",
+  "Ton réflexe : prends le numéro uniquement sur le site officiel, l'appli ou ta confirmation de réservation.",
+  "Envoie ça à celui qui part en vacances à Noël ! Abonne-toi !"
  ]
 }
