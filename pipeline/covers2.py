@@ -14,6 +14,7 @@ C={
 'amodei':('IA · ANTHROPIC','IL TACLE<br><span>ZUCKERBERG</span>','🎙️'),
 'romanceia':('ARNAQUE · IA','CET APPEL<br>VIDÉO EST <span>FAUX</span>','📹'),
 'romanceiab':('ARNAQUE · AMOUR','UNE <span>VRAIE</span><br>PERSONNE ?','💔'),
+'austr':('PIRATAGES 2026 · ÉP.9','<span>14 M</span> DE CLIENTS<br>PIRATÉS','🛒'),
 'nemesiis':('CYBER · MICROSOFT','UNE IA TROUVE<br>UNE <span>FAILLE</span>','🤖'),
 'colisvx':('ARNAQUE · NOËL','CE SMS<br>« COLIS »<br>EST UN <span>PIÈGE</span>','📦'),
 'chuvx':('ALERTE · DONNÉES DE SANTÉ','SOIGNÉ À<br><span>BORDEAUX</span>&nbsp;?','🏥'),

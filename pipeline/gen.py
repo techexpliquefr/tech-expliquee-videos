@@ -2309,6 +2309,44 @@ def scenes_romanceiab(L, rtl):
  <div class="abs center" style="top:1170px">{A('stamp',0.3,inner='<span class="stamp" style="font-size:64px">PAS SÛR</span>')}</div>"""
     return s
 
+TX['austr']={'fr':dict()}
+def scenes_austr(L, rtl):
+    s=[]
+    s.append(f"""
+ <div class="abs center" style="top:450px">{A('fade',-1,inner='<span class="chip red">PIRATAGES 2026 · ÉP.9</span>')}</div>
+ <div class="abs center title" style="top:560px">{A('fade',-1,inner="<span>14 MILLIONS</span><br>DE CLIENTS<br>EXPOSÉS")}</div>
+ <div class="abs center" style="top:950px">{A('fade',-1,inner=emo('🛒',170))}</div>
+ <div class="abs center" style="top:1170px">{A('stamp',0.3,inner='<span class="stamp" style="font-size:64px">AUSTRALIE</span>')}</div>""")
+    s.append(f"""
+ <div class="abs center" style="top:200px">{A('pop',0,inner='<span class="chip yel" style="font-size:52px">Woolworths · n°1 des courses</span>')}</div>
+ <div class="abs center" style="top:400px">{A('pop',0.15,inner='<span class="num" style="font-size:220px;color:#E5484D">2</span>')}</div>
+ <div class="abs center title" style="top:680px;font-size:78px">{A('up',0.3,inner="ATTAQUES<br>EN <span>UNE SEMAINE</span>")}</div>
+ <div class="abs center" style="top:1000px">{A('stamp',0.6,inner='<span class="stamp" style="font-size:56px">VENTE EN LIGNE COUPÉE</span>')}</div>""")
+    s.append(f"""
+ <div class="abs" style="left:0;right:0;top:240px;display:flex;justify-content:center;align-items:center;gap:30px">
+   {A('pop',0.05,inner='<div class="card" style="padding:24px 26px;text-align:center;width:380px"><div class="sub">La Poste australienne</div><div class="num" style="font-size:100px;color:#FFD23F">5 M+</div><div class="sub">personnes</div></div>')}
+   {A('pop',0.45,inner='<div class="card" style="padding:24px 26px;text-align:center;width:380px"><div class="sub">Banque NAB</div><div class="num" style="font-size:100px;color:#E5484D">🏦</div><div class="sub">coupée</div></div>')}
+ </div>
+ <div class="abs center" style="top:760px">{A('shake',0.7,inner=emo('📮',150))}</div>""")
+    s.append(f"""
+ <div class="abs center" style="top:200px">{A('pop',0,inner=emo('🏥',180))}</div>
+ <div class="abs center" style="top:460px">{A('pop',0.3,inner='<span class="num" style="font-size:190px;color:#FFD23F">18 000</span>')}</div>
+ <div class="abs center title" style="top:740px;font-size:72px">{A('up',0.5,inner="PATIENTS<br>MENACÉS")}</div>""")
+    s.append(f"""
+ <div class="abs center" style="top:200px">{A('pop',0,inner='<span class="chip red" style="font-size:52px">10 décembre</span>')}</div>
+ <div class="abs center title" style="top:400px;font-size:76px">{A('up',0.15,inner="BANQUES ET<br>ASSUREURS<br>EN <span>URGENCE</span>")}</div>
+ <div class="abs center" style="top:850px">{A('pulse',0.45,inner=emo('🤖',150))}</div>
+ <div class="abs center" style="top:1060px">{A('stamp',0.65,inner='<span class="stamp" style="font-size:52px">« NOUVELLE ÈRE »</span>')}</div>""")
+    s.append(f"""
+ <div class="abs center" style="top:200px">{A('pop',0,inner=emo('📱',170))}</div>
+ <div class="abs" style="left:110px;right:110px;top:460px">
+   {A('left',0.2,inner='<div class="card check row" style="font-size:48px"><span class="ko">!</span>Faux SMS de l’enseigne</div>')}
+   {A('left',0.45,inner='<div class="card check row" style="font-size:48px"><span class="ko">!</span>Faux appels</div>')}
+   {A('left',0.7,inner='<div class="card check row" style="font-size:48px"><span class="ok">✓</span>Jamais tes codes</div>')}
+ </div>""")
+    s.append(share("ENVOIE ÇA<br>À UN <span>POTE</span>",'🔓','🛡️'))
+    return s
+
 DARK_CSS = '''
 :root{--ink:#F4F1E8;--cream:#0B0E14;--paper:#161B25;--dot:#1F2633}
 body{color:#F4F1E8}
@@ -2324,7 +2362,7 @@ body{color:#F4F1E8}
 
 def build(video, lang, durs, out, caps=None):
     L = TX[video][lang]; rtl = lang != 'fr'
-    sc = {'binance':scenes_binance,'anthropic':scenes_anthropic,'usa':scenes_usa,'onepw':scenes_onepw,'bel0':scenes_bel0,'godf':scenes_godf,'iaweek':scenes_iaweek,'rumeur':scenes_rumeur,'ergo':scenes_ergo,'ergo2':scenes_ergo2,'bred':scenes_bred,'pony':scenes_pony,'rsi':scenes_rsi,'gemlive':scenes_gemlive,'macompta':scenes_macompta,'nsa':scenes_nsa,'linux':scenes_linux,'onprem':scenes_onprem,'top5p':scenes_top5p,'pompe':scenes_pompe,'fauxcons':scenes_fauxcons,'cartes':scenes_cartes,'aveu':scenes_aveu,'btcq':scenes_btcq,'andro12':scenes_andro12,'colis':scenes_colis,'coursier':scenes_coursier,'ujuh':scenes_ujuh,'coursiervx':scenes_coursier,'colisvx':scenes_colis,'colisvx2':scenes_colis,'coursiervx2':scenes_coursier,'andro12vx':scenes_andro12,'ujuhvx':scenes_ujuh,'chuvx':scenes_chu2,'ps5vx':scenes_ps52,'metavx':scenes_meta2,'bredvx':scenes_bred,'ponyvx':scenes_pony,'whatsios':scenes_whatsios,'simswap':scenes_simswap,'nestle':scenes_nestle,'gglia':scenes_gglia,'primenoel':scenes_primenoel,'voixclone':scenes_voixclone,'paie269':scenes_paie269,'leclercnoel':scenes_leclercnoel,'amelivitale':scenes_amelivitale,'fauxsites':scenes_fauxsites,'grokbombe':scenes_grokbombe,'patchms':scenes_patchms,'scamalert':scenes_scamalert,'scamalertb':scenes_scamalertb,'applewatch':scenes_applewatch,'numavion':scenes_numavion,'numavionb':scenes_numavionb,'nanob3':scenes_nanob3,'hackia9k':scenes_hackia9k,'msloi':scenes_msloi,'chatpause':scenes_chatpause,'amodei':scenes_amodei,'romanceia':scenes_romanceia,'nemesiis':scenes_nemesiis,'romanceiab':scenes_romanceiab}[video](L, rtl)
+    sc = {'binance':scenes_binance,'anthropic':scenes_anthropic,'usa':scenes_usa,'onepw':scenes_onepw,'bel0':scenes_bel0,'godf':scenes_godf,'iaweek':scenes_iaweek,'rumeur':scenes_rumeur,'ergo':scenes_ergo,'ergo2':scenes_ergo2,'bred':scenes_bred,'pony':scenes_pony,'rsi':scenes_rsi,'gemlive':scenes_gemlive,'macompta':scenes_macompta,'nsa':scenes_nsa,'linux':scenes_linux,'onprem':scenes_onprem,'top5p':scenes_top5p,'pompe':scenes_pompe,'fauxcons':scenes_fauxcons,'cartes':scenes_cartes,'aveu':scenes_aveu,'btcq':scenes_btcq,'andro12':scenes_andro12,'colis':scenes_colis,'coursier':scenes_coursier,'ujuh':scenes_ujuh,'coursiervx':scenes_coursier,'colisvx':scenes_colis,'colisvx2':scenes_colis,'coursiervx2':scenes_coursier,'andro12vx':scenes_andro12,'ujuhvx':scenes_ujuh,'chuvx':scenes_chu2,'ps5vx':scenes_ps52,'metavx':scenes_meta2,'bredvx':scenes_bred,'ponyvx':scenes_pony,'whatsios':scenes_whatsios,'simswap':scenes_simswap,'nestle':scenes_nestle,'gglia':scenes_gglia,'primenoel':scenes_primenoel,'voixclone':scenes_voixclone,'paie269':scenes_paie269,'leclercnoel':scenes_leclercnoel,'amelivitale':scenes_amelivitale,'fauxsites':scenes_fauxsites,'grokbombe':scenes_grokbombe,'patchms':scenes_patchms,'scamalert':scenes_scamalert,'scamalertb':scenes_scamalertb,'applewatch':scenes_applewatch,'numavion':scenes_numavion,'numavionb':scenes_numavionb,'nanob3':scenes_nanob3,'hackia9k':scenes_hackia9k,'msloi':scenes_msloi,'chatpause':scenes_chatpause,'amodei':scenes_amodei,'romanceia':scenes_romanceia,'nemesiis':scenes_nemesiis,'romanceiab':scenes_romanceiab,'austr':scenes_austr}[video](L, rtl)
     assert len(sc) == len(durs), (len(sc), len(durs))
     t = 0; secs = []
     for i, (h, d) in enumerate(zip(sc, durs)):
