@@ -10,7 +10,7 @@ Comptes : TikTok @tech.explique, Instagram @tech.expliquee, YouTube @techexpliqu
 - **Aucun être vivant** dans les visuels : ni humains, ni animaux, ni insectes, ni poissons (ex. pas de 🐞 🎣 🙈 🙋 🗣️ 👂). Utiliser des objets et des symboles.
 - **Shorts : 28 à 35 s** (format v2 du 5 déc. 2026), 6 à 7 paragraphes, environ 90 à 110 mots. Plus de cover collée au début : la 1re image EST l'accroche (`make_short2.sh`). La cover sombre reste générée pour la grille, choisir l'image via `thumbnailOffset` (≈600 ms).
 - **Mention IA** = bouton de la plateforme (`isAiGenerated: true`), **jamais** une ligne dans la légende.
-- Série « Les piratages de 2026 » : la numérotation des épisodes doit rester cohérente (dernier épisode publié : ép. 7 « plugins »).
+- Série « Les piratages de 2026 » : la numérotation des épisodes doit rester cohérente (dernier épisode programmé : ép. 9 « Australie », 11 déc. 2026).
 - Ne jamais republier un sujet déjà publié : vérifier les posts Buffer des 14 derniers jours avant de choisir.
 
 ## 0. Diagnostic du 5 déc. 2026 (à lire avant tout — détail dans `docs/analyse-2026-12-05.md`)
