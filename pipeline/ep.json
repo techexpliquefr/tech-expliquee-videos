@@ -519,5 +519,50 @@
   "Au téléphone, on te demande des frais, ta carte ou des cartes cadeaux. Au Canada, une victime a vu partir 6 000 dollars.",
   "Ton réflexe : prends le numéro uniquement sur le site officiel, l'appli ou ta confirmation de réservation.",
   "Envoie ça à celui qui part en vacances à Noël ! Abonne-toi !"
+ ],
+ "chatpause_fr": [
+  "ChatGPT peut maintenant bloquer ton compte pendant 24 heures.",
+  "OpenAI l'a annoncé le 9 décembre : de nouvelles mesures contre les conversations violentes.",
+  "D'abord, des avertissements automatiques si quelqu'un semble obsédé par la violence.",
+  "Ensuite, ChatGPT peut couper la conversation, qui devient inaccessible.",
+  "Si ça continue, compte suspendu 24 heures. Et supprimé pour les cas les plus graves.",
+  "Parler de violence ne suffit pas pour être bloqué. Et pour un ado, les parents liés au compte peuvent être prévenus.",
+  "Tu trouves ça normal ? Dis-le en commentaire, envoie ça à un pote, et abonne-toi !"
+ ],
+ "amodei_fr": [
+  "Le patron d'Anthropic tacle Mark Zuckerberg et Jensen Huang.",
+  "Dario Amodei, qui dirige l'entreprise derrière Claude, parlait à la chaîne américaine CBS, selon le site Benzinga.",
+  "Sa phrase : « Je ne pense pas qu'ils comprennent la nature de ces systèmes. »",
+  "Pour lui, une IA n'a pas un bug précis qu'on pourrait corriger : son comportement est difficile à prévoir.",
+  "Il vise le patron de Meta et celui de Nvidia ? Sa réponse : « Des gens comme eux. »",
+  "Selon lui, cette technologie est « d'une nature différente ». Meta et Nvidia n'ont pas répondu.",
+  "Et toi, qui a raison ? Dis-le en commentaire, envoie ça à un pote, et abonne-toi !"
+ ],
+ "romanceia_fr": [
+  "En appel vidéo, son visage et sa voix peuvent être faux.",
+  "Google alerte le 10 décembre : les arnaques sentimentales passent à l'IA.",
+  "Pendant des semaines, une IA écrit des messages sur mesure, avec ton âge, ton métier, ta famille et même tes économies.",
+  "Puis vient l'appel vidéo : visage échangé et voix clonée en direct, pour imiter un profil volé.",
+  "Selon Google, un court appel vidéo ne prouve plus que la personne est bien celle qu'elle prétend être.",
+  "Le réflexe : jamais d'argent ni de crypto à quelqu'un rencontré en ligne, même après un appel vidéo.",
+  "Envoie ça à quelqu'un qui cherche l'amour en ligne, et abonne-toi !"
+ ],
+ "nemesiis_fr": [
+  "Une IA a trouvé une faille géante chez Microsoft. Les pirates ont attaqué en quelques heures.",
+  "Elle s'appelle NemesIIS : gravité 9,8 sur 10. Le chercheur dit l'avoir trouvée avec des modèles d'OpenAI.",
+  "Une seule requête suffit pour prendre le contrôle d'un serveur web Windows, sans mot de passe.",
+  "Microsoft l'a corrigée le 8 décembre. Des attaques ont été repérées dans les heures qui ont suivi.",
+  "Plus de 500 serveurs dans 465 entreprises déjà visés, selon Huntress. Le Royaume-Uni demande d'agir immédiatement.",
+  "Le réflexe, si tu gères un serveur Windows : installe la mise à jour .NET de décembre, puis redémarre.",
+  "Envoie ça à ton informaticien, et abonne-toi !"
+ ],
+ "romanceiab_fr": [
+  "Tu es sûr de parler à une vraie personne ? Même en appel vidéo, rien n'est moins sûr.",
+  "Google alerte le 10 décembre : les arnaques sentimentales passent à l'IA.",
+  "Pendant des semaines, une IA écrit des messages sur mesure, avec ton âge, ton métier, ta famille et même tes économies.",
+  "Puis vient l'appel vidéo : visage échangé et voix clonée en direct, pour imiter un profil volé.",
+  "Selon Google, un court appel vidéo ne prouve plus que la personne est bien celle qu'elle prétend être.",
+  "Le réflexe : jamais d'argent ni de crypto à quelqu'un rencontré en ligne, même après un appel vidéo.",
+  "Envoie ça à quelqu'un qui cherche l'amour en ligne, et abonne-toi !"
  ]
 }
