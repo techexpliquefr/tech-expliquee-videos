@@ -46,7 +46,7 @@ Comptes : TikTok @tech.explique, Instagram @tech.expliquee, YouTube @techexpliqu
 
 ## 2. Cadence
 - **Instagram** : 4 vidéos par jour max, créneaux 12:00, 15:00, 18:00, 21:00 (Casablanca = UTC+0), jamais deux posts à moins de 2 h. **TikTok** : 3 par jour max, créneaux 12:30, 17:30, 21:30, jamais deux posts à moins de 4 h (au-delà, TikTok donne 0 vue). Pour une actu urgente, `shareNow` en remplaçant un créneau (pas en plus).
-- **YouTube** (Buffer) : **3 vidéos maximum par 24 h glissantes** (sinon erreur « daily posting limit »), et **10 posts programmés maximum** dans la file. Vérifier les 24 h glissantes avant chaque programmation, en comptant les vidéos envoyées et celles programmées.
+- **YouTube** (Buffer) : **3 vidéos maximum par 24 h glissantes** (sinon erreur « daily posting limit »), et **10 posts programmés maximum** dans la file. Vérifier les 24 h glissantes avant chaque programmation, en comptant les vidéos envoyées et celles programmées. **Buffer refuse aussi plus de 2 vidéos YouTube par jour calendaire** (erreur « maximum number of posts YouTube allows in a day (2) », constat du 13 déc. 2026).
 - **Vidéo longue YouTube** (« Dossier », 8 à 10 min, pour que YouTube autorise des pubs au milieu) : 1 par semaine environ, sujet validé par vidIQ.
 
 ## 3. Environnement
@@ -61,6 +61,7 @@ Comptes : TikTok @tech.explique, Instagram @tech.expliquee, YouTube @techexpliqu
   4. La voix clonée parle à ~2,6 mots/s : viser **80 à 95 mots** par Short pour rester vers 35-40 s. Nombres en toutes lettres dans le texte TTS.
   5. Ne jamais committer `audio/` des tests ni la clé.
   6. **UNIQUEMENT la voix du propriétaire** (consigne du 6 déc. 2026 : « n'utilise que ma voix dorénavant »). **Aucune autre voix, plus de repli Gemini/Charon.** Si Chatterbox échoue (installation, domaine bloqué, temps), ne rien publier avec une autre voix : envoyer une notification qui explique le blocage, et laisser le planning tel quel.
+  5 bis. **Processus en arrière-plan (13 déc.)** : un `setsid nohup` est tué quelques minutes après la fin du tour. Pour une voix longue (Dossier ≈ 1 h 30 à 2 h), rester dans le tour et surveiller avec des `sleep` jusqu'à la fin.
   6 bis. **Mémoire (7 déc.)** : Chatterbox prend ~5,7 Go sur 7. Ne JAMAIS lancer `make_short2.sh` (Chromium) pendant une génération de voix : le processus est tué (SIGKILL) ou Chromium plante. Générer toutes les voix d'abord, puis tous les rendus.
   6 ter. **Marmonnements (7 déc.)** : le « bruit » signalé par le propriétaire venait de Chatterbox qui continue à marmonner 1 à 5 s après chaque phrase. `cbx_gen.py` coupe maintenant chaque paragraphe juste après le dernier mot reconnu (horodatage Whisper) et raccourcit les blancs > 0,45 s. Ne pas retirer cette étape. Effet : la voix parle ~3 mots/s, viser 90 à 105 mots pour 32-38 s.
   7. Nettoyage du bruit (demande du 6 déc.) : `voice_short.py` utilise `ref_cbx_clean.wav` (référence sans musique ni souffle, créée par `clean_audio.py ref`) et passe la narration dans `clean_audio.py out` (débruitage + silences nets). Ne pas retirer ces étapes.
@@ -90,7 +91,7 @@ Comptes : TikTok @tech.explique, Instagram @tech.expliquee, YouTube @techexpliqu
 - La fonction « Essai » d'Instagram montre un Reel d'abord UNIQUEMENT à des non-abonnés ; il n'apparaît pas sur le profil, et il est partagé à tous s'il marche. Buffer ne sait pas l'activer ; vidIQ oui (gratuit, 0 crédit), mais seulement en publication immédiate.
 - Les 4 Reels du jour restent programmés sur Buffer comme d'habitude. **En plus**, chaque run publie **1 Reel d'essai** via vidIQ : une variante d'un Short du jour avec une **autre accroche** (1er paragraphe et 1re scène différents, nouvelle clé `<k>b`, même voix clonée), pour tester quelle accroche marche le mieux.
 - Étapes : `vidiq_social_account_list` (platform INSTAGRAM, prendre le compte @tech.expliquee avec canPublish=true) → `vidiq_video_upload` avec l'URL raw GitHub de la vidéo → `vidiq_instagram_publish_reel` avec `videoUrl` (le videoUrl rendu par l'upload), la légende, `isAiGenerated:true`, `trialParams:{graduationStrategy:"SS_PERFORMANCE"}` (partage automatique à tous s'il performe), puis continuer avec `containerId` / `mcpJobId` jusqu'à PUBLISHED. Ne jamais relancer un échec automatiquement.
-- Si aucun compte Instagram n'est relié à vidIQ (ou canPublish=false), ne pas publier d'essai et le signaler dans le résumé.
+- Si aucun compte Instagram n'est relié à vidIQ (ou canPublish=false), ne pas publier d'essai et le signaler dans le résumé. **13 déc. 2026 : aucun compte Instagram relié à vidIQ** → pas d'essai tant que le propriétaire ne l'a pas reconnecté.
 - Au run suivant, comparer les stats de l'essai et du Reel normal du même sujet (temps regardé, partages) et en tirer la règle d'accroche du jour.
 
 ## 6. Fin de run
